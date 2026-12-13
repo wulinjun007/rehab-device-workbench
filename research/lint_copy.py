@@ -40,6 +40,7 @@ def text_of(html):
     html = re.sub(r"<(script|style)[\s\S]*?</\1>", " ", html)
     html = re.sub(r"<pre[\s\S]*?</pre>", " ", html)          # 命令块不查
     html = re.sub(r'<ol class="log"[\s\S]*?</ol>', " ", html)   # 审计日志是数据，原样保留
+    html = re.sub(r'<[^>]+data-lint="skip"[^>]*>[\s\S]*?</[a-z]+>', " ", html)   # 引用的别人原文不改
     return re.sub(r"<[^>]+>", " ", html)
 
 

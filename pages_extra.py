@@ -693,7 +693,7 @@ def page_performance(g):
 ROUNDS = [
     ("第一轮", "文案", "清掉模型腔的句式和词",
      "按 taste-skill 的 copy-tells 换成中文清单，写了 research/lint_copy.py 扫全站。首轮报 27 处。",
-     "27 处里 24 处是误报：「助力比例」是康复术语，日志里的箭头是数据。真正改了 2 处——一个「18 次，0 次」的数字对标题，一句「而不是凭感觉说变好了」。",
+     "27 处里 24 处是误报：「助力比例」是康复术语，日志里的箭头是数据。真正改了 2 处——一个「18 次，0 次」的数字对标题，把「凭感觉」换成了可量化的说法。",
      "命中 2 处（1 句对比句保留在需求页，因为那里确实在讲取舍）"),
     ("第二轮", "触屏与键盘", "手指点得到，键盘进得去",
      "按 Apple HIG 的 44×44 点按时长改触屏样式；加了「跳到主要内容」的跳转链接和 main 地标。",
@@ -719,7 +719,7 @@ def page_design(g):
     top = d["top50"]
     rows = "".join(
         f'<tr><td class="num">{i}</td><td><a href="https://github.com/{e(r["repo"])}" target="_blank" rel="noopener">{e(r["repo"])}</a></td>'
-        f'<td class="small">{e(r["kind"])}</td><td class="num">{r["stars"]:,}</td><td class="small muted">{e(r["desc"][:62])}</td></tr>'
+        f'<td class="small">{e(r["kind"])}</td><td class="num">{r["stars"]:,}</td><td class="small muted" data-lint="skip">{e(r["desc"][:62])}</td></tr>'
         for i, r in enumerate(top, 1))
     rounds = "".join(
         f'<div class="iter"><div class="iter__v">{e(v)}<small>{e(t)}</small></div><div class="stack"><p><strong>{e(goal)}</strong></p>'
