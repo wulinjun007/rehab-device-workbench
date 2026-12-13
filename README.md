@@ -4,6 +4,14 @@
 
 站点地址：https://wulinjun007.github.io/rehab-device-workbench/
 
+## 打不开线上站点时
+
+`github.io` 在国内经常被代理拦掉。三个替代办法：
+
+1. **单文件离线版**：直接双击仓库根目录的 `全站单文件.html`。样式、脚本内联，七个页面按锚点切换，视频走同目录的 `assets/handbook.mp4`，不需要服务器也不需要联网。
+2. **本机服务器**：`python3 -m http.server 8788`，然后开 http://127.0.0.1:8788/index.html
+3. **重新生成单文件版**：`python3 build_standalone.py`
+
 ## 页面
 
 | 页面 | 内容 |
@@ -15,6 +23,7 @@
 | `risks.html` | 20 个风险各配检测信号；20 个思维模型核对结果 + 补的 6 个 |
 | `performance.html` | 限速下的真实绘制数据、样式表内联对照实验、五项能力的物理下限 |
 | `design.html` | 参照的公开设计规则、五轮优化记录、设计系统前 50 |
+| `全站单文件.html` | 上面七页合并成一个离线文件，双击即看 |
 
 ## 目录
 

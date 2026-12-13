@@ -162,9 +162,9 @@
         "s": "内存或数据库"
       },
       "shot": {
-        "img": "https://raw.githubusercontent.com/google/adk-python/main/assets/adk-web-dev-ui.png",
+        "img": "assets/shots/adk-web-dev-ui.png",
         "page": "https://github.com/google/adk-python",
-        "shows": "README 里的开发界面截图（官方仓库 assets 目录）"
+        "shows": "ADK 官方仓库 assets 目录里的开发界面截图，已下载到本地（1024×600），断网也能看"
       },
       "fit": 7,
       "mix": 8,

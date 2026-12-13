@@ -48,6 +48,8 @@ def main():
     show = "--lines" in sys.argv
     total, per_page, report = {}, {}, []
     for f in sorted(ROOT.glob("*.html")):
+        if f.name == "全站单文件.html":
+            continue          # 单文件版是上面七页的合并，重复计数没有意义
         html = f.read_text(encoding="utf-8")
         body = re.sub(r"<(script|style)[\s\S]*?</\1>", " ", html)
         text = text_of(html)
