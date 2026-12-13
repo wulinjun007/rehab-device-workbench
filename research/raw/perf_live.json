@@ -1,0 +1,241 @@
+{
+  "measured_at": "2026-12-13T14:49:11.044Z",
+  "base": "https://wulinjun007.github.io/rehab-device-workbench/",
+  "pages": {
+    "index.html": {
+      "ttfb_ms": 3428,
+      "fcp_ms": 4200,
+      "dcl_ms": 4318,
+      "load_ms": 4928,
+      "lcp_ms": 4200,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 7270,
+      "html_transfer": 7570,
+      "dom_nodes": 307,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 628
+        },
+        {
+          "name": "video-poster.jpg",
+          "type": "video",
+          "bytes": 43132,
+          "transfer": 43432,
+          "ms": 837
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 818
+        }
+      ],
+      "requests": 4,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 7443
+    },
+    "workflows.html": {
+      "ttfb_ms": 1259,
+      "fcp_ms": 1800,
+      "dcl_ms": 1827,
+      "load_ms": 1829,
+      "lcp_ms": 1800,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 19417,
+      "html_transfer": 19717,
+      "dom_nodes": 2362,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 324
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 224
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 4339
+    },
+    "trials.html": {
+      "ttfb_ms": 9789,
+      "fcp_ms": 14840,
+      "dcl_ms": 14822,
+      "load_ms": 14822,
+      "lcp_ms": 14840,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 7126,
+      "html_transfer": 7426,
+      "dom_nodes": 811,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 4902
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 4824
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 17331
+    },
+    "strategy.html": {
+      "ttfb_ms": 1242,
+      "fcp_ms": 1692,
+      "dcl_ms": 1682,
+      "load_ms": 1682,
+      "lcp_ms": 1692,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 8148,
+      "html_transfer": 8448,
+      "dom_nodes": 305,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 319
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 321
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 4190
+    },
+    "risks.html": {
+      "ttfb_ms": 879,
+      "fcp_ms": 1348,
+      "dcl_ms": 1330,
+      "load_ms": 1330,
+      "lcp_ms": 1348,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 6787,
+      "html_transfer": 7087,
+      "dom_nodes": 395,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 338
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 300
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 3840
+    },
+    "performance.html": {
+      "ttfb_ms": 2061,
+      "fcp_ms": 2984,
+      "dcl_ms": 2973,
+      "load_ms": 2973,
+      "lcp_ms": 2984,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 4993,
+      "html_transfer": 5293,
+      "dom_nodes": 272,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 803
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 756
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 5484
+    },
+    "design.html": {
+      "ttfb_ms": 3211,
+      "fcp_ms": 4840,
+      "dcl_ms": 5817,
+      "load_ms": 5818,
+      "lcp_ms": 4840,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 8258,
+      "html_transfer": 8558,
+      "dom_nodes": 562,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 7572,
+          "transfer": 7872,
+          "ms": 1435
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 4501,
+          "transfer": 4801,
+          "ms": 1668
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 4501,
+      "css_bytes": 7572,
+      "wall_ms": 8327
+    }
+  },
+  "conditions": {
+    "network": "1.6 Mbps 下行，150 ms 往返，每秒 150 个新连接",
+    "cpu": "4 倍降速"
+  }
+}

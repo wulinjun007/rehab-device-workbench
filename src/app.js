@@ -186,14 +186,19 @@
     }
     video.setAttribute('muted', ''); video.setAttribute('playsinline', ''); video.muted = true;
     video.setAttribute('preload', 'auto');
-    var ready = false;
+    // 视频可能在本脚本执行之前就已经拿到元数据，这时 loadedmetadata 不会再触发一次。
+    // 只靠事件会让 ready 永远停在 false，滚动联动就静默失效。
+    var ready = video.readyState >= 1;
     video.addEventListener('loadedmetadata', function () { ready = true; tick(); });
+    video.addEventListener('canplay', function () { ready = true; tick(); });
+    if (!ready) video.load();
     function tick() {
       if (!ready) return;
       var r = root.getBoundingClientRect();
       var total = r.height - window.innerHeight;
       var p = Math.max(0, Math.min(1, -r.top / total));
-      var t = p * (video.duration || 0) * 0.999;
+      if (!isFinite(video.duration) || video.duration <= 0) return;
+      var t = p * video.duration * 0.999;
       if (Math.abs(video.currentTime - t) > 0.04) video.currentTime = t;
       var vt = p * (video.duration || 0);
       var starts = Array.prototype.map.call(caps, function (c) { return parseFloat(c.dataset.t || "0"); });
