@@ -1,0 +1,37 @@
+{
+  "full_name": "primer/css",
+  "html_url": "https://github.com/primer/css",
+  "description": "Primer is GitHub's design system. This is the CSS implementation",
+  "stargazers_count": 13068,
+  "forks_count": 1291,
+  "open_issues_count": 10,
+  "language": "SCSS",
+  "archived": false,
+  "created_at": "2015-03-19T23:31:21Z",
+  "pushed_at": "2026-12-13T05:34:47Z",
+  "default_branch": "main",
+  "homepage": "https://primer.style/css",
+  "license": "MIT",
+  "topics": [
+    "css",
+    "design-system",
+    "design-systems",
+    "framework",
+    "meta",
+    "primer",
+    "primer-css",
+    "sass",
+    "styleguide",
+    "ui-components"
+  ],
+  "query": "primer/css",
+  "latest_release": {
+    "tag": "v22.3.0",
+    "published_at": "2026-06-17T18:45:15Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/primer/css/blob/main/README.md",
+    "blob_sha": "d518d1a09f3ba8cce9a5c13347c0e3dc1f5e3a55"
+  }
+}

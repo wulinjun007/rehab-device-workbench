@@ -1,0 +1,33 @@
+{
+  "full_name": "microsoft/fluentui",
+  "html_url": "https://github.com/microsoft/fluentui",
+  "description": "Fluent UI web represents a collection of utilities, React components, and web components for building web applications.",
+  "stargazers_count": 20473,
+  "forks_count": 2982,
+  "open_issues_count": 772,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2016-06-06T15:03:44Z",
+  "pushed_at": "2026-12-13T09:33:47Z",
+  "default_branch": "master",
+  "homepage": "https://react.fluentui.dev",
+  "license": "NOASSERTION",
+  "topics": [
+    "components",
+    "fluent",
+    "microsoft",
+    "office-ui-fabric",
+    "react",
+    "react-components"
+  ],
+  "query": "microsoft/fluentui",
+  "latest_release": {
+    "tag": "@fluentui/web-components_v3.2.2",
+    "published_at": "2026-11-25T01:42:12Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/microsoft/fluentui/blob/master/README.md",
+    "blob_sha": "f57e18143be43e7b82242b129b9cc7597046f272"
+  }
+}

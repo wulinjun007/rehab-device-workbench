@@ -1,0 +1,406 @@
+{
+  "q": "design system in:name,description",
+  "total": 339508,
+  "items": [
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380248,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139888,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ByteByteGoHq/system-design-101",
+      "stars": 91694,
+      "desc": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+      "pushed_at": "2025-04-04",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "karanpratapsingh/system-design",
+      "stars": 47376,
+      "desc": "Learn how to design systems at scale and prepare for system design interviews",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "ashishps1/awesome-system-design-resources",
+      "stars": 43903,
+      "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+      "pushed_at": "2026-12-05",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "seaweedfs/seaweedfs",
+      "stars": 36556,
+      "desc": "SeaweedFS is a distributed storage system for object storage (S3), file systems, Iceberg table buckets, and Lance vector buckets, designed t",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "meta/astryx",
+      "stars": 36134,
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "systemdesign42/system-design-academy",
+      "stars": 30044,
+      "desc": "If you want to become good at AI engineering & system design, join this newsletter 👇",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "google-labs-code/design.md",
+      "stars": 29955,
+      "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a",
+      "pushed_at": "2026-12-10",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "liquidslr/system-design-notes",
+      "stars": 29852,
+      "desc": "Notes of the book System Desgin Interview - An Insider's Guide",
+      "pushed_at": "2026-08-12",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "deepset-ai/haystack",
+      "stars": 27215,
+      "desc": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agen",
+      "pushed_at": "2026-12-11",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "alexpate/awesome-design-systems",
+      "stars": 26550,
+      "desc": "💅🏻 ⚒ A collection of awesome design systems",
+      "pushed_at": "2026-11-13",
+      "license": "Unlicense",
+      "archived": false
+    },
+    {
+      "full_name": "Netflix/Hystrix",
+      "stars": 24475,
+      "desc": "Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, s",
+      "pushed_at": "2025-12-17",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "checkcheckzz/system-design-interview",
+      "stars": 23917,
+      "desc": "System design interview for IT companies",
+      "pushed_at": "2023-04-03",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/primitives",
+      "stars": 19782,
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @wo",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "uvdesk/community-skeleton",
+      "stars": 19740,
+      "desc": "UVdesk Open Source Community Helpdesk is a comprehensive ticketing support system designed for everyone, offering robust features to streaml",
+      "pushed_at": "2026-10-07",
+      "license": "OSL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "InterviewReady/system-design-resources",
+      "stars": 18581,
+      "desc": "These are the best resources for System Design on the Internet",
+      "pushed_at": "2025-07-16",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "nim-lang/Nim",
+      "stars": 18356,
+      "desc": "Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and ",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "cheat/cheat",
+      "stars": 13531,
+      "desc": "cheat allows you to create and view interactive cheatsheets on the command-line. It was designed to help remind *nix system administrators o",
+      "pushed_at": "2026-05-19",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "halfrost/Halfrost-Field",
+      "stars": 13275,
+      "desc": "✍🏻 Source Code Deep Dives, System Design & Engineering Blogs | Halfrost-Field 冰霜之地：源码解析、系统设计与工程实践笔记 ",
+      "pushed_at": "2026-11-10",
+      "license": "CC-BY-SA-4.0",
+      "archived": false
+    },
+    {
+      "full_name": "primer/css",
+      "stars": 13068,
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "madd86/awesome-system-design",
+      "stars": 12690,
+      "desc": "A curated list of awesome System Design (A.K.A. Distributed Systems) resources. ",
+      "pushed_at": "2026-11-24",
+      "license": "CC0-1.0",
+      "archived": false
+    },
+    {
+      "full_name": "SnailSploit/Claude-Red",
+      "stars": 12123,
+      "desc": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file",
+      "pushed_at": "2026-11-17",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "cobusgreyling/loop-engineering",
+      "stars": 11913,
+      "desc": "Practical patterns, starters & CLI tools for loop engineering with AI coding agents. Design systems that prompt and orchestrate agents (insp",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "jdan/98.css",
+      "stars": 11668,
+      "desc": "A design system for building faithful recreations of old UIs",
+      "pushed_at": "2025-09-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mui/base-ui",
+      "stars": 11630,
+      "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "cosscom/ui",
+      "stars": 11343,
+      "desc": "coss.com/ui is the official design system of Cal.com",
+      "pushed_at": "2026-12-04",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+      "stars": 11175,
+      "desc": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights int",
+      "pushed_at": "2025-08-05",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "chiphuyen/machine-learning-systems-design",
+      "stars": 10764,
+      "desc": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-",
+      "pushed_at": "2023-04-15",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "DouyinFE/semi-design",
+      "stars": 10716,
+      "desc": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your",
+      "pushed_at": "2026-11-24",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 ",
+      "pushed_at": "2026-10-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "deepseek-ai/3FS",
+      "stars": 10558,
+      "desc": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "pushed_at": "2026-11-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "bottlerocket-os/bottlerocket",
+      "stars": 9714,
+      "desc": "An operating system designed for hosting containers",
+      "pushed_at": "2026-12-12",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon",
+      "stars": 9691,
+      "desc": "A design system built by IBM",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "rocky-linux/rocky",
+      "stars": 9474,
+      "desc": "Rocky Linux is a community enterprise Operating System designed to be 100% bug-for-bug compatible with Enterprise Linux created in response ",
+      "pushed_at": "2021-08-21",
+      "license": null,
+      "archived": true
+    },
+    {
+      "full_name": "shashank88/system_design",
+      "stars": 9300,
+      "desc": "Preparation links and resources for system design questions",
+      "pushed_at": "2024-05-10",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "happyfish100/fastdfs",
+      "stars": 9261,
+      "desc": "FastDFS is a high performance distributed file system (DFS). It's major functions include: file storing, file syncing and file accessing, an",
+      "pushed_at": "2026-12-10",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "greatfrontend/awesome-front-end-system-design",
+      "stars": 8662,
+      "desc": "Curated front end system design resources for interviews and learning",
+      "pushed_at": "2026-11-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Remix-Design/RemixIcon",
+      "stars": 8483,
+      "desc": "Open source neutral style icon system",
+      "pushed_at": "2026-04-28",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "akveo/nebular",
+      "stars": 8114,
+      "desc": ":boom: Customizable Angular UI Library based on Eva Design System :new_moon_with_face::sparkles:Dark Mode",
+      "pushed_at": "2026-01-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "prasadgujar/low-level-design-primer",
+      "stars": 8015,
+      "desc": "Dedicated Resources for the Low-Level System Design. Learn how to design and implement large-scale systems. Prep for the system design inter",
+      "pushed_at": "2024-01-01",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "Lona/Lona",
+      "stars": 7533,
+      "desc": "A tool for defining design systems and using them to generate cross-platform UI code, Sketch files, and other artifacts.",
+      "pushed_at": "2023-01-04",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "uswds/uswds",
+      "stars": 7262,
+      "desc": "The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Jeevan-kumar-Raj/Grokking-System-Design",
+      "stars": 6617,
+      "desc": "Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Sy",
+      "pushed_at": "2024-03-06",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "venomapi/venom",
+      "stars": 6613,
+      "desc": "Venom is a high-performance system developed with JavaScript to create a bot for WhatsApp, support for creating any interaction, such as cus",
+      "pushed_at": "2026-09-09",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "ant-design/ant-design-landing",
+      "stars": 6549,
+      "desc": ":mountain_bicyclist: Landing Pages of Ant Design System",
+      "pushed_at": "2024-08-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "vmware-archive/clarity",
+      "stars": 6380,
+      "desc": "Clarity is a scalable, accessible, customizable, open source design system built with web components. Works with any JavaScript framework, b",
+      "pushed_at": "2023-03-16",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "chakra-ui/panda",
+      "stars": 6273,
+      "desc": "🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Shopify/polaris-react-archive",
+      "stars": 6144,
+      "desc": "Shopify's Polaris Design System - React implementation (Deprecated)",
+      "pushed_at": "2026-09-11",
+      "license": "NOASSERTION",
+      "archived": true
+    }
+  ]
+}

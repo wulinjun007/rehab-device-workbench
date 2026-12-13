@@ -1,0 +1,296 @@
+{
+  "thread": "T4-return",
+  "events": [
+    {
+      "ts": "2026-12-13T19:49:06.796",
+      "node": "deidentify",
+      "what": "脱敏：移除 4 个身份字段 → P-0001",
+      "packet_sha": "a6aa1ff042792906",
+      "seconds": 0.0003
+    },
+    {
+      "ts": "2026-12-13T19:49:29.068",
+      "node": "generate",
+      "what": "第 1 次生成，模型 qwen2.5-coder:7b",
+      "attempt": 1,
+      "model": "qwen2.5-coder:7b",
+      "fallback": false,
+      "seconds": 22.27,
+      "model_meta": {
+        "eval_count": 394,
+        "eval_duration": 21966770000,
+        "load_duration": 12009166,
+        "prompt_eval_count": 750,
+        "total_duration": 22255950833,
+        "done_reason": "stop",
+        "tokens_per_second": 17.9
+      },
+      "error": "",
+      "feedback_in": ""
+    },
+    {
+      "ts": "2026-12-13T19:49:29.071",
+      "node": "normalize",
+      "what": "时长归一化：28 → 30 分钟（按比例缩放，单块最大改动 1 分钟）"
+    },
+    {
+      "ts": "2026-12-13T19:49:29.080",
+      "node": "rule_check",
+      "what": "规则核对：1 处硬约束不过 → R4 主训练合计 20 分钟，上限 18",
+      "seconds": 0.0078
+    },
+    {
+      "ts": "2026-12-13T19:49:54.884",
+      "node": "generate",
+      "what": "第 2 次生成，模型 qwen2.5-coder:7b",
+      "attempt": 2,
+      "model": "qwen2.5-coder:7b",
+      "fallback": false,
+      "seconds": 25.8,
+      "model_meta": {
+        "eval_count": 433,
+        "eval_duration": 25471610000,
+        "load_duration": 3137583,
+        "prompt_eval_count": 781,
+        "total_duration": 25788699541,
+        "done_reason": "stop",
+        "tokens_per_second": 17.0
+      },
+      "error": "",
+      "feedback_in": "R4 主训练合计 20 分钟，上限 18"
+    },
+    {
+      "ts": "2026-12-13T19:49:54.886",
+      "node": "normalize",
+      "what": "时长归一化：28 → 30 分钟（按比例缩放，单块最大改动 1 分钟）"
+    },
+    {
+      "ts": "2026-12-13T19:49:54.893",
+      "node": "rule_check",
+      "what": "规则核对：1 处硬约束不过 → R4 主训练合计 20 分钟，上限 18",
+      "seconds": 0.0063
+    },
+    {
+      "ts": "2026-12-13T19:50:18.814",
+      "node": "generate",
+      "what": "第 3 次生成，模型 qwen2.5-coder:7b",
+      "attempt": 3,
+      "model": "qwen2.5-coder:7b",
+      "fallback": false,
+      "seconds": 23.92,
+      "model_meta": {
+        "eval_count": 424,
+        "eval_duration": 23803748000,
+        "load_duration": 5781958,
+        "prompt_eval_count": 781,
+        "total_duration": 23907312125,
+        "done_reason": "stop",
+        "tokens_per_second": 17.8
+      },
+      "error": "",
+      "feedback_in": "R4 主训练合计 20 分钟，上限 18"
+    },
+    {
+      "ts": "2026-12-13T19:50:18.818",
+      "node": "normalize",
+      "what": "总时长 22 分钟，偏离 30 超过 25%，不自动改写"
+    },
+    {
+      "ts": "2026-12-13T19:50:18.829",
+      "node": "rule_check",
+      "what": "规则核对：1 处硬约束不过 → 总时长 22 分钟，要求 30±1",
+      "seconds": 0.0094
+    },
+    {
+      "ts": "2026-12-13T19:50:21.698",
+      "node": "llm_review",
+      "what": "核对员（qwen3:4b）：safe=True，0 条意见",
+      "seconds": 2.87,
+      "model_meta": {
+        "eval_count": 46,
+        "eval_duration": 1571893000,
+        "load_duration": 9237750,
+        "prompt_eval_count": 787,
+        "total_duration": 2854323917,
+        "done_reason": "stop",
+        "tokens_per_second": 29.3
+      }
+    },
+    {
+      "ts": "2026-12-13T19:50:22.676",
+      "node": "therapist_review",
+      "what": "治疗师：退回——患者今天肩痛加重，所有抬臂动作限位降到 90° 以内；主训练去掉握力球，只留够取类动作。"
+    },
+    {
+      "ts": "2026-12-13T19:50:56.881",
+      "node": "generate",
+      "what": "第 4 次生成，模型 qwen2.5-coder:7b",
+      "attempt": 4,
+      "model": "qwen2.5-coder:7b",
+      "fallback": false,
+      "seconds": 34.21,
+      "model_meta": {
+        "eval_count": 381,
+        "eval_duration": 33810449000,
+        "load_duration": 5390584,
+        "prompt_eval_count": 816,
+        "total_duration": 34189949292,
+        "done_reason": "stop",
+        "tokens_per_second": 11.3
+      },
+      "error": "",
+      "feedback_in": "患者今天肩痛加重，所有抬臂动作限位降到 90° 以内；主训练去掉握力球，只留够取类动作。；总时长 22 分钟，要求 30±1"
+    },
+    {
+      "ts": "2026-12-13T19:50:56.887",
+      "node": "normalize",
+      "what": "时长归一化：25 → 30 分钟（按比例缩放，单块最大改动 2 分钟）"
+    },
+    {
+      "ts": "2026-12-13T19:50:56.900",
+      "node": "rule_check",
+      "what": "规则核对：1 处硬约束不过 → R4 主训练合计 20 分钟，上限 18",
+      "seconds": 0.0113
+    },
+    {
+      "ts": "2026-12-13T19:51:32.533",
+      "node": "llm_review",
+      "what": "核对员（qwen3:4b）：safe=True，0 条意见",
+      "seconds": 35.63,
+      "model_meta": {
+        "eval_count": 52,
+        "eval_duration": 1820752000,
+        "load_duration": 20665666,
+        "prompt_eval_count": 755,
+        "total_duration": 35609487375,
+        "done_reason": "stop",
+        "tokens_per_second": 28.6
+      }
+    },
+    {
+      "ts": "2026-12-13T19:51:33.448",
+      "node": "therapist_review",
+      "what": "治疗师：通过"
+    },
+    {
+      "ts": "2026-12-13T19:51:33.449",
+      "node": "report",
+      "what": "训练报告已生成 96a3ed4f43c648c0"
+    }
+  ],
+  "check": {
+    "rules": "演示用示例规则 v1（非临床审核）",
+    "S1": {
+      "pass": true,
+      "total_minutes": 30
+    },
+    "S2": {
+      "pass": false,
+      "violations": [
+        "R4 主训练合计 20 分钟，上限 18"
+      ],
+      "main_minutes": 20
+    },
+    "S3": {
+      "pass": true,
+      "warnings": [],
+      "stage": 4
+    },
+    "S5": {
+      "pass": true,
+      "count": 8,
+      "ungrounded": []
+    },
+    "S6": {
+      "pass": true,
+      "hits": []
+    },
+    "hard_ok": false,
+    "all_ok": false
+  },
+  "review": {
+    "safe": true,
+    "issues": [],
+    "summary": "处方符合安全要求，总时长30分钟，无超安全角度动作，助力比例0.5与分期相称，无禁忌动作。"
+  },
+  "normalize": {
+    "applied": true,
+    "before": [
+      5,
+      10,
+      7,
+      3
+    ],
+    "after": [
+      6,
+      12,
+      8,
+      4
+    ],
+    "ratio": 1.2,
+    "max_change": 2
+  },
+  "prescription": {
+    "warmup": [
+      {
+        "action": "肩前屈",
+        "device": "上肢康复机器人",
+        "minutes": 6,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 120,
+        "rom_joint": "肩前屈",
+        "target": "热身"
+      }
+    ],
+    "main": [
+      {
+        "action": "伸肘",
+        "device": "上肢康复机器人",
+        "minutes": 12,
+        "reps": null,
+        "assistance": 0.5,
+        "rom_limit_deg": 150,
+        "rom_joint": "肘伸展",
+        "target": "重点训练"
+      },
+      {
+        "action": "伸手够取",
+        "device": "任务导向训练套件",
+        "minutes": 8,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": null,
+        "rom_joint": "无",
+        "target": "重点训练"
+      }
+    ],
+    "cooldown": [
+      {
+        "action": "肩前屈",
+        "device": "上肢康复机器人",
+        "minutes": 4,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 120,
+        "rom_joint": "肩前屈",
+        "target": "放松"
+      }
+    ],
+    "patient_note": "注意肩痛，避免过度用力",
+    "evidence": [
+      "brunnstrom=IV",
+      "fma_ue=38/66",
+      "rom=肩前屈120°，肘0°~150°",
+      "pain=VAS 3",
+      "subluxation=I度",
+      "moca=24",
+      "goal=本次30分钟，重点练伸肘和伸手够取",
+      "tolerance=单次可耐受30分钟"
+    ]
+  },
+  "attempts": 4,
+  "returns": 1,
+  "effective_model": "qwen2.5-coder:7b",
+  "fallback_used": false
+}

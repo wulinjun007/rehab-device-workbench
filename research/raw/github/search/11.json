@@ -1,0 +1,288 @@
+{
+  "q": "range of motion exercise",
+  "total": 26,
+  "items": [
+    {
+      "full_name": "KinesteX/KinesteX-SDK-ReactNative",
+      "stars": 14,
+      "desc": "Powerful motion analysis & tracking React SDK that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2026-10-09T20:57:25Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "reactnative",
+        "sdk"
+      ]
+    },
+    {
+      "full_name": "KinesteX/KinesteX-SDK-Swift",
+      "stars": 6,
+      "desc": "Powerful motion analysis & tracking Swift SDK that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2026-11-05T15:12:43Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "sdk",
+        "swift",
+        "swiftui"
+      ]
+    },
+    {
+      "full_name": "sheikhbadar/IM-WSHA-Dataset",
+      "stars": 5,
+      "desc": "We have introduced a smart home dataset using three triaxial IMU(inertial measurement unit) sensors attached to the subject wrist, chest, and thigh region to capture important aspects of human motion. The dataset represents motion data captured while subjects are involved in performing 11 different (static and dynamic) smart home activities: Using Computer (1min), phone conversation (1 min), vacuum cleaning (1min), reading book (1 min), watching tv(1 min) , ironing (1 min), walking (1 min), exercise (1 min), cooking (1 min), drinking (20 times), brushing hair (20 times). The subjects involved both young and old volunteers who aged between 19-60 with having weight ranging between 55-85 kgs. Due to multi-sensor environment, most of the movements in activities are highly similar to each other, which make this dataset quite challenging. - Dataset includes 220 sequences of inertial data from three body worn inertial measurement unit sensors with variable time duration (between 45s to 60s) - For training the system, we used 10 subjects who performed activities in repetitive in nature. - In testing sets, we used a combination of repetitive and passive movement from each activity set. ",
+      "pushed_at": "2026-12-04T16:01:21Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KinesteX/KinesteX-Swift-Demo",
+      "stars": 4,
+      "desc": "Powerful motion analysis & tracking Swift SDK that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2026-07-14T09:08:21Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "motion",
+        "motion-ana",
+        "motion-detection",
+        "rehab"
+      ]
+    },
+    {
+      "full_name": "KinesteX/KinesteX-SDK-Flutter",
+      "stars": 4,
+      "desc": "Powerful motion analysis & tracking Flutter SDK that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2026-07-14T09:07:03Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "flutter",
+        "sdk"
+      ]
+    },
+    {
+      "full_name": "KinesteX/KinesteX-SDK-Kotlin",
+      "stars": 4,
+      "desc": "Powerful motion analysis & tracking Kotlin SDK that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2026-11-05T15:17:31Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "kotlin",
+        "sdk"
+      ]
+    },
+    {
+      "full_name": "V-m1r/KinesteX-AI-Fitness-SDK",
+      "stars": 1,
+      "desc": "Powerful motion analysis & tracking library that easily integrates into your platform. Ready made Workouts, Plans, AI assessments, movement & exercise rep-count, movement calorie-burn rate, workout performance metrics, app engagement tracking, range of motion, fatigue detection, fall detection, injury prevention, posture & alignment monitoring",
+      "pushed_at": "2025-12-25T14:25:10Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "fitness",
+        "motion-analysis",
+        "physiotherapy",
+        "real-time-analytics"
+      ]
+    },
+    {
+      "full_name": "ohksith/Workout-Form-Checker",
+      "stars": 1,
+      "desc": "This project aims to develop a full-stack web application that provides real-time feedback on exercise quality based on time under tension and range of motion.  The goal is to create a free, user-friendly tool that enhances workout efficiency and form, making exercise guidance more accessible.",
+      "pushed_at": "2024-11-15T17:53:27Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Wissem-Sahli-Engineer/GYM-Range-Of-Motion-CV",
+      "stars": 0,
+      "desc": "A modern, 🏋🏻‍♀️, high-precision computer vision pipeline designed to track, measure, and visualize joint range of motion (ROM) in real-time during exercise video playback.",
+      "pushed_at": "2026-07-15T21:58:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "silheom/MotionAngle",
+      "stars": 0,
+      "desc": "AI-based exercise motion and joint range of motion analysis web app",
+      "pushed_at": "2026-09-14T09:18:23Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "m-soldo/mediapipe_exercise",
+      "stars": 0,
+      "desc": "Tracking range of motion and number of repetitions for pullups, pushups and squats",
+      "pushed_at": "2023-03-16T13:35:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dhanujdev/bendro",
+      "stars": 0,
+      "desc": "bend, flexibility full range of motion free copilot ai exercise",
+      "pushed_at": "2026-04-18T22:03:42Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dfourmarvel/posekit",
+      "stars": 0,
+      "desc": "Procedural 2D figure animation for exercise demonstration. Range of motion is a parameter, not a pre-rendered frame.",
+      "pushed_at": "2026-11-17T18:40:02Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "animation",
+        "exercise",
+        "fitness",
+        "inverse-kinematics",
+        "physiotherapy"
+      ]
+    },
+    {
+      "full_name": "AvyayaKumar/exercise-form-checker",
+      "stars": 0,
+      "desc": "Upload a workout video, get pose tracking and form feedback: YOLOv8n-pose fine-tuned on Penn Action (15 movement types), plus a joint-angle and range-of-motion scoring layer. Streamlit app.",
+      "pushed_at": "2026-09-26T06:13:15Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DrGonzo79/fitform-ai",
+      "stars": 0,
+      "desc": "Real-time exercise recognition & range-of-motion analysis — Edge AI (Jetson Orin Nano + OAK-D Lite) with Azure AI Foundry coaching",
+      "pushed_at": "2026-10-24T03:45:18Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "andreibucur1/exercise-analyzer",
+      "stars": 0,
+      "desc": "Flask web app that grades gym-exercise form from a video: MediaPipe Pose tracks joint angles, detects each rep and scores its range of motion out of 10, and GPT-4o (via GitHub Models) writes short feedback. Supports bicep curl, tricep extension, lateral raise, shoulder press and leg press, with per-user progress charts.",
+      "pushed_at": "2026-11-24T18:51:22Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MD-Irfan19/PhysioAR",
+      "stars": 0,
+      "desc": "PhysioAR is an AI-powered physiotherapy exercise analysis system that uses real-time pose estimation, joint angle tracking, range-of-motion measurement, compensation detection, repetition counting, and exercise quality scoring to provide visual feedback during rehabilitation exercises.",
+      "pushed_at": "2026-10-23T07:18:41Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "fastapi",
+        "healthcare-ai",
+        "mediapipe",
+        "opencv",
+        "physiotherapy"
+      ]
+    },
+    {
+      "full_name": "kip23theo/ai-enabled-wearable-muscle-monitoring-and-rehabilitation",
+      "stars": 0,
+      "desc": "A wearable EMG and accelerometer-based muscle monitoring and rehabilitation system featuring real-time movement tracking, 3D arm visualization, range-of-motion assessment, exercise progress monitoring, and machine learning-based muscle injury risk prediction.",
+      "pushed_at": "2026-11-13T08:55:47Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aravindseelam/Rehab-Vision",
+      "stars": 0,
+      "desc": "Real-time rehabilitation assessment powered by MediaPipe Pose + Flask + vanilla JS. Point a webcam at a patient, select an exercise, press START — instant joint angle tracking, rep counting, range-of-motion analysis, and coaching feedback in your browser.",
+      "pushed_at": "2026-05-11T05:51:06Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "LNakai-OSU/limber",
+      "stars": 0,
+      "desc": "Find exercises/stretches for pain or stiffness three ways: semantic text search, a real anatomical muscle chart (wger.de illustrations), or a browser-only MediaPipe range-of-motion screen - plus an on-demand 3D joint-rig viewer per exercise",
+      "pushed_at": "2026-09-29T22:15:25Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Singhpyush45/NavGati",
+      "stars": 0,
+      "desc": "NavGati turns an ordinary laptop or phone camera into a contactless movement-measurement tool for rehabilitation exercises. The patient performs a prescribed exercise in front of the camera; NavGati detects body landmarks in the browser, measures the joint angle frame by frame, counts complete repetitions, computes range of motion (ROM).",
+      "pushed_at": "2026-11-23T16:45:33Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ddarshanreddy/REHAB-AI-PHYSIOTHERAPY-",
+      "stars": 0,
+      "desc": "PhysioNova is an AI-powered physiotherapy platform that uses real-time pose estimation to monitor rehabilitation exercises and provide instant posture correction and performance feedback. The system tracks metrics such as accuracy, repetitions, range of motion, and stability, while enabling physiotherapists to remotely monitor the patients exercise",
+      "pushed_at": "2026-06-30T17:24:13Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MANAHAM/LALA",
+      "stars": 0,
+      "desc": "a giant-set routine and a more standard straight-set routine.I varied my range of motion for alternate workouts, using partial movements performed very slowly with intense concentration one time, then full-range explosive movements the next, with cheat reps for the final set. Whatever part of the biceps one technique didn’t pump to capacity, the other technique would.Within each workout, the reps varied. My first exercise was.",
+      "pushed_at": "2017-10-30T09:47:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MANAHAM/MANAHAM",
+      "stars": 0,
+      "desc": "a giant-set routine and a more standard straight-set routine.I varied my range of motion for alternate workouts, using partial movements performed very slowly with intense concentration one time, then full-range explosive movements the next, with cheat reps for the final set. Whatever part of the biceps one technique didn’t pump to capacity, the other technique would.Within each workout, the reps varied. My first exercise was.http://www.ineedmotivations.com/alpha-hard-reload/",
+      "pushed_at": "2017-10-30T09:48:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "physiotherapychiropractor/physifeedback",
+      "stars": 0,
+      "desc": "A physiotherapy management application that, using the MediaPipe Pose API and training it using exercise photos and k-nearest neighbours classification, can recognize physiotherapy exercises and provide feedback on form, reps, and range of motion to help patients perform physiotherapy exercises correctly to prevent injury and aid in regaining mobility. #ai #healthcare #ml #physiotherapy #posetracking",
+      "pushed_at": "2022-04-15T13:27:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mumbaishoulder/Shoulder-fractures-in-an-elderly-age-group-Need-for-shoulder-replacement-surgery",
+      "stars": 0,
+      "desc": "In recent times, proximal humerus fractures are becoming relatively common among the elderly. Comprising of around 4-5% of all fractures, the condition is known to be common among women. This has become a worrying concern as such fragility fractures can severely hamper an active lifestyle of the afflicted elderly populace.   To treat the injury, the first course of action is to immediately immobilize the fracture and secure an orthopedic opinion, following which the next course of action shall be set in motion by the concerned authorities. In most cases, potent analgesia shall be administered by the physician as temporary treatment for shoulder pain.    Most of the minimally displaced proximal humerus fractures in people above 65 years of age will unite uneventfully and the outcomes will be good. However, sometimes these fractures are moderately to severely displaced and may be accompanied with a head dislocation.   The bone of contention is the highly comminuted and displaced fractures, which can pose a significant challenge for the treating physician.  Recent literature suggests that in the elderly age group, the displaced proximal humerus fractures can also be treated conservatively with outcomes that are comparable to those of a shoulder hemi replacement. What that means is that the average shoulder flexion attained will be around 90-100 degrees in both the scenarios. Sometimes the fractures that are treated non-operatively will not unite. Those fractures will then have to be operated upon and either replaced or fixed with plate etc.  However, sometimes the individual wants a good functioning shoulder with more range of movements that can be achieved with conservative treatment. In such a scenario, a reverse shoulder replacement is justified for an elderly patient with increased demands. After a reverse shoulder replacement, the range of movements mostly return with 3-4 months of exercise and typically good overhead movements are very much possible.   But kindly pay heed to this word of caution when it comes to reverse shoulder replacement. If the replacement fails sometime in the future, the revision is fraught with many complications. Sometimes, even a hemi-replacement can result in failure. In such cases, there might arise a need for a reverse shoulder replacement which again is known to have a very high complication rate. So the path to reverse shoulder replacement surgery can prove to be extremely rewarding, this course of action should be chosen carefully only after giving a good thought to the potential risks involved in such procedures.",
+      "pushed_at": "2017-02-17T16:20:02Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "full_name": "opensim-org/opensim-core",
+  "html_url": "https://github.com/opensim-org/opensim-core",
+  "description": "SimTK OpenSim C++ libraries and command-line applications, and Java/Python wrapping.",
+  "stargazers_count": 1179,
+  "forks_count": 420,
+  "open_issues_count": 387,
+  "language": "C++",
+  "archived": false,
+  "created_at": "2014-06-12T16:57:56Z",
+  "pushed_at": "2026-12-13T06:38:54Z",
+  "default_branch": "main",
+  "homepage": "https://opensim.stanford.edu",
+  "license": "Apache-2.0",
+  "topics": [
+    "biological-simulations",
+    "biomechanics",
+    "computational-biology",
+    "computational-science",
+    "engineering",
+    "musculoskeletal-models",
+    "science",
+    "simulation"
+  ],
+  "query": "opensim-org/opensim-core",
+  "latest_release": {
+    "tag": "4.6",
+    "published_at": "2026-07-09T16:13:14Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/opensim-org/opensim-core/blob/main/README.md",
+    "blob_sha": "bd4f7487ba457bf009fe7b1ef8143e118b6e6619"
+  }
+}

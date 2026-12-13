@@ -1,0 +1,179 @@
+{
+  "measured_at": "2026-12-13T12:24:38.277Z",
+  "base": "http://127.0.0.1:51846/",
+  "pages": {
+    "index.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 804,
+      "dcl_ms": 853,
+      "load_ms": 935,
+      "lcp_ms": 804,
+      "cls": 0,
+      "longtasks": [
+        52
+      ],
+      "html_bytes": 26156,
+      "html_transfer": 26456,
+      "dom_nodes": 306,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 26245,
+          "transfer": 26545,
+          "ms": 488
+        },
+        {
+          "name": "video-poster.jpg",
+          "type": "video",
+          "bytes": 43132,
+          "transfer": 43432,
+          "ms": 709
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 11848,
+          "transfer": 12148,
+          "ms": 399
+        }
+      ],
+      "requests": 4,
+      "js_bytes": 11848,
+      "css_bytes": 26245,
+      "wall_ms": 3448
+    },
+    "workflows.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 732,
+      "dcl_ms": 1051,
+      "load_ms": 1051,
+      "lcp_ms": 732,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 108172,
+      "html_transfer": 108472,
+      "dom_nodes": 2333,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 26245,
+          "transfer": 26545,
+          "ms": 408
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 11848,
+          "transfer": 12148,
+          "ms": 219
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 11848,
+      "css_bytes": 26245,
+      "wall_ms": 3562
+    },
+    "trials.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 636,
+      "dcl_ms": 619,
+      "load_ms": 619,
+      "lcp_ms": 636,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 32335,
+      "html_transfer": 32635,
+      "dom_nodes": 810,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 26245,
+          "transfer": 26545,
+          "ms": 277
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 11848,
+          "transfer": 12148,
+          "ms": 218
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 11848,
+      "css_bytes": 26245,
+      "wall_ms": 3130
+    },
+    "strategy.html": {
+      "ttfb_ms": 153,
+      "fcp_ms": 656,
+      "dcl_ms": 638,
+      "load_ms": 639,
+      "lcp_ms": 656,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 15869,
+      "html_transfer": 16169,
+      "dom_nodes": 241,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 26245,
+          "transfer": 26545,
+          "ms": 348
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 11848,
+          "transfer": 12148,
+          "ms": 278
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 11848,
+      "css_bytes": 26245,
+      "wall_ms": 3160
+    },
+    "risks.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 660,
+      "dcl_ms": 650,
+      "load_ms": 650,
+      "lcp_ms": 660,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 18750,
+      "html_transfer": 19050,
+      "dom_nodes": 394,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 26245,
+          "transfer": 26545,
+          "ms": 341
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 11848,
+          "transfer": 12148,
+          "ms": 277
+        }
+      ],
+      "requests": 3,
+      "js_bytes": 11848,
+      "css_bytes": 26245,
+      "wall_ms": 3164
+    }
+  },
+  "conditions": {
+    "network": "1.6 Mbps 下行，150 ms 往返，每秒 150 个新连接",
+    "cpu": "4 倍降速"
+  }
+}

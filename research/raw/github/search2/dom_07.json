@@ -1,0 +1,548 @@
+{
+  "q": "UI-PRISM",
+  "total": 497,
+  "items": [
+    {
+      "full_name": "PrismLibrary/Prism",
+      "stars": 6886,
+      "desc": "Prism is a framework for building loosely coupled, maintainable, and testable XAML applications in WPF, Xamarin Forms, and Uno / Win UI Applications..",
+      "pushed_at": "2026-12-12",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "c-sharp",
+        "hacktoberfest",
+        "mvvm",
+        "prism",
+        "visual-studio",
+        "wpf"
+      ]
+    },
+    {
+      "full_name": "AvaloniaCommunity/Prism.Avalonia",
+      "stars": 408,
+      "desc": "Prism Avalonia UI framework. Super charge your cross-platform apps with IoC, navigation, and more! Sponsored by Suess Labs. Prism is based on Microsoft patterns",
+      "pushed_at": "2026-11-15",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "avalonia",
+        "csharp",
+        "dependency-injection",
+        "dotnet",
+        "dotnetcore",
+        "mvvm"
+      ]
+    },
+    {
+      "full_name": "ashshay/TiebaFrosted",
+      "stars": 354,
+      "desc": "贴吧客户端，prism_ui 液态玻璃设计语言，Flutter 实现。TiebaLite 的 Flutter 重写版。",
+      "pushed_at": "2026-12-13",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ninsent/Ore-UI-theme-pack",
+      "stars": 344,
+      "desc": "Minecraft Bedrock inspired Ore UI theme for Prism Launcher.",
+      "pushed_at": "2026-09-18",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ashshay/hobo",
+      "stars": 188,
+      "desc": "Hobo — 微博客户端，prism_ui 设计语言，Flutter 实现",
+      "pushed_at": "2026-12-08",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "chen08209/prism_ui",
+      "stars": 92,
+      "desc": "A distinctive iOS-style UI library for Flutter, in every color you can pick.",
+      "pushed_at": "2026-12-11",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "steve600/PrismMahAppsSample",
+      "stars": 83,
+      "desc": "Modular application sample based on the PRISM-Library and MahApps.Metro as UI",
+      "pushed_at": "2015-10-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ashshay/bifu",
+      "stars": 64,
+      "desc": "Bifu — 基于 Zhihu++ 协议与 prism_ui 设计语言的 Flutter 知乎客户端",
+      "pushed_at": "2026-12-10",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "hinojosachapel/DynamicModules",
+      "stars": 49,
+      "desc": "Dynamic Modules with Prism and the Modern UI for WPF toolkit",
+      "pushed_at": "2018-12-26",
+      "license": "MS-PL",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jerommiole/pinoy-overflow",
+      "stars": 41,
+      "desc": "React | TypeScript | NextJS | MongoDB | Tailwind CSS | Clerk | shadcn/ui | Prism | zod",
+      "pushed_at": "2026-08-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "redbaron76/nextjs-api-routes-prisma-yup-chakra-ui",
+      "stars": 31,
+      "desc": "An experimental full-stack React boilerplate involving Next.js API routes, react-query, Prisma 2, Yup and Chakra UI",
+      "pushed_at": "2020-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "trycatchfinnally/NeteaseCloudMusic",
+      "stars": 27,
+      "desc": "网易云音乐的wpf实现，基于prism mvvm架构，UI及功能完全与官方UWP一致",
+      "pushed_at": "2022-12-08",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jiaqianjing/ComfyUI-Prism",
+      "stars": 21,
+      "desc": "ComfyUI 中使用商业模型绘图（GPT-Image, MJ, Recraft, Ideogram 等）",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aihubpro/yowao",
+      "stars": 21,
+      "desc": "Yowao Navigation Pro 是一款基于 WordPress 开发的高性能导航主题。它采用了独特的“棱镜”视觉风格（Prism UI），集成了银行级 CSRF 安全防护，并针对国内网络环境进行了深度优化。  它不仅仅是一个导航站，更是一个属于你的个性化网络入口。支持 iOS 风格锁屏时钟、3D 玻璃拟态卡片",
+      "pushed_at": "2026-01-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "yowao-navigation-pro"
+      ]
+    },
+    {
+      "full_name": "uinika/UINIO-Cubic-Prism",
+      "stars": 20,
+      "desc": "Cubic Prism Displayer base on ESP32-PICO-D4 & MPU6050.",
+      "pushed_at": "2023-01-29",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arduino",
+        "esp32",
+        "esp32-arduino"
+      ]
+    },
+    {
+      "full_name": "VdustR/example-material-ui-mdx",
+      "stars": 19,
+      "desc": "Material UI MDX with Prism Example",
+      "pushed_at": "2022-01-05",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "jsx",
+        "markdown",
+        "material-ui",
+        "mdx",
+        "prism",
+        "react"
+      ]
+    },
+    {
+      "full_name": "csuyincs-creator/prism-glass",
+      "stars": 14,
+      "desc": "Prism Glass / 棱镜玻璃 — 深色玻璃 UI 设计系统，可整体切换的调色引擎",
+      "pushed_at": "2026-09-06",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "prismicio/prismic-toolbar",
+      "stars": 13,
+      "desc": "An embeddable UI for Prismic content and previews directly on your website.",
+      "pushed_at": "2026-12-07",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PurpleGray/Prism.Avalonia",
+      "stars": 12,
+      "desc": "Prism framework support for Avalonia UI",
+      "pushed_at": "2019-06-25",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "avalonia",
+        "csharp",
+        "dotnetcore",
+        "linux",
+        "prism",
+        "wpf"
+      ]
+    },
+    {
+      "full_name": "learnToEarnWithSrikanth/FlipZon",
+      "stars": 12,
+      "desc": "Welcome to FLIPZON, an advanced E-Commerce application developed using .NET MAUI. Inspired by the best features of Amazon and Flipkart, FLIPZON brings a seamles",
+      "pushed_at": "2024-03-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Quartz/interface",
+      "stars": 8,
+      "desc": "The home of Prism UI, Quartz's React component library",
+      "pushed_at": "2022-08-09",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "component-library",
+        "react",
+        "storybook"
+      ]
+    },
+    {
+      "full_name": "EduardoFerronato/DashGo",
+      "stars": 6,
+      "desc": "Rocketseat Project - with Next.js, Chakra.ui, Prismic CMS",
+      "pushed_at": "2022-04-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Itssanthoshhere/Fizzi",
+      "stars": 6,
+      "desc": "Fizzi 🥤 – A 3D Soda Can Web Experience with Next.js & Prismic Interactive 3D soda can animations built with React Three Fiber, powered by Prismic CMS, and deplo",
+      "pushed_at": "2025-07-22",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "3d-graphics",
+        "animated-ui",
+        "cms",
+        "drei",
+        "nextjs",
+        "portfolio"
+      ]
+    },
+    {
+      "full_name": "AccentureRapid/SuperRocket",
+      "stars": 6,
+      "desc": "Super Rocket is a framework for a WPF modular application based on the Prism Library and the Modern UI for WPF (MUI) Toolkit. It is a proof of concept for creat",
+      "pushed_at": "2017-05-24",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ramlaxmanyadav/active_admin_prism",
+      "stars": 6,
+      "desc": "Active Admin theme built on the Prism design system — swaps in a purple/lavender palette, refined typography, and subtle motion (animated backgrounds, gradient ",
+      "pushed_at": "2026-10-16",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "qingkong9579/fltier",
+      "stars": 5,
+      "desc": "EasyTier Android client built with Flutter + prism_ui, UI modelled on FlClash",
+      "pushed_at": "2026-11-29",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "air-yan/orrery-smoked-prism",
+      "stars": 5,
+      "desc": "Orrery Smoked Prism — Smoked Obsidian optical UI, cosmic horizon aurora, 1.5px prismatic rim sheen, and built-in Orrery Knowledge Orbit & Vault Analytics Dashbo",
+      "pushed_at": "2026-12-08",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "brat",
+        "dark-theme",
+        "glassmorphism",
+        "obsidian",
+        "obsidian-plugin",
+        "obsidian-theme"
+      ]
+    },
+    {
+      "full_name": "furqansafdar/PRISM_MahApps-Sample",
+      "stars": 4,
+      "desc": "Modular application sample with the PRISM Library and MahApps.Metro UI",
+      "pushed_at": "2019-12-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mogstendev/prisma-ui-master",
+      "stars": 4,
+      "desc": "",
+      "pushed_at": "2022-04-03",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "notadilnaqvi/zap",
+      "stars": 4,
+      "desc": "ZAP is where I experiment with Next.js, Tailwind, Radix UI, Storybook, Commercetools, Algolia, Prismic",
+      "pushed_at": "2025-04-28",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "swsgbl/penguin-tui",
+      "stars": 4,
+      "desc": "Claude Code-style full-screen terminal UI for PenguinHarness — zero new dependencies, bilingual (en/zh), pickers, Web-compatible markers. Apache-2.0 derivative ",
+      "pushed_at": "2026-09-21",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "steve600/VersatileMediaManager",
+      "stars": 4,
+      "desc": "A universal media manager for different media sources like Kodi, a PVR (like VU+ or Dreambox), local harddisk and others. For the implementation some open sourc",
+      "pushed_at": "2015-11-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "erikbdev/PrismUI",
+      "stars": 3,
+      "desc": "Control your MSI Laptop SteelSeries peripherals on macOS & Linux!",
+      "pushed_at": "2025-03-23",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "hackintosh",
+        "key-rgb-keyboards",
+        "macos",
+        "msi-laptop",
+        "steelseries"
+      ]
+    },
+    {
+      "full_name": "shyboytm/prisma-ui",
+      "stars": 3,
+      "desc": "A beautiful and minimal dark UI theme for Atom",
+      "pushed_at": "2016-07-24",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SANGMISKAR/prism_app",
+      "stars": 3,
+      "desc": "Prism Flutter App – Frontend for the Prism AI Image Colorization project. Upload, edit, and download colorized photos with a modern, minimal UI. Works with the ",
+      "pushed_at": "2026-12-06",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lildengzi/agentLauncher",
+      "stars": 3,
+      "desc": "Manage AI agents the way Prism Launcher manages Minecraft instances — sandboxed instances, per-instance keys & .env, a plugin hub, and launch straight into the ",
+      "pushed_at": "2026-09-02",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "CD4356/leaf-blog-pages",
+      "stars": 3,
+      "desc": "基于semantic ui前端ui框架快速搭建的个人博客页面，里面集成了markdown编辑器、particles.js炫酷粒子背景、prism代码高亮、tocbot目录生成、animates动画效果、waypoints滚动侦测、jquery.scrollTo平滑滚动、qrcode二维码等使用的前端插件，对于有意于搭建",
+      "pushed_at": "2022-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mymaizi/MaiziWPF",
+      "stars": 3,
+      "desc": "MaiziWPF 是一个使用 WPF（.NET 10） 技术栈构建的桌面端后台管理系统，参考了 若依（RuoYi-Vue-Plus） 管理系统的功能设计理念，并借鉴了 ABP（Volo.Abp） 框架的模块化分层架构思想。项目采用 Prism 实现 MVVM 模式与模块化加载，使用 Material Design Th",
+      "pushed_at": "2026-10-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rajdubeymac/PrismaPhotoEffectsSwiftUI",
+      "stars": 2,
+      "desc": "",
+      "pushed_at": "2022-12-01",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "luisfarfan/prism-ui",
+      "stars": 2,
+      "desc": "Native beauty. Engineered performance. An adaptive design system for Rust desktop apps on GPUI, with real Liquid Glass on macOS and four visual languages.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "desktop",
+        "gpui",
+        "liquid-glass",
+        "macos",
+        "rust"
+      ]
+    },
+    {
+      "full_name": "flofloflo25/ComfyUI_Prism",
+      "stars": 2,
+      "desc": "",
+      "pushed_at": "2026-06-22",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Chiron-404/agy-prism-ui",
+      "stars": 2,
+      "desc": "Antigravity 桌面端插件：四语界面（简中/繁中/EN/日本語）、Optical UI、Insights 用量热力图、Overview 遥测、Prism Lens 与三通道热更新 | 4-language UI (ZH/EN/JA), Optical UI, Insights heatmap, Overview",
+      "pushed_at": "2026-12-13",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "antigravity",
+        "antigravity-plugin",
+        "chinese",
+        "developer-tools",
+        "i18n",
+        "japanese"
+      ]
+    },
+    {
+      "full_name": "xm6018924/BSAI-ComfyUI-Prism",
+      "stars": 2,
+      "desc": "BSAI ComfyUI Prism - Native 2K Joint Video-Audio Generation with Block Sparse Attention (BSA)",
+      "pushed_at": "2026-11-16",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "LumiNovryM/CRUD-Nextjs-Prisma-Daisy-UI",
+      "stars": 2,
+      "desc": "CRUD Application with NextJs 13 ",
+      "pushed_at": "2023-11-17",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "crud",
+        "js",
+        "nextjs-13-typescript",
+        "prisma",
+        "supabase"
+      ]
+    },
+    {
+      "full_name": "jonbilous/remix-auth0-chakra-ui-prisma-starter",
+      "stars": 2,
+      "desc": "",
+      "pushed_at": "2023-07-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Fen0l/nutsh",
+      "stars": 2,
+      "desc": "A keyboard-first terminal UI for Nutanix Prism Central, in the shape of k9s",
+      "pushed_at": "2026-11-21",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ahv",
+        "cli",
+        "crossterm",
+        "devops",
+        "homelab",
+        "k9s"
+      ]
+    },
+    {
+      "full_name": "twhiteriver5-dotcom/dsh-prism-style",
+      "stars": 2,
+      "desc": "DeepSeek Prism (黑曜棱镜) — Based on RMvdesi/obsidian-prism; optical UI theme, 3D DeepSeek brand lockup, starry effort HUD & 7-entity pixel companion suite for Deep",
+      "pushed_at": "2026-11-29",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Fi3w0/Prismarine",
+      "stars": 2,
+      "desc": "A Qt 6 Minecraft launcher UI and feature add-on for Prism Launcher. Organise instances, browse mods and modpacks, and follow your games. Requires Prism Launcher",
+      "pushed_at": "2026-11-06",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "archlinux",
+        "cpp",
+        "curseforge",
+        "gentoo",
+        "linux",
+        "macos"
+      ]
+    },
+    {
+      "full_name": "Leijunshiwoer/myprojectwpf",
+      "stars": 2,
+      "desc": ".net 8.0 使用 WPF Prism +MD UI +Sqlsugar +（ABP Webapi 前后端分离） 待增加",
+      "pushed_at": "2025-07-08",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PrismLibraries/Prism",
+      "stars": 2,
+      "desc": "Prism is a framework for building loosely coupled, maintainable, and testable XAML applications in WPF, Xamarin Forms, and Uno / Win UI Applications..",
+      "pushed_at": "2025-12-29",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

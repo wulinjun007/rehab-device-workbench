@@ -1,0 +1,37 @@
+{
+  "full_name": "humanlayer/humanlayer",
+  "html_url": "https://github.com/humanlayer/humanlayer",
+  "description": "multiplayer coding agent workspace",
+  "stargazers_count": 13037,
+  "forks_count": 1114,
+  "open_issues_count": 38,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2024-08-05T21:26:44Z",
+  "pushed_at": "2026-12-06T20:36:41Z",
+  "default_branch": "main",
+  "homepage": "https://humanlayer.dev/code",
+  "license": "Apache-2.0",
+  "topics": [
+    "agents",
+    "ai",
+    "amp",
+    "claude-code",
+    "codex",
+    "human-in-the-loop",
+    "humanlayer",
+    "llm",
+    "llms",
+    "opencode"
+  ],
+  "query": "humanlayer/humanlayer",
+  "latest_release": {
+    "tag": "pro-0.20.0",
+    "published_at": "2025-12-23T05:08:05Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/humanlayer/humanlayer/blob/main/README.md",
+    "blob_sha": "21d8a2be07867eb1f49b61b005dabb6ac0c933aa"
+  }
+}

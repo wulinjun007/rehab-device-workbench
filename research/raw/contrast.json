@@ -1,0 +1,62 @@
+[
+  {
+    "pair": "正文次要文字",
+    "ratio": 5.07,
+    "pass": true
+  },
+  {
+    "pair": "浅灰底上的次要文字",
+    "ratio": 4.66,
+    "pass": true
+  },
+  {
+    "pair": "链接",
+    "ratio": 5.57,
+    "pass": true
+  },
+  {
+    "pair": "按钮文字",
+    "ratio": 4.7,
+    "pass": true
+  },
+  {
+    "pair": "深色区块引导语",
+    "ratio": 8.16,
+    "pass": true
+  },
+  {
+    "pair": "深色区块链接",
+    "ratio": 6.96,
+    "pass": true
+  },
+  {
+    "pair": "徽标：通过",
+    "ratio": 5.71,
+    "pass": true
+  },
+  {
+    "pair": "徽标：受限",
+    "ratio": 5.66,
+    "pass": true
+  },
+  {
+    "pair": "徽标：信息",
+    "ratio": 6.09,
+    "pass": true
+  },
+  {
+    "pair": "表格表头",
+    "ratio": 4.66,
+    "pass": true
+  },
+  {
+    "pair": "命令块文字",
+    "ratio": 15.46,
+    "pass": true
+  },
+  {
+    "pair": "浅色说明文字",
+    "ratio": 4.86,
+    "pass": true
+  }
+]

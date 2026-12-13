@@ -1,0 +1,35 @@
+{
+  "full_name": "janhq/jan",
+  "html_url": "https://github.com/janhq/jan",
+  "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+  "stargazers_count": 46631,
+  "forks_count": 3353,
+  "open_issues_count": 614,
+  "language": "Rust",
+  "archived": false,
+  "created_at": "2023-08-17T02:17:10Z",
+  "pushed_at": "2026-11-23T07:01:13Z",
+  "default_branch": "main",
+  "homepage": "https://jan.ai/",
+  "license": "NOASSERTION",
+  "topics": [
+    "chatgpt",
+    "gpt",
+    "llamacpp",
+    "llm",
+    "localai",
+    "open-source",
+    "self-hosted",
+    "tauri"
+  ],
+  "query": "janhq/jan",
+  "latest_release": {
+    "tag": "v0.8.8",
+    "published_at": "2026-10-28T03:31:54Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/janhq/jan/blob/main/README.md",
+    "blob_sha": "3df69d83a5c522ac6ff3b3ecedabca8186d12e4a"
+  }
+}

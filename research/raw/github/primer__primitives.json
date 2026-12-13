@@ -1,0 +1,30 @@
+{
+  "full_name": "primer/primitives",
+  "html_url": "https://github.com/primer/primitives",
+  "description": "Color, typography, and spacing primitives in json.",
+  "stargazers_count": 425,
+  "forks_count": 69,
+  "open_issues_count": 14,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2018-04-05T22:25:02Z",
+  "pushed_at": "2026-12-10T07:09:00Z",
+  "default_branch": "main",
+  "homepage": "https://primer.style/primitives",
+  "license": "MIT",
+  "topics": [
+    "design-system",
+    "design-tokens",
+    "style-dictionary"
+  ],
+  "query": "primer/primitives",
+  "latest_release": {
+    "tag": "@primer/primitives@11.10.1",
+    "published_at": "2026-12-07T15:27:04Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/primer/primitives/blob/main/README.md",
+    "blob_sha": "04cefecdefca4d37e74485172bc6648259cd80cb"
+  }
+}

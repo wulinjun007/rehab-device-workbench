@@ -1,0 +1,308 @@
+{
+  "q": "physical therapy",
+  "total": 1360,
+  "items": [
+    {
+      "full_name": "lortza/therapy_tracker",
+      "stars": 9,
+      "desc": "tracking log for physical therapy",
+      "pushed_at": "2026-12-10T12:51:43Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dngvmnh/Visolus",
+      "stars": 8,
+      "desc": "\"Visolus\" is a computer vision-based system designed to enhance physical therapy by providing real-time movement tracking, feedback, and voice interaction, improving rehabilitation outcomes through precise motion analysis and automation.",
+      "pushed_at": "2024-09-28T03:54:09Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "dynamic-time-warping",
+        "joint-angle-analysis",
+        "mediapipe-blazepose",
+        "motion-tracking",
+        "physical-therapy"
+      ]
+    },
+    {
+      "full_name": "Good-Humans-Inc/Pep_11labs_hack",
+      "stars": 6,
+      "desc": "Pep- your compassionate Physical Therapy Agent",
+      "pushed_at": "2025-02-24T08:08:40Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nancyhamdan/RehabAI",
+      "stars": 6,
+      "desc": "RehabAI: An AI-Powered Web App for Remote Physical Therapy",
+      "pushed_at": "2025-12-17T16:34:42Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "clinical-decision-support",
+        "deep-learning",
+        "dynamic-time-warping",
+        "human-action-evaluation",
+        "human-action-recognition",
+        "physical-therapy"
+      ]
+    },
+    {
+      "full_name": "Samudraneel-98/Cancer-Subtype-Prediction-using-Multi-Omics-Dataset",
+      "stars": 6,
+      "desc": "Importance of Cancer Subtype prediction: Cancer is a heterogeneous disease caused by chemical, physical, or genetic factors.  Identification of cancer subtypes is of great importance to facilitate cancer diagnosis  and therapy. Bioinformatics approaches have gradually taken the place of clinical observations and  pathological experiments. The development of high-throughput genome analysis techniques on the research of  cancer subtypes plays an important role in the analysis and clinical treatment  of various kinds of cancers.  Omics dataset: The process of mapping and sequencing the human genome began, new technologies have made it possible to obtain a huge number of molecular measurements within a tissue or cell.  These technologies can be applied to a biological system of interest to obtain a snapshot of the underlying biology at a resolution that has never before been possible.  Broadly speaking, the scientific fields associated with measuring such biological molecules  in a high-throughput way are called omics.Omics are novel, comprehensive approaches for analysis of complete genetic or molecular  profiles of humans and other organisms. the types of omics data that can be used to develop an omics-based test are discussed below: genomics, proteomics, transcriptomics and metabolomics. Importance of Omics Data with respect to Cancer Prediction: Accurately predicting cancer prognosis is necessary to choose precise strategies of treatment for patients. One of effective approaches in the prediction is the integration of multi-omics data, which reduces the impact of noise within single omics data. A number of methods have been proposed to integrate multi-sources data to  identify cancer subtypes in recent years.Based on these types of expression data, various computational methods have been proposed to predict cancer subtypes. It is crucial to study how to better integrate these multiple profiles of data.   Approaches of omics data concatenation: 1.Integrative NMF 2.Similarity Network Fusion 3.Joint Non Negative Matrix Factorization    Deep Learning: Deep learning is an artificial intelligence (AI) function that imitates the workings of the human brain in processing data and creating patterns for use in decision making. Deep learning is a subset of machine learning in artificial intelligence that has networks capable of learning unsupervised from data that is  unstructured or unlabeled. Hyperparameter tuning: Hyperparameter tuning works by running multiple trials in a single training job. Each trial is a complete execution of your training application with values for your chosen hyperparameters, set within limits you specify. The AI Platform Training training service keeps track of the results of each trial and makes adjustments for subsequent trials. When the job is finished,you can get a summary of all the trials along with the most effective configuration of values according to the criteria you specify.",
+      "pushed_at": "2021-01-12T19:11:27Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AneeshSachdeva/VRPhysicalTherapyCompanionAppDoctor",
+      "stars": 5,
+      "desc": "MHacks doctor companion app to our Oculus VR physical therapy project. This app allows doctors to sign in and monitor all the VR physical activity of their patients. ",
+      "pushed_at": "2015-01-18T17:34:33Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dungnotnull/physical-therapy-rehab-plan-agent-skill",
+      "stars": 5,
+      "desc": "🩹 An evidence-based physical therapy and rehab advisor. Designs progressive recovery roadmaps with a strict clinical safety gate and pain-monitoring rules. 🏃‍♂️",
+      "pushed_at": "2026-07-01T04:55:11Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "RealityVirtually2019/rocketpowAR",
+      "stars": 5,
+      "desc": "Starting 2019 off strong with an amazing MIT Reality Virtually project utilizing Brain Computer Interface EMG and Magic Leap Technology to create an at-home physical therapy application.",
+      "pushed_at": "2019-01-20T17:59:34Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "husseineid-mocha/FulcrumPhysio",
+      "stars": 5,
+      "desc": "FulcrumPhysio is a one of a kind physical therapy orthopedic symptom checker. This application allows therapists or patients to create and edit their own exercise programs or let the application create one based on patient responses.",
+      "pushed_at": "2021-05-29T20:39:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JihanDesai/FushichoAI-Stroke-Rehabilitation-by-CV",
+      "stars": 5,
+      "desc": "Up to 70% of post-stroke patients perform home exercises incorrectly, risking re-injury. FushichōAI turns any webcam into a live AI rehab coach. Powered by MediaPipe Pose, it tracks joint angles locally with instant voice feedback and 100% privacy—making safe physical therapy accessible to anyone, anywhere.",
+      "pushed_at": "2026-08-28T15:49:29Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "healthcare",
+        "mediapipe",
+        "pose-detection",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "physical-therapy/physical-therapy",
+      "stars": 4,
+      "desc": "물리치료 스터디 관리 API",
+      "pushed_at": "2024-03-04T01:04:13Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ExerciseCheck/electron-enabled-app",
+      "stars": 4,
+      "desc": "ExerciseCheck Server. ExerciseCheck is a remote monitoring and evaluation platform for home base physical therapy.",
+      "pushed_at": "2023-03-29T19:14:04Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "meetpotdar777/Active-Resistance-Haptic-Rehabilitation-Glove",
+      "stars": 4,
+      "desc": "An intelligent, closed-loop haptic glove for neuromuscular rehabilitation. It provides dynamic, servo-driven resistance training and real-time biometric tracking to assist in stroke and injury recovery. Engineered for adaptive, data-driven physical therapy.",
+      "pushed_at": "2026-05-08T13:33:24Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "assistive-tech",
+        "biometrics",
+        "esp32",
+        "haptics",
+        "physical-therapy"
+      ]
+    },
+    {
+      "full_name": "zhuangyh/Longitudinal-Data-Analysis",
+      "stars": 4,
+      "desc": "The data for this report are from the Diabetes Control and Complications Trial (DCCT) conducted between 1983 and 1986.  Patients with type 1 diabetes (T1D) were recruited from 29 medical centers in the U.S. and Canada, were randomized to intensive or standard therapy, and asked to complete physical exam visits for 9 years.  In this study, the objective was to identify the trajectories of weight gain, which has not been reported yet.  The investigators conceptualized that the first 3 years represents acute period in weight gain and later years represent a maintenance period.  The primary questions of interest were whether the rates of change in weight gain differ for the treatment groups, whether the rate of weight gain differs before and after 3 years of follow-up, and how A1C influences changes in weight over time.  To access the above questions, we hypothesized 1) that the association between time and rates of change in weight gain significantly depends on treatments and the annual rates of weight gain differ between the first 3 year of treatment (acute period) and after 3 years follow-up (maintenance period) in both two treatment groups; 2) that HBA1C has mediation effects and the difference of annual change between two treatment groups in acute period and/or maintenance period would shrink after adjusting HBA1C.  To test the above hypothesis, the primary outcome would be BMI and the predictors include time, treatments and other necessary factors.  In addition, it is known that the investigators picked 3 years only because it seemed like most of the weight gain happened in the first three years.  Thus, the secondary question of interest in this study was whether a change at 3 years was the right cut point.",
+      "pushed_at": "2017-01-04T17:54:44Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "hungaud/PhysicalTherapy",
+      "stars": 3,
+      "desc": null,
+      "pushed_at": "2019-03-15T04:08:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lenawuu/physio",
+      "stars": 3,
+      "desc": "A physical therapy routine app made with Flutter.",
+      "pushed_at": "2023-12-01T19:50:00Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "thiagosullivan/anatomia-palpatoria",
+      "stars": 3,
+      "desc": "Project of \"Anatomia Palpatoria Avançada\", a landingpage of a physical therapy method",
+      "pushed_at": "2022-04-26T18:52:01Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "radroof22/PtAi",
+      "stars": 3,
+      "desc": "Physical Therapy assistant using machine learning that tracks user's workouts and helps them complete them remotely",
+      "pushed_at": "2021-05-25T00:25:13Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "physical-therapy",
+        "pose-estimation",
+        "posenet",
+        "vision"
+      ]
+    },
+    {
+      "full_name": "Attivita-di-laboratorio-RAMS/BalanceBoardMenu",
+      "stars": 3,
+      "desc": "GUI for the Balance Platform System, a robotic rehabilitation device for exergame-based physical therapy, built in C# and Unity.",
+      "pushed_at": "2026-09-07T08:45:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Franchglobal2/Top-5-New-Year-Resolutions-For-A-Healthy-Living",
+      "stars": 3,
+      "desc": "The wake of the New Year 2022 reminds us to be more mindful and aware of ourselves and our lifestyles. The most common new year resolution is to start eating a healthy diet. But let us be practical; We all lose track of this resolution after January and get back to what we have always been doing. For this purpose, we must adopt a strategy that personally works for us. Having a resolution is not good enough unless we know how to apply it in life. Let us start making the changes that make us feel good about ourselves in our everyday life. January 2022 is more than just the first month of a new year—it’s a chance to start fresh, rethink your approach to wellness, and imbue your life with a new sense of purpose. Here are some resolutions we must work upon, in 2022, for a healthy year. A natural skincare routine shows the best results on your skin without side effects. Along with causing a long-lasting outcome on your skin, natural skincare products give you flawless skin and ensure that your skin stays that way. Using natural skin care products is a step in the right direction for all skin types. For combination skin types, harsh ingredients irritate both oily and dry skin. A natural skincare routine will reduce oiliness for oily skin and help reduce the effects of heat, hot showers, arid climates, and harsh soaps that trigger dry skin. One such natural product which can be a part of your natural skin-care routine is Franch Oil NH* Plus, a multipurpose ayurvedic oil with flaxseed oil and organic herbs. Franch Oil NH* Plus is effective on skin with allergies or acne and moisturizes your skin. A natural skincare routine can also help you save money on expensive acne solutions and prevent undesirable side effects like irritation. Take care of your skin naturally by following a skincare routine that gives you flawless skin, in the long run, this new year. Steps to take care of your skin on a daily basis, Washing your face Cleansing Toning Moisturizing  This is a resolution most of us should take, considering our busy lifestyles. Being active in the day can have tremendous health benefits. These are some of the steps you can take to be more active and keep that as your priority during the day. Take out sometime in the day to get some fresh air by walking outside your home or office. It’s essential to count the steps you take and keep a track of it using a wearable device. Use the stairs instead of the elevator. Step side to side either while watching your favorite show or while talking on the phone. Go on walking dates instead of eating dates.  Unlearning is the best strategy to learn more and one of the best resolutions you can adopt for this year. All meditation and mindfulness practices also teach the beginner’s mindset. You can achieve this mindset by setting aside all preconceived notions, perceptions, and assumptions which hold you back from growing. A beginner’s mindset means intentionally unlearning something you already know so that you can consider alternate viewpoints, outlooks, and perspectives. Without this mindset, you cannot unlock your hidden potential. This new year, let go of your preconceptions and successfully take on new roles.  As the new year 2022 begins, there is no better time to renew your passion for your wellbeing. The word healthy not only means good physical health, but it means everything from mental health to inner peace, your diet, and a consistent workout routine. We should start with setting realistic goals and be consistent in following them. Small goals like going out for a walk, making anti resolutions, meditating, eating a natural supplement daily that will take care of all your nutrition needs and build your immunity for a stronger future, practicing natural self-care, creating a workout playlist, investing in a light therapy lamp or just looking at the sunlight and increasing the serotonin levels in the brain will help bring a change in your outlook towards health.  In this rapid digital era, we certainly over-commit ourselves to goals that are not easy to attain. We must make sure that we commit to one healthy stress-relieving activity per day. With time being of immense value in our day-to-day life, spending happy time with friends and family relieves us of all the tensions and worries we face. Including fruits and vegetables in your diet and skipping the sweet treats and fried snacks is the best way to be stress-free. For a well-balanced stress-free way of life, we must balance our work and home life and avoid work burnouts. We can also create and use a day-by-day mindfulness calendar that inspires us to bring positivity and find our path towards daily wellness. Conclusion These self-care practices help us advance and grow into healthy individuals in mind and body. Starting fresh and then being consistent is always essential for long-term health. So if you find yourself changing and improving by the day, you are doing something right for a healthy living. To know more: https://franchglobal.com/top-5-new-year-resolutions-for-a-healthy-living/",
+      "pushed_at": "2022-01-07T14:02:29Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "adarbayan/COMP491",
+      "stars": 2,
+      "desc": "Physical Therapy Tracker",
+      "pushed_at": "2022-03-28T17:48:50Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "vanonshati/physical-therapy",
+      "stars": 2,
+      "desc": "physical-therapy",
+      "pushed_at": "2025-12-05T07:30:14Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "blockwizard777/Physical_therapy",
+      "stars": 2,
+      "desc": "Frontend design HTML CSS JavaScript",
+      "pushed_at": "2022-01-17T03:29:29Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "meliksahcakir/patientapp",
+      "stars": 2,
+      "desc": "Physical therapy everywhere",
+      "pushed_at": "2018-10-10T18:25:55Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alexisraya/25SrProj_PhysicalTherapy",
+      "stars": 2,
+      "desc": "UXID Senior Project",
+      "pushed_at": "2026-01-26T17:59:58Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "natoparkway/PT",
+      "stars": 2,
+      "desc": "Physical Therapy App.",
+      "pushed_at": "2015-12-15T03:31:12Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ese350/2012-MetaKnightProject",
+      "stars": 2,
+      "desc": "Kinect + Physical Therapy",
+      "pushed_at": "2012-08-29T00:28:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TheoZervos/iris-physical-therapy-assistant",
+      "stars": 2,
+      "desc": null,
+      "pushed_at": "2026-04-29T06:38:48Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lauraw-22/BU-Physical-Therapy-Outcomes-Prediction",
+      "stars": 2,
+      "desc": "Use Shapley values in Python to explain the output of Random Forest Model",
+      "pushed_at": "2022-07-15T18:00:45Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ENG-MohamedEssam/finger-fracture-physical-therapy-device",
+      "stars": 2,
+      "desc": null,
+      "pushed_at": "2022-12-07T05:00:42Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "full_name": "continuedev/continue",
+  "html_url": "https://github.com/continuedev/continue",
+  "description": "open-source coding agent",
+  "stargazers_count": 36666,
+  "forks_count": 5635,
+  "open_issues_count": 877,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2023-05-24T03:39:39Z",
+  "pushed_at": "2026-12-09T10:05:43Z",
+  "default_branch": "main",
+  "homepage": "https://continue.dev",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent",
+    "ai",
+    "cli",
+    "developer-tools",
+    "open-source"
+  ],
+  "query": "continuedev/continue",
+  "latest_release": {
+    "tag": "v2.0.0-vscode",
+    "published_at": "2026-06-19T00:24:01Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/continuedev/continue/blob/main/README.md",
+    "blob_sha": "66477d92b4cdb8772a74e28852cef31cd37019e4"
+  }
+}

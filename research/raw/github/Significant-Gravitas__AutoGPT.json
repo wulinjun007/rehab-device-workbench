@@ -1,0 +1,39 @@
+{
+  "full_name": "Significant-Gravitas/AutoGPT",
+  "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
+  "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+  "stargazers_count": 188484,
+  "forks_count": 45794,
+  "open_issues_count": 870,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2023-03-16T09:21:07Z",
+  "pushed_at": "2026-12-13T10:21:34Z",
+  "default_branch": "master",
+  "homepage": "https://agpt.co",
+  "license": "NOASSERTION",
+  "topics": [
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "ai",
+    "ai-agent-builder",
+    "ai-agents",
+    "artificial-intelligence",
+    "automation",
+    "autonomous-agents",
+    "claude",
+    "gpt",
+    "llm"
+  ],
+  "query": "Significant-Gravitas/AutoGPT",
+  "latest_release": {
+    "tag": "autogpt-platform-beta-v0.12.3",
+    "published_at": "2026-12-09T16:08:13Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/Significant-Gravitas/AutoGPT/blob/master/README.md",
+    "blob_sha": "7641cd0fdf39f29a5c4f68d68858a2242827868f"
+  }
+}

@@ -1,0 +1,755 @@
+{
+  "q": "design system in:name,description,readme",
+  "total": 8362142,
+  "items": [
+    {
+      "full_name": "sindresorhus/awesome",
+      "stars": 551904,
+      "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ]
+    },
+    {
+      "full_name": "public-apis/public-apis",
+      "stars": 504590,
+      "desc": "A collective list of free APIs",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list"
+      ]
+    },
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380244,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview",
+        "interview-practice"
+      ]
+    },
+    {
+      "full_name": "nilbuild/developer-roadmap",
+      "stars": 373765,
+      "desc": "Interactive roadmaps, guides and other educational content to help developers grow in their careers.",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "angular-roadmap",
+        "backend-roadmap",
+        "blockchain-roadmap",
+        "computer-science",
+        "dba-roadmap",
+        "developer-roadmap"
+      ]
+    },
+    {
+      "full_name": "jwasham/coding-interview-university",
+      "stars": 365714,
+      "desc": "A complete computer science study plan to become a software engineer.",
+      "pushed_at": "2026-11-07",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "algorithm",
+        "algorithms",
+        "coding-interview",
+        "coding-interviews",
+        "computer-science",
+        "data-structures"
+      ]
+    },
+    {
+      "full_name": "mattpocock/skills",
+      "stars": 345971,
+      "desc": "Skills for Real Engineers. Straight from my .agents directory.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 345772,
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ]
+    },
+    {
+      "full_name": "vinta/awesome-python",
+      "stars": 339807,
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ]
+    },
+    {
+      "full_name": "obra/superpowers",
+      "stars": 337040,
+      "desc": "An agentic skills framework & software development methodology that works.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "stars": 322094,
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "996icu/996.ICU",
+      "stars": 277232,
+      "desc": "Repo for counting stars and contributing. Press F to pay respect to glorious developers.",
+      "pushed_at": "2025-08-22",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "stars": 265625,
+      "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "pushed_at": "2024-11-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "cheatsheets",
+        "devops",
+        "guidelines"
+      ]
+    },
+    {
+      "full_name": "n8n-io/n8n",
+      "stars": 214012,
+      "desc": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development"
+      ]
+    },
+    {
+      "full_name": "ossu/computer-science",
+      "stars": 213154,
+      "desc": "🎓 Path to a free self-taught education in Computer Science!",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "computer-science",
+        "courses",
+        "curriculum"
+      ]
+    },
+    {
+      "full_name": "anthropics/skills",
+      "stars": 207589,
+      "desc": "Public repository for Agent Skills",
+      "pushed_at": "2026-12-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "agent-skills"
+      ]
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "stars": 199315,
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "ultraworkers/claw-code",
+      "stars": 194561,
+      "desc": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "stars": 174641,
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "huggingface/transformers",
+      "stars": 169777,
+      "desc": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference an",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "audio",
+        "deep-learning",
+        "deepseek",
+        "gemma",
+        "glm",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163136,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ]
+    },
+    {
+      "full_name": "farion1231/cc-switch",
+      "stars": 160851,
+      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok"
+      ]
+    },
+    {
+      "full_name": "Graphify-Labs/graphify",
+      "stars": 160397,
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search"
+      ]
+    },
+    {
+      "full_name": "airbnb/javascript",
+      "stars": 148015,
+      "desc": "JavaScript Style Guide",
+      "pushed_at": "2026-04-16",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arrow-functions",
+        "es2015",
+        "es2016",
+        "es2017",
+        "es2018",
+        "es6"
+      ]
+    },
+    {
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 147906,
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "pushed_at": "2026-12-11",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ]
+    },
+    {
+      "full_name": "ripienaar/free-for-dev",
+      "stars": 145442,
+      "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free-for-developers"
+      ]
+    },
+    {
+      "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
+      "stars": 145143,
+      "desc": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qode",
+      "pushed_at": "2026-10-12",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "bolt",
+        "cluely",
+        "copilot",
+        "cursor",
+        "cursorai"
+      ]
+    },
+    {
+      "full_name": "yangshun/tech-interview-handbook",
+      "stars": 143951,
+      "desc": "Curated coding interview preparation materials for busy software engineers",
+      "pushed_at": "2026-08-07",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "algorithm",
+        "algorithm-interview",
+        "algorithm-interview-questions",
+        "algorithms",
+        "behavioral-interviews",
+        "coding-interviews"
+      ]
+    },
+    {
+      "full_name": "microsoft/PowerToys",
+      "stars": 142180,
+      "desc": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "advanced-paste",
+        "color-picker",
+        "command-palette",
+        "desktop",
+        "fancyzones",
+        "keyboard-manager"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139883,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page"
+      ]
+    },
+    {
+      "full_name": "rustdesk/rustdesk",
+      "stars": 135038,
+      "desc": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+      "pushed_at": "2026-12-13",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "android",
+        "anydesk",
+        "dart",
+        "flatpak",
+        "flutter",
+        "flutter-apps"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "stars": 128831,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "full_name": "debpalash/VoiceStudio",
+      "stars": 126650,
+      "desc": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation i",
+      "pushed_at": "2026-12-12",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface"
+      ]
+    },
+    {
+      "full_name": "pbakaus/impeccable",
+      "stars": 125934,
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
+      ]
+    },
+    {
+      "full_name": "microsoft/generative-ai-for-beginners",
+      "stars": 125310,
+      "desc": "21 Lessons, Get Started Building with Generative AI ",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "azure",
+        "chatgpt",
+        "dall-e",
+        "generative-ai",
+        "generativeai"
+      ]
+    },
+    {
+      "full_name": "addyosmani/agent-skills",
+      "stars": 124450,
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "browser-use/browser-use",
+      "stars": 123345,
+      "desc": "Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, #1 of 7.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "ai-tools",
+        "browser-agent",
+        "browser-automation",
+        "browser-infrastructure",
+        "browser-use"
+      ]
+    },
+    {
+      "full_name": "paperclipai/paperclip",
+      "stars": 121418,
+      "desc": "The open-source app everyone uses to manage agents at work",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "acpx",
+        "agent-orchestration",
+        "agent-skills",
+        "agentic-ai",
+        "ai-agents",
+        "ai-engineering"
+      ]
+    },
+    {
+      "full_name": "jaywcjlove/awesome-mac",
+      "stars": 120869,
+      "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "nexu-io/open-design",
+      "stars": 112099,
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ]
+    },
+    {
+      "full_name": "fatedier/frp",
+      "stars": 111197,
+      "desc": "A fast reverse proxy to help you expose a local server behind a NAT or firewall to the internet.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "expose",
+        "firewall",
+        "frp",
+        "go",
+        "http-proxy",
+        "nat"
+      ]
+    },
+    {
+      "full_name": "google-gemini/gemini-cli",
+      "stars": 109930,
+      "desc": "An open-source AI agent that brings the power of Gemini directly into your terminal.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "cli",
+        "gemini",
+        "gemini-api",
+        "mcp-client"
+      ]
+    },
+    {
+      "full_name": "tt-a1i/archify",
+      "stars": 109246,
+      "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An A",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "architecture-diagram",
+        "claude-code",
+        "claude-skills",
+        "code-analysis"
+      ]
+    },
+    {
+      "full_name": "D4Vinci/Scrapling",
+      "stars": 109242,
+      "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ a",
+      "pushed_at": "2026-12-12",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-scraping",
+        "automation",
+        "crawler",
+        "crawling",
+        "crawling-python"
+      ]
+    },
+    {
+      "full_name": "ruvnet/RuView",
+      "stars": 107205,
+      "desc": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation"
+      ]
+    },
+    {
+      "full_name": "pytorch/pytorch",
+      "stars": 105955,
+      "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy"
+      ]
+    },
+    {
+      "full_name": "goldbergyoni/nodebestpractices",
+      "stars": 105808,
+      "desc": "✅ The Node.js best practices list (July 2026)",
+      "pushed_at": "2026-06-15",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "best-practices",
+        "es6",
+        "eslint",
+        "express",
+        "expressjs",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "fastapi/fastapi",
+      "stars": 105358,
+      "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "async",
+        "fastapi",
+        "framework",
+        "json",
+        "json-schema"
+      ]
+    },
+    {
+      "full_name": "deepseek-ai/DeepSeek-V3",
+      "stars": 105025,
+      "desc": "",
+      "pushed_at": "2025-08-28",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "stars": 100999,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ]
+    },
+    {
+      "full_name": "mtdvio/every-programmer-should-know",
+      "stars": 100705,
+      "desc": "A collection of (mostly) technical things every software developer should know about",
+      "pushed_at": "2025-12-29",
+      "license": "CC-BY-4.0",
+      "archived": false,
+      "topics": [
+        "cc-by",
+        "collection",
+        "computer-science",
+        "educational",
+        "novice"
+      ]
+    }
+  ]
+}

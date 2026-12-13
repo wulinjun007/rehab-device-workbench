@@ -1,0 +1,28 @@
+{
+  "full_name": "ggml-org/llama.cpp",
+  "html_url": "https://github.com/ggml-org/llama.cpp",
+  "description": "LLM inference in C/C++",
+  "stargazers_count": 139065,
+  "forks_count": 27113,
+  "open_issues_count": 3076,
+  "language": "C++",
+  "archived": false,
+  "created_at": "2023-03-10T18:58:00Z",
+  "pushed_at": "2026-12-13T09:58:14Z",
+  "default_branch": "master",
+  "homepage": "https://llama.app",
+  "license": "MIT",
+  "topics": [
+    "ggml"
+  ],
+  "query": "ggml-org/llama.cpp",
+  "latest_release": {
+    "tag": "v1.1.1",
+    "published_at": "2026-12-04T08:21:49Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
+    "blob_sha": "226854cd2cd0aeed389ad71a0acea5083362e0ab"
+  }
+}

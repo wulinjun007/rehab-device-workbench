@@ -1,0 +1,39 @@
+{
+  "full_name": "microsoft/fast",
+  "html_url": "https://github.com/microsoft/fast",
+  "description": "The adaptive interface system for modern web experiences.",
+  "stargazers_count": 9698,
+  "forks_count": 645,
+  "open_issues_count": 110,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2018-03-02T20:10:30Z",
+  "pushed_at": "2026-12-13T06:39:15Z",
+  "default_branch": "main",
+  "homepage": "https://www.fast.design",
+  "license": "NOASSERTION",
+  "topics": [
+    "adaptive-ui",
+    "animation-library",
+    "color-library",
+    "component-architecture",
+    "component-library",
+    "components",
+    "design-architecture",
+    "design-systems",
+    "development-tools",
+    "front-end-framework",
+    "react",
+    "typescript"
+  ],
+  "query": "microsoft/fast",
+  "latest_release": {
+    "tag": "@microsoft/fast-build_v0.24.1",
+    "published_at": "2026-12-13T04:57:56Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/microsoft/fast/blob/main/README.md",
+    "blob_sha": "9e99889ae9bd9bf223eac2e81cf5e815ed564a6a"
+  }
+}

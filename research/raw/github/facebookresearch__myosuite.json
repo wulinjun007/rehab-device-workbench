@@ -1,0 +1,31 @@
+{
+  "full_name": "MyoHub/myosuite",
+  "html_url": "https://github.com/MyoHub/myosuite",
+  "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API. ",
+  "stargazers_count": 1322,
+  "forks_count": 191,
+  "open_issues_count": 89,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2021-11-17T14:34:44Z",
+  "pushed_at": "2026-12-13T01:32:17Z",
+  "default_branch": "main",
+  "homepage": "https://www.myosuite.org",
+  "license": "Apache-2.0",
+  "topics": [
+    "machine-learning",
+    "motor-control",
+    "mujoco",
+    "musculoskeletal"
+  ],
+  "query": "facebookresearch/myosuite",
+  "latest_release": {
+    "tag": "v3.1.0",
+    "published_at": "2026-11-11T12:56:34Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/MyoHub/myosuite/blob/main/README.md",
+    "blob_sha": "7d2bd127541168076dc5472959d06a02c885c65d"
+  }
+}

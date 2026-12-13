@@ -1,0 +1,496 @@
+{
+  "q": "icf",
+  "total": 4287,
+  "items": [
+    {
+      "full_name": "Blade6570/icface",
+      "stars": 164,
+      "desc": "ICface: Interpretable and Controllable Face Reenactment Using GANs",
+      "pushed_at": "2020-07-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "action-units",
+        "animation",
+        "deeplearning",
+        "face",
+        "ganimation",
+        "gans"
+      ]
+    },
+    {
+      "full_name": "gasche/icfp2016-papers",
+      "stars": 139,
+      "desc": "Link to preprints for ICFP'16 and co-located events",
+      "pushed_at": "2016-10-31",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gasche/icfp2017-papers",
+      "stars": 136,
+      "desc": "Link to preprints for ICFP'17 and colocated events",
+      "pushed_at": "2018-06-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dfsw/icf",
+      "stars": 122,
+      "desc": "Sample code for iOS Components and Frameworks: Understanding the Advanced Features of iOS",
+      "pushed_at": "2015-08-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yallop/icfp2014-papers",
+      "stars": 118,
+      "desc": "Accepted papers for ICFP 2014",
+      "pushed_at": "2016-05-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "linzh92/DeepICF",
+      "stars": 99,
+      "desc": "TensorFlow Implementation of Deep Item-based Collaborative Filtering Model for Top-N Recommendation",
+      "pushed_at": "2023-05-31",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "collaborative-filtering",
+        "deep-neural-networks",
+        "item-based",
+        "tois2019"
+      ]
+    },
+    {
+      "full_name": "llelf/icfp2020-papers",
+      "stars": 90,
+      "desc": "ICFP 2020 papers. Crowd-sourced",
+      "pushed_at": "2020-07-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rsnikhil/ICFP2020_Bluespec_Tutorial",
+      "stars": 80,
+      "desc": "Tutorial on hardware design using Bluespec BH (Bluespec Classic) for Haskell programmers at ACM ICFP 2020 conference",
+      "pushed_at": "2022-11-24",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gasche/icfp2013-papers",
+      "stars": 73,
+      "desc": "List of ICFP'13 accepted papers, with links to preprint or additional information when available",
+      "pushed_at": "2016-07-24",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "OpenIdentityPlatform/OpenICF",
+      "stars": 48,
+      "desc": "OpenICF is an open-source identity connector framework that integrates identity management systems with various resources. It enables secure provisioning, synch",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "connector",
+        "csvfile",
+        "csvfile-connector",
+        "databasetable",
+        "databasetable-connector",
+        "groovy"
+      ]
+    },
+    {
+      "full_name": "mpickering/icfp2015-papers",
+      "stars": 46,
+      "desc": "Accepted papers for ICFP 2015",
+      "pushed_at": "2016-03-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "llelf/icfp2019-papers",
+      "stars": 44,
+      "desc": "ICFP 2019 preprints/papers",
+      "pushed_at": "2019-07-31",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "codebase-labs/icfs",
+      "stars": 38,
+      "desc": "Internet Computer File System",
+      "pushed_at": "2022-10-28",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ChorusOne/liquid-staking",
+      "stars": 36,
+      "desc": "Liquid Staking: An ICF-funded project to explore how staking will evolve.",
+      "pushed_at": "2020-06-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rakisaionji/icf-reader",
+      "stars": 31,
+      "desc": "A tool to read off ICF files in Nu and ALLS",
+      "pushed_at": "2026-07-24",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gergoerdi/icfp-bingo-2017-idris",
+      "stars": 30,
+      "desc": "ICFP Bingo 2017 (Idris edition)",
+      "pushed_at": "2019-08-22",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "bingo-game",
+        "idris",
+        "single-page-app",
+        "webapp"
+      ]
+    },
+    {
+      "full_name": "gregr/icfp2017-artifact-auas7pp",
+      "stars": 29,
+      "desc": "ICFP 2017 Artifact for Functional Pearl: A Unified Approach to Solving Seven Programming Problems",
+      "pushed_at": "2018-01-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tonsky/icfpc2019-rust",
+      "stars": 29,
+      "desc": "Re-implementaion of https://github.com/tonsky/icfpc2019 in Rust to compare performance",
+      "pushed_at": "2019-07-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpcontest2024/icfpc2024",
+      "stars": 28,
+      "desc": "",
+      "pushed_at": "2024-12-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "oxcaml/tutorial-icfp25",
+      "stars": 25,
+      "desc": "https://conf.researchr.org/details/icfp-splash-2025/icfp-splash-2025-tutorials/5/A-guided-tour-through-Oxidized-OCaml",
+      "pushed_at": "2026-06-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dfinity/icfront",
+      "stars": 25,
+      "desc": "",
+      "pushed_at": "2024-02-01",
+      "license": null,
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "bhargavaurala/accessmath-icfhr2018",
+      "stars": 24,
+      "desc": "Lecture Video Summarization by Extracting Handwritten Content from Whiteboards",
+      "pushed_at": "2019-08-22",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "technogeeky/icfp12-paper-links",
+      "stars": 24,
+      "desc": "List of Accepted Papers to ICFP 2012, with Papers (preprints) linked",
+      "pushed_at": "2012-07-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tanakh/ICFP2011",
+      "stars": 24,
+      "desc": "ICFP Programming Contest 2011 repository",
+      "pushed_at": "2011-07-01",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ImperialCollegeLondon/multifluids_icferst",
+      "stars": 22,
+      "desc": "",
+      "pushed_at": "2026-12-08",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "kontur-contests/icfpc2018-kontur-ru",
+      "stars": 22,
+      "desc": "kontur.ru team @ ICFPC 2018",
+      "pushed_at": "2018-10-15",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "icfpc",
+        "icfpc2018"
+      ]
+    },
+    {
+      "full_name": "icfpc-unagi/icfpc2019",
+      "stars": 22,
+      "desc": "Team Unagi's repository for ICFPC 2019",
+      "pushed_at": "2023-07-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "amita-roy/global-summit-2020",
+      "stars": 22,
+      "desc": "I have created this project for the capstone of the HTML/CSS module. I was provided with a design to mock. The content was inspired by https://www.intelligentco",
+      "pushed_at": "2023-03-05",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "bootstrap",
+        "css3",
+        "fontawesome",
+        "googlefonts",
+        "html5"
+      ]
+    },
+    {
+      "full_name": "spartypkp/open-gauntlet",
+      "stars": 20,
+      "desc": "Practice the 4-level progressive coding assessment format used in CodeSignal ICF and CoderPad interviews. Clone, run locally, solve problems.",
+      "pushed_at": "2026-04-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ocaml-multicore/icfp-2023-eio-tutorial",
+      "stars": 20,
+      "desc": "Lwt to Eio tutorial",
+      "pushed_at": "2025-03-20",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tavo-buk/icfis",
+      "stars": 19,
+      "desc": "Introdução à computação em física",
+      "pushed_at": "2023-12-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mikesperber/icfp2020",
+      "stars": 18,
+      "desc": "Material for ICFP 2020 tutorial on functional software architecture",
+      "pushed_at": "2020-09-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ocamllabs/icfp2016-blog",
+      "stars": 16,
+      "desc": "Canopy blog data that powers ICFP liveblog",
+      "pushed_at": "2016-11-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpcontest2014/icfpcontest2014.github.io",
+      "stars": 16,
+      "desc": "",
+      "pushed_at": "2015-05-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tianshengwang/iCF",
+      "stars": 16,
+      "desc": "iterative Causal Forest (iCF)",
+      "pushed_at": "2026-09-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "iarsystems/ewrl78-linker-config-flashlibs",
+      "stars": 16,
+      "desc": "A collection of ILINK linker configurations that simplifies project setup for flash libraries on IAR Embedded Workbench for Renesas RL78",
+      "pushed_at": "2023-02-18",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "eel",
+        "embedded",
+        "ewrl78",
+        "fdl",
+        "flash",
+        "fsl"
+      ]
+    },
+    {
+      "full_name": "pnkfelix/rust-examples-icfp2014",
+      "stars": 15,
+      "desc": "Some tutorial-style examples of Rust programs",
+      "pushed_at": "2017-10-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpc-unagi/icfpc2022",
+      "stars": 15,
+      "desc": "",
+      "pushed_at": "2022-09-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpc-unagi/icfpc2018",
+      "stars": 15,
+      "desc": "Team Unagi's repository for ICFPC 2018",
+      "pushed_at": "2018-08-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpc2016/icfpc2016-judge",
+      "stars": 14,
+      "desc": "ICFP Programming Contest 2016 Judge System and Task Data",
+      "pushed_at": "2016-10-11",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpc-unagi/icfpc2025",
+      "stars": 13,
+      "desc": "Team Unagi's repository for ICFPC 2025",
+      "pushed_at": "2025-09-08",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sulcantonin/ICFA-Beam-2022",
+      "stars": 13,
+      "desc": "This repository contains all materials from tutorial to anomaly detection and our presentation at 3rd ICFA Beam Dynamics Mini-Workshop on Machine Learning Appli",
+      "pushed_at": "2023-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Sudha247/ocaml5-tutorial-icfp-22",
+      "stars": 13,
+      "desc": "",
+      "pushed_at": "2022-09-15",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gaiaus/ICF",
+      "stars": 12,
+      "desc": "An authoritative guide pertaining to the history, incorporation, governance and operations of Interchain Stiftung, Interchain AG and GmbH. ",
+      "pushed_at": "2025-02-21",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Automattic/icfy",
+      "stars": 12,
+      "desc": "Is Calypso Fast Yet? Tool for tracking Webpack build sizes.",
+      "pushed_at": "2026-08-11",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AeneasVerif/icfp-tutorial",
+      "stars": 12,
+      "desc": "Aeneas tutorial for ICFP",
+      "pushed_at": "2024-11-27",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Saya147/ICF-Editor",
+      "stars": 12,
+      "desc": "可以用来修改那个中间是圆形然后旁边有一圈白色塑料按键的游戏以及同系列其他游戏的icf文件的工具",
+      "pushed_at": "2026-07-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cngkaygusuz/icf-recognizer",
+      "stars": 11,
+      "desc": "An (loose) implementation of Integral Channel Features in Python using OpenCV",
+      "pushed_at": "2017-11-11",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "icfpc-unagi/icfpc2015",
+      "stars": 11,
+      "desc": "Repository for ICFPC 2015",
+      "pushed_at": "2015-08-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "atemerev/icfpc2013",
+      "stars": 11,
+      "desc": "Team (unmatched ICFPC 2013 repository",
+      "pushed_at": "2013-08-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

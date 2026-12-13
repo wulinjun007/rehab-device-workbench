@@ -1,0 +1,762 @@
+{
+  "q": "design-system in:name,topics",
+  "total": 82556,
+  "items": [
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380244,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview",
+        "interview-practice"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139883,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "stars": 128831,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "full_name": "mui/material-ui",
+      "stars": 99484,
+      "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "ByteByteGoHq/system-design-101",
+      "stars": 91693,
+      "desc": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+      "pushed_at": "2025-04-04",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "aws",
+        "cloud-computing",
+        "coding-interviews",
+        "computer-science",
+        "interview-questions",
+        "software-architecture"
+      ]
+    },
+    {
+      "full_name": "karanpratapsingh/system-design",
+      "stars": 47375,
+      "desc": "Learn how to design systems at scale and prepare for system design interviews",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "architecture",
+        "distributed-systems",
+        "engineering",
+        "interview",
+        "interview-preparation",
+        "microservices"
+      ]
+    },
+    {
+      "full_name": "ashishps1/awesome-system-design-resources",
+      "stars": 43903,
+      "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+      "pushed_at": "2026-12-05",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "backend",
+        "computer-science",
+        "distributed-systems",
+        "high-level-design",
+        "hld"
+      ]
+    },
+    {
+      "full_name": "saadeghi/daisyui",
+      "stars": 43193,
+      "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component",
+        "component-library",
+        "components",
+        "css",
+        "css-components",
+        "css-framework"
+      ]
+    },
+    {
+      "full_name": "chakra-ui/chakra-ui",
+      "stars": 40796,
+      "desc": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "a11y",
+        "accessible",
+        "ark-ui",
+        "chakra-ui",
+        "component",
+        "css-in-js"
+      ]
+    },
+    {
+      "full_name": "systemdesign42/system-design-academy",
+      "stars": 30044,
+      "desc": "If you want to become good at AI engineering & system design, join this newsletter 👇",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "computer-science",
+        "development",
+        "distributed-systems",
+        "high-level-design",
+        "interview-questions",
+        "programming"
+      ]
+    },
+    {
+      "full_name": "liquidslr/system-design-notes",
+      "stars": 29852,
+      "desc": "Notes of the book System Desgin Interview - An Insider's Guide",
+      "pushed_at": "2026-08-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "onlook-dev/onlook",
+      "stars": 28301,
+      "desc": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, top-most agent recomm",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "astryx",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design"
+      ]
+    },
+    {
+      "full_name": "alexpate/awesome-design-systems",
+      "stars": 26550,
+      "desc": "💅🏻 ⚒ A collection of awesome design systems",
+      "pushed_at": "2026-11-13",
+      "license": "Unlicense",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "design-systems",
+        "hacktoberfest",
+        "pattern-library",
+        "ui-library"
+      ]
+    },
+    {
+      "full_name": "checkcheckzz/system-design-interview",
+      "stars": 23917,
+      "desc": "System design interview for IT companies",
+      "pushed_at": "2023-04-03",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "design-systems",
+        "interview",
+        "interview-preparation",
+        "interview-questions",
+        "system",
+        "system-design"
+      ]
+    },
+    {
+      "full_name": "pedronauck/docz",
+      "stars": 23551,
+      "desc": "✍ It has never been so easy to document your things!",
+      "pushed_at": "2025-11-21",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "design-system",
+        "docs",
+        "documentation",
+        "docz",
+        "gatsby",
+        "js"
+      ]
+    },
+    {
+      "full_name": "InterviewReady/system-design-resources",
+      "stars": 18581,
+      "desc": "These are the best resources for System Design on the Internet",
+      "pushed_at": "2025-07-16",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "cache",
+        "fault-tolerance",
+        "scalability",
+        "system-design"
+      ]
+    },
+    {
+      "full_name": "gztchan/awesome-design",
+      "stars": 17899,
+      "desc": "🌟 Curated design resources from all over the world.",
+      "pushed_at": "2024-07-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "adobe",
+        "awesome",
+        "creative",
+        "curated",
+        "design",
+        "design-system"
+      ]
+    },
+    {
+      "full_name": "stenciljs/core",
+      "stars": 13168,
+      "desc": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components can be distributed na",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "custom-element",
+        "design-system",
+        "ionic",
+        "ssg",
+        "ssr",
+        "static-site-generator"
+      ]
+    },
+    {
+      "full_name": "primer/css",
+      "stars": 13068,
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "css",
+        "design-system",
+        "design-systems",
+        "framework",
+        "meta",
+        "primer"
+      ]
+    },
+    {
+      "full_name": "madd86/awesome-system-design",
+      "stars": 12690,
+      "desc": "A curated list of awesome System Design (A.K.A. Distributed Systems) resources. ",
+      "pushed_at": "2026-11-24",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "distributed-systems",
+        "hadoop-ecosystem",
+        "interview",
+        "message-broker",
+        "microservices",
+        "microservices-architecture"
+      ]
+    },
+    {
+      "full_name": "markmead/hyperui",
+      "stars": 12294,
+      "desc": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",
+      "pushed_at": "2026-12-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "components",
+        "css",
+        "design-system",
+        "frontend",
+        "html"
+      ]
+    },
+    {
+      "full_name": "jdan/98.css",
+      "stars": 11670,
+      "desc": "A design system for building faithful recreations of old UIs",
+      "pushed_at": "2025-09-07",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "css",
+        "design-system",
+        "guy-fieri",
+        "windows98"
+      ]
+    },
+    {
+      "full_name": "mui/base-ui",
+      "stars": 11630,
+      "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "base-ui",
+        "components",
+        "design-system",
+        "react",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "material-components/material-web",
+      "stars": 11537,
+      "desc": "Material Design Web Components",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "component-",
+        "design-system",
+        "lit",
+        "lit-element",
+        "lit-html",
+        "material"
+      ]
+    },
+    {
+      "full_name": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+      "stars": 11175,
+      "desc": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights into machine learning (",
+      "pushed_at": "2025-08-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "chiphuyen/machine-learning-systems-design",
+      "stars": 10764,
+      "desc": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-book`",
+      "pushed_at": "2023-04-15",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "data-science",
+        "machine-learning-production",
+        "mlops"
+      ]
+    },
+    {
+      "full_name": "DouyinFE/semi-design",
+      "stars": 10715,
+      "desc": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make",
+      "pushed_at": "2026-11-24",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ai-friendly",
+        "code2design",
+        "dark-mode",
+        "design-system",
+        "design2code",
+        "designops"
+      ]
+    },
+    {
+      "full_name": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and M",
+      "pushed_at": "2026-10-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "eva-design-system",
+        "react",
+        "react-native",
+        "react-native-web",
+        "typescript"
+      ]
+    },
+    {
+      "full_name": "carbon-design-system/carbon",
+      "stars": 9691,
+      "desc": "A design system built by IBM",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "hacktoberfest",
+        "javascript",
+        "react",
+        "scss"
+      ]
+    },
+    {
+      "full_name": "themesberg/flowbite",
+      "stars": 9415,
+      "desc": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "components",
+        "css",
+        "design-system",
+        "eslint",
+        "figma",
+        "flowbite"
+      ]
+    },
+    {
+      "full_name": "shashank88/system_design",
+      "stars": 9300,
+      "desc": "Preparation links and resources for system design questions",
+      "pushed_at": "2024-05-10",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "architecture",
+        "concurrency",
+        "engineering",
+        "facebook",
+        "interview",
+        "interview-preparation"
+      ]
+    },
+    {
+      "full_name": "nuejs/nue",
+      "stars": 8799,
+      "desc": "Fastest way to build modern websites",
+      "pushed_at": "2026-02-17",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design",
+        "design-system",
+        "javascript",
+        "javascript-framework",
+        "markdown-flavour",
+        "nuejs"
+      ]
+    },
+    {
+      "full_name": "greatfrontend/awesome-front-end-system-design",
+      "stars": 8662,
+      "desc": "Curated front end system design resources for interviews and learning",
+      "pushed_at": "2026-11-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "front-end",
+        "front-end-system-design",
+        "javascript",
+        "react",
+        "system-design",
+        "system-design-interview"
+      ]
+    },
+    {
+      "full_name": "grommet/grommet",
+      "stars": 8350,
+      "desc": "a react-based framework that provides accessibility, modularity, responsiveness, and theming in a tidy package",
+      "pushed_at": "2026-12-11",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "a11y",
+        "babel",
+        "design-system",
+        "grommet",
+        "javascript",
+        "react"
+      ]
+    },
+    {
+      "full_name": "dickwu/apple-design-skill",
+      "stars": 8041,
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "apple-hig",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-system",
+        "electron"
+      ]
+    },
+    {
+      "full_name": "rebassjs/rebass",
+      "stars": 7896,
+      "desc": ":atom_symbol: React primitive UI components built with styled-system.",
+      "pushed_at": "2023-07-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "color",
+        "components",
+        "css",
+        "design-system",
+        "emotion",
+        "grid"
+      ]
+    },
+    {
+      "full_name": "react95-io/React95",
+      "stars": 7310,
+      "desc": "🌈🕹  Windows 95 style UI component library for React",
+      "pushed_at": "2024-01-14",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "components",
+        "design-system",
+        "react",
+        "reactjs",
+        "styled-components"
+      ]
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "accessible",
+        "component-library",
+        "design-system",
+        "headless",
+        "nuxt"
+      ]
+    },
+    {
+      "full_name": "Jeevan-kumar-Raj/Grokking-System-Design",
+      "stars": 6617,
+      "desc": "Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Systems design could b",
+      "pushed_at": "2024-03-06",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "elastic/eui",
+      "stars": 6389,
+      "desc": "Elastic UI Framework 🙌",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "css-in-js",
+        "design-system",
+        "elasticsearch",
+        "eui",
+        "kibana",
+        "react"
+      ]
+    },
+    {
+      "full_name": "vmware-archive/clarity",
+      "stars": 6380,
+      "desc": "Clarity is a scalable, accessible, customizable, open source design system built with web components. Works with any JavaScript framework, built for enterprises",
+      "pushed_at": "2023-03-16",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "accessibility",
+        "accessible-components",
+        "accessible-design",
+        "angular",
+        "angular-components",
+        "clarity"
+      ]
+    },
+    {
+      "full_name": "nateherkai/scroll-craft",
+      "stars": 6325,
+      "desc": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code ",
+      "pushed_at": "2026-09-30",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-web-design",
+        "anthropic",
+        "claude-code",
+        "claude-code-plugin"
+      ]
+    },
+    {
+      "full_name": "chakra-ui/panda",
+      "stars": 6273,
+      "desc": "🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "atomic-css",
+        "compiler",
+        "css",
+        "css-in-js",
+        "design-system",
+        "design-tokens"
+      ]
+    },
+    {
+      "full_name": "Shopify/polaris-react-archive",
+      "stars": 6144,
+      "desc": "Shopify's Polaris Design System - React implementation (Deprecated)",
+      "pushed_at": "2026-09-11",
+      "license": "NOASSERTION",
+      "archived": true,
+      "topics": [
+        "component-library",
+        "design-system",
+        "design-systems",
+        "design-tokens",
+        "figma-plugin",
+        "icons"
+      ]
+    },
+    {
+      "full_name": "Appllama/appllama-skills",
+      "stars": 6104,
+      "desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+      "pushed_at": "2026-11-21",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-skill",
+        "claude-skills"
+      ]
+    },
+    {
+      "full_name": "skeletonlabs/skeleton",
+      "stars": 6100,
+      "desc": "Skeleton is an adaptive design system powered by Tailwind CSS.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "a11y",
+        "accessibility",
+        "astro",
+        "components",
+        "components-library",
+        "design"
+      ]
+    },
+    {
+      "full_name": "weeeBox/mobile-system-design",
+      "stars": 5896,
+      "desc": "A simple framework for mobile system design interviews",
+      "pushed_at": "2026-01-07",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "basscss/basscss",
+      "stars": 5895,
+      "desc": "Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library",
+      "pushed_at": "2022-12-30",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "atomic-css",
+        "basscss",
+        "css",
+        "design-system",
+        "functional-css",
+        "oocss"
+      ]
+    },
+    {
+      "full_name": "arco-design/arco-design",
+      "stars": 5789,
+      "desc": "A comprehensive React UI components library based on Arco Design",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arco-design",
+        "component-library",
+        "customize",
+        "design-system",
+        "react",
+        "ui"
+      ]
+    },
+    {
+      "full_name": "Coder-World04/Complete-System-Design",
+      "stars": 5597,
+      "desc": "This repository contains everything you need to become proficient in System Design",
+      "pushed_at": "2024-10-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

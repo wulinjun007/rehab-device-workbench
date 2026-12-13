@@ -1,0 +1,430 @@
+{
+  "retrieved": "2026-12-13",
+  "method": "topic 与名称检索（不含 README 匹配）+ 人工纳入名单，按 Star 排序取前 50",
+  "queries": [
+    "animation library in:name,description,readme",
+    "component library in:name,description,readme",
+    "design system in:name,description",
+    "design system in:name,description,readme",
+    "design-system in:name",
+    "design-system in:name,topics",
+    "headless ui in:name,description,readme",
+    "human interface guidelines in:name,description,readme",
+    "topic:component-library",
+    "topic:design-guidelines",
+    "topic:design-system",
+    "topic:design-tokens",
+    "topic:ui-components",
+    "ui component library in:name,description",
+    "ui components in:name,description,readme",
+    "ui kit in:name,description"
+  ],
+  "top50": [
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163136,
+      "kind": "设计知识库",
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT"
+    },
+    {
+      "repo": "VoltAgent/awesome-design-md",
+      "stars": 139888,
+      "kind": "设计规范集",
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let c",
+      "pushed_at": "2026-12-11",
+      "license": "MIT"
+    },
+    {
+      "repo": "shadcn-ui/ui",
+      "stars": 130519,
+      "kind": "组件集",
+      "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can",
+      "pushed_at": "2026-12-10",
+      "license": "MIT"
+    },
+    {
+      "repo": "Leonxlnx/taste-skill",
+      "stars": 128839,
+      "kind": "评审准则",
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of gen",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "pbakaus/impeccable",
+      "stars": 125934,
+      "kind": "评审准则",
+      "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, cat",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "nexu-io/open-design",
+      "stars": 112099,
+      "kind": "设计工具",
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websi",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "ant-design/ant-design",
+      "stars": 100572,
+      "kind": "设计系统",
+      "desc": "An enterprise-class UI design language and React UI library",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "mui/material-ui",
+      "stars": 99484,
+      "kind": "组件库",
+      "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "tailwindlabs/tailwindcss",
+      "stars": 99153,
+      "kind": "样式系统",
+      "desc": "A utility-first CSS framework for rapid UI development.",
+      "pushed_at": "2026-12-09",
+      "license": "MIT"
+    },
+    {
+      "repo": "cathrynlavery/diagram-design",
+      "stars": 81810,
+      "kind": "图示准则",
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diag",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "thedaviddias/Front-End-Checklist",
+      "stars": 74997,
+      "kind": "检查清单",
+      "desc": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "pushed_at": "2026-12-06",
+      "license": "MIT"
+    },
+    {
+      "repo": "emilkowalski/skills",
+      "stars": 65056,
+      "kind": "动效准则",
+      "desc": "Skills for Designers and Engineers.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT"
+    },
+    {
+      "repo": "DavidHDev/react-bits",
+      "stars": 54157,
+      "kind": "动效组件",
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for buil",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "ionic-team/ionic-framework",
+      "stars": 52805,
+      "kind": "UI 工具包",
+      "desc": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with H",
+      "pushed_at": "2026-12-12",
+      "license": "MIT"
+    },
+    {
+      "repo": "Semantic-Org/Semantic-UI",
+      "stars": 50981,
+      "kind": "UI 框架",
+      "desc": "Semantic is a UI component framework based around useful principles from natural language.",
+      "pushed_at": "2024-11-27",
+      "license": "MIT"
+    },
+    {
+      "repo": "saadeghi/daisyui",
+      "stars": 43193,
+      "kind": "组件库",
+      "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "pushed_at": "2026-12-10",
+      "license": "MIT"
+    },
+    {
+      "repo": "tabler/tabler",
+      "stars": 42253,
+      "kind": "后台 UI 套件",
+      "desc": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "vuetifyjs/vuetify",
+      "stars": 41064,
+      "kind": "组件框架",
+      "desc": "🐉 Vue Component Framework",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "chakra-ui/chakra-ui",
+      "stars": 40796,
+      "kind": "组件系统",
+      "desc": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "meta/astryx",
+      "stars": 36134,
+      "kind": "设计系统",
+      "desc": "An open source design system that's fully customizable and agent ready",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "heroui-inc/heroui",
+      "stars": 31423,
+      "kind": "组件库",
+      "desc": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "layui/layui",
+      "stars": 30602,
+      "kind": "组件库",
+      "desc": "一套遵循浏览器原生态开发模式的 Web UI 组件库。",
+      "pushed_at": "2026-11-24",
+      "license": "MIT"
+    },
+    {
+      "repo": "google-labs-code/design.md",
+      "stars": 29955,
+      "kind": "规范格式",
+      "desc": "A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent,",
+      "pushed_at": "2026-12-10",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "element-plus/element-plus",
+      "stars": 27906,
+      "kind": "组件库",
+      "desc": "🎉 A Vue.js 3 UI Library made by Element team",
+      "pushed_at": "2026-12-12",
+      "license": "MIT"
+    },
+    {
+      "repo": "quasarframework/quasar",
+      "stars": 27198,
+      "kind": "UI 框架",
+      "desc": "Quasar Framework - Build high-performance VueJS user interfaces in record time",
+      "pushed_at": "2026-12-12",
+      "license": "MIT"
+    },
+    {
+      "repo": "alexpate/awesome-design-systems",
+      "stars": 26550,
+      "kind": "索引",
+      "desc": "💅🏻 ⚒ A collection of awesome design systems",
+      "pushed_at": "2026-11-13",
+      "license": "Unlicense"
+    },
+    {
+      "repo": "react-native-elements/react-native-elements",
+      "stars": 25875,
+      "kind": "UI 工具包",
+      "desc": "Cross-Platform React Native UI Toolkit",
+      "pushed_at": "2026-05-21",
+      "license": "MIT"
+    },
+    {
+      "repo": "youzan/vant",
+      "stars": 24438,
+      "kind": "组件库",
+      "desc": "A lightweight, customizable Vue UI library for mobile web apps.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT"
+    },
+    {
+      "repo": "mdbootstrap/mdb-ui-kit",
+      "stars": 24221,
+      "kind": "UI 套件",
+      "desc": "Bootstrap 5 & Material Design UI KIT",
+      "pushed_at": "2026-12-04",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "microsoft/fluentui",
+      "stars": 20473,
+      "kind": "设计系统",
+      "desc": "Fluent UI web represents a collection of utilities, React components, and web components for building web appl",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "radix-ui/primitives",
+      "stars": 19782,
+      "kind": "无样式组件",
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems a",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "framework7io/framework7",
+      "stars": 18803,
+      "kind": "UI 框架",
+      "desc": "Full featured HTML framework for building iOS & Android apps",
+      "pushed_at": "2026-12-02",
+      "license": "MIT"
+    },
+    {
+      "repo": "tusen-ai/naive-ui",
+      "stars": 18644,
+      "kind": "组件库",
+      "desc": "A Vue 3 Component Library. Fairly Complete. Theme Customizable. Uses TypeScript. Fast.",
+      "pushed_at": "2026-11-14",
+      "license": "MIT"
+    },
+    {
+      "repo": "gztchan/awesome-design",
+      "stars": 17899,
+      "kind": "索引",
+      "desc": "🌟 Curated design resources from all over the world.",
+      "pushed_at": "2024-07-04",
+      "license": null
+    },
+    {
+      "repo": "adobe/react-spectrum",
+      "stars": 16134,
+      "kind": "组件库",
+      "desc": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "Tencent/QMUI_Android",
+      "stars": 14472,
+      "kind": "UI 库",
+      "desc": "提高 Android UI 开发效率的 UI 库",
+      "pushed_at": "2024-11-05",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "tamagui/tamagui",
+      "stars": 14339,
+      "kind": "组件框架",
+      "desc": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "mdbootstrap/TW-Elements",
+      "stars": 13196,
+      "kind": "组件库",
+      "desc": "𝙃𝙪𝙜𝙚 collection of Tailwind MIT licensed (free) components, sections and templates 😎",
+      "pushed_at": "2026-03-27",
+      "license": "MIT"
+    },
+    {
+      "repo": "Semantic-Org/Semantic-UI-React",
+      "stars": 13187,
+      "kind": "组件库",
+      "desc": "The official Semantic-UI-React integration",
+      "pushed_at": "2024-11-22",
+      "license": "MIT"
+    },
+    {
+      "repo": "primer/css",
+      "stars": 13068,
+      "kind": "设计系统",
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "segmentio/evergreen",
+      "stars": 12428,
+      "kind": "组件框架",
+      "desc": "🌲 Evergreen React UI Framework by Segment",
+      "pushed_at": "2026-06-25",
+      "license": "MIT"
+    },
+    {
+      "repo": "markmead/hyperui",
+      "stars": 12294,
+      "kind": "组件集",
+      "desc": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the lates",
+      "pushed_at": "2026-12-06",
+      "license": "MIT"
+    },
+    {
+      "repo": "mui/base-ui",
+      "stars": 11630,
+      "kind": "无样式组件",
+      "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floati",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "material-components/material-web",
+      "stars": 11537,
+      "kind": "设计系统",
+      "desc": "Material Design Web Components",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0"
+    },
+    {
+      "repo": "cosscom/ui",
+      "stars": 11343,
+      "kind": "设计系统",
+      "desc": "coss.com/ui is the official design system of Cal.com",
+      "pushed_at": "2026-12-04",
+      "license": "MIT"
+    },
+    {
+      "repo": "unovue/shadcn-vue",
+      "stars": 10902,
+      "kind": "组件集",
+      "desc": "Vue port of shadcn-ui",
+      "pushed_at": "2026-12-11",
+      "license": "MIT"
+    },
+    {
+      "repo": "DouyinFE/semi-design",
+      "stars": 10716,
+      "kind": "设计系统",
+      "desc": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Des",
+      "pushed_at": "2026-11-24",
+      "license": "NOASSERTION"
+    },
+    {
+      "repo": "MudBlazor/MudBlazor",
+      "stars": 10686,
+      "kind": "组件库",
+      "desc": "Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping J",
+      "pushed_at": "2026-12-13",
+      "license": "MIT"
+    },
+    {
+      "repo": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "kind": "UI 库",
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android ",
+      "pushed_at": "2026-10-06",
+      "license": "MIT"
+    },
+    {
+      "repo": "microsoft/fast",
+      "stars": 9698,
+      "kind": "设计系统",
+      "desc": "The adaptive interface system for modern web experiences.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION"
+    }
+  ],
+  "included_total": 74,
+  "not_found_in_results": [
+    "alex pate/awesome-design-systems",
+    "charts-css/charts.css",
+    "radix-ui/colors"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "full_name": "shadcn-ui/ui",
+  "html_url": "https://github.com/shadcn-ui/ui",
+  "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+  "stargazers_count": 130519,
+  "forks_count": 11418,
+  "open_issues_count": 1802,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2023-01-04T12:43:27Z",
+  "pushed_at": "2026-12-10T16:15:37Z",
+  "default_branch": "main",
+  "homepage": "https://ui.shadcn.com",
+  "license": "MIT",
+  "topics": [
+    "ai",
+    "base-ui",
+    "components",
+    "gen-ui",
+    "generative-ai",
+    "generative-ui",
+    "laravel",
+    "nextjs",
+    "radix-ui",
+    "react",
+    "react-aria",
+    "react-aria-components"
+  ],
+  "query": "shadcn-ui/ui",
+  "latest_release": {
+    "tag": "shadcn@4.24.1",
+    "published_at": "2026-12-04T12:07:21Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/shadcn-ui/ui/blob/main/README.md",
+    "blob_sha": "35657b37e0ef00aa7b477896d51a8fd0d5af8f49"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "full_name": "primer/react",
+  "html_url": "https://github.com/primer/react",
+  "description": "An implementation of GitHub's Primer Design System using React",
+  "stargazers_count": 3954,
+  "forks_count": 747,
+  "open_issues_count": 249,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2018-02-17T00:09:05Z",
+  "pushed_at": "2026-12-12T19:07:26Z",
+  "default_branch": "main",
+  "homepage": "https://primer.style/product/getting-started/react/",
+  "license": "MIT",
+  "topics": [
+    "component-library",
+    "design-system",
+    "primer",
+    "react"
+  ],
+  "query": "primer/react",
+  "latest_release": {
+    "tag": "@primer/react@38.49.0",
+    "published_at": "2026-12-10T11:57:20Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/primer/react/blob/main/README.md",
+    "blob_sha": "946a3d98763008ec2976204de5f3540ab024d90e"
+  }
+}

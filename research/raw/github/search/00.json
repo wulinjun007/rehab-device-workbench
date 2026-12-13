@@ -1,0 +1,341 @@
+{
+  "q": "rehabilitation robot",
+  "total": 300,
+  "items": [
+    {
+      "full_name": "HengLinTech/FR10-visual_voice_massage",
+      "stars": 29,
+      "desc": "This project presents a rehabilitation robot system based on a depth camera and voice interaction. The project integrates motion perception, voice interaction, and robotic control to support rehabilitation training scenarios.",
+      "pushed_at": "2026-03-27T16:36:53Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "robotology/assistive-rehab",
+      "stars": 20,
+      "desc": "Assistive and Rehabilitative Robotics",
+      "pushed_at": "2024-02-28T14:40:04Z",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": [
+        "assistive-robotics",
+        "healthcare-application",
+        "human-robot-interaction",
+        "rehabilitative-robotics",
+        "skeleton-tracking"
+      ]
+    },
+    {
+      "full_name": "ros-healthcare/ros4healthcare",
+      "stars": 16,
+      "desc": "ROS 4 Healthcare: Physiological Human Sensing for Social, Assistive, Rehabilitation, and Medical Robotics",
+      "pushed_at": "2026-10-30T12:07:43Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "biosignals",
+        "ros2"
+      ]
+    },
+    {
+      "full_name": "PrithivirajManiram/Robotic-EXoskeleton-for-Arm-Rehabilitation-REXAR-",
+      "stars": 16,
+      "desc": "Rehabilitation of people afflicted with elbow joint ailments is quite challenging. Studies reveal that rehabilitation through robotic devices exhibits promising results, in particular exoskeleton robots. In this work, 1 degree of freedom active upper-limb exoskeleton robot with artificial intelligence aided myoelectric control system has been developed for elbow joint rehabilitation. The raw surface electromyogram (sEMG) signals from seventeen different subjects for five different elbow joint angles were acquired using the Myo armband. Time-domain statistical features such as waveform length, root mean square, variance, and a number of zero crossings were extracted and the most advantageous feature was investigated for Artificial Neural Network (ANN) – a backpropagation neural network with Levenberg-Marquardt training algorithm and Support Vector Machine (SVM) – with Gaussian kernel. The results show that waveform length consumes the least amount of computation time. With waveform length as an input feature, ANN and SVM exhibited an average overall classification accuracy of 91.33% and 91.03% respectively. Moreover, SVM consumed 36% more time than ANN or classification.",
+      "pushed_at": "2021-11-25T18:42:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Muhammad-Arsalan03/Adaptive-Control-of-Lower-limb-exoskeleton-Robot",
+      "stars": 16,
+      "desc": "Developed an adaptive (Robust and passivity based ) controller for the lower limb exoskeleton device/ walk assist device to provide rehabilitation to the stroke effected patients.",
+      "pushed_at": "2022-07-12T15:19:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "chimnonvuive/ExoModel",
+      "stars": 15,
+      "desc": "Lower Limb Exoskeleton Robot for Rehabilitation",
+      "pushed_at": "2022-06-03T01:43:24Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gabrielegilardi/FingerControl",
+      "stars": 11,
+      "desc": "Biomimetic Control of an Artificial Finger for Rehabilitation Robotics Using Shape Memory Alloy Actuators.",
+      "pushed_at": "2023-06-06T04:57:45Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "bio-inspired",
+        "dynamics",
+        "fuzzy-logic-control",
+        "matlab",
+        "pid-control",
+        "rehabilitation-robotics"
+      ]
+    },
+    {
+      "full_name": "AYurkewich/My-HERO",
+      "stars": 5,
+      "desc": "My-HERO myoelectric soft robotic glove for stroke rehabilitation",
+      "pushed_at": "2020-03-04T22:36:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AeroTechLab/RobotSystem-Lite",
+      "stars": 4,
+      "desc": "Robotic real-time control application for rehabilitation purposes capable of interacting with remote clients (single robot version)",
+      "pushed_at": "2025-04-30T12:09:20Z",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Nithinsaim/BCI-Robotic-Arm",
+      "stars": 4,
+      "desc": "🧠 EEG-driven BCI Robotic Arm for Motor Rehabilitation | CNN-LSTM | 85.89% Accuracy | IEEE Published",
+      "pushed_at": "2026-07-25T09:16:07Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "bci",
+        "cnn-lstm",
+        "deep-learning",
+        "eeg",
+        "ieee"
+      ]
+    },
+    {
+      "full_name": "Mustafahan786/MUSED-1",
+      "stars": 4,
+      "desc": "Public multichannel sEMG dataset for stroke rehabilitation research, including recordings from healthy participants and stroke patients for hand-gesture recognition, biomedical signal processing, machine learning, and rehabilitation robotics.",
+      "pushed_at": "2026-09-15T15:00:23Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomedical-signals",
+        "dataset",
+        "electromyography",
+        "machine-learning",
+        "rehabilitation-robotics",
+        "semg"
+      ]
+    },
+    {
+      "full_name": "61Ss/Multimodal-Integration-of-Motor-Imagery-BCI-VR-Robots",
+      "stars": 4,
+      "desc": "This project builds a multimodal motor imagery BCI system that fuses high-density EEG, adaptive virtual reality tasks, and assistive lower-limb robotics. By combining cognitive workload detection with hierarchical EEG channel selection, it aims to deliver accurate, portable, and engaging rehabilitation training.",
+      "pushed_at": "2025-11-28T14:50:28Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "advien/poar-research-assistant",
+      "stars": 4,
+      "desc": "AI research assistant for prosthetics, orthotics & rehabilitation robotics papers. RAG pipeline with streaming citations, structured summaries, terminology extraction, and paper comparison. Built with Next.js 15, Claude, pgvector. Includes observability tracing and DeepEval evaluation pipeline.",
+      "pushed_at": "2026-11-19T10:12:05Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "anthropic",
+        "assistive-robotics",
+        "biomechatronics",
+        "biomedical-engineering",
+        "claude"
+      ]
+    },
+    {
+      "full_name": "bharadwaj-chukkala/Enhancing-Rehabilitation-Outcomes-with-a-Virtual-Reality-Integrated-Robotic-System-for-Arm-Leg-Gait",
+      "stars": 3,
+      "desc": "ENPM640: Rehabilitation Robotics ",
+      "pushed_at": "2023-01-20T14:37:53Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zchenpds/gait_training_robot",
+      "stars": 3,
+      "desc": "ROS packages for mobile robot-assisted human gait training, featuring real-time gait monitoring, distance control, and sensor fusion for rehabilitation research.",
+      "pushed_at": "2026-05-04T01:48:18Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "david-s-martinez/Wearable-Robotics",
+      "stars": 3,
+      "desc": "Design and implementation of 2-DoF upper-limb exoskeleton with combined force and position control for rehabilitation",
+      "pushed_at": "2024-12-09T01:24:06Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rpradeepsurya/Robotic_EXoskeleton_for_Arm_Rehabilitation",
+      "stars": 3,
+      "desc": "B.E Mechatronics Engineering - Senior Project",
+      "pushed_at": "2022-07-29T02:27:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "fahaghverd/Control-the-Rehab-Robot",
+      "stars": 3,
+      "desc": "Control System Design for a wrist and forearm rehabilitative device utilizing MATLAB & Simulink",
+      "pushed_at": "2023-09-10T04:00:13Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Attivita-di-laboratorio-RAMS/BalanceBoardMenu",
+      "stars": 3,
+      "desc": "GUI for the Balance Platform System, a robotic rehabilitation device for exergame-based physical therapy, built in C# and Unity.",
+      "pushed_at": "2026-09-07T08:45:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AliAoun/RehabArm-RL-Sim2Real",
+      "stars": 3,
+      "desc": "Rehabilitation-focused robotic arm simulation utilizing Reinforcement Learning (PPO). Features a 'Sim-to-Real' pipeline with MuJoCo physics & Domain Randomization for robustness. Implements a medical reward function prioritizing movement smoothness and clinical safety(minimum jerk). Optimized for prosthetic control and assistive robotics research.",
+      "pushed_at": "2026-03-04T04:46:04Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "assistive-technology",
+        "biomedical-engineering",
+        "control-theory",
+        "gymnasium",
+        "mujoco",
+        "ppo"
+      ]
+    },
+    {
+      "full_name": "simonkruelle/Wuji-Quartet",
+      "stars": 3,
+      "desc": "🏆 Category winner (Elderly and Rehabilitation) and 3rd place overall, Leukerbad Robotics Carnival '26. Two Wuji Hand 2 robot hands play the piano and teach it to your fingers: a MIDI file in, a finger plan out, found by sampling-based trajectory optimisation in MuJoCo.",
+      "pushed_at": "2026-12-06T15:04:20Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "dexterous-manipulation",
+        "hackathon",
+        "mujoco",
+        "piano",
+        "robot-hand",
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "madlaa/NTNU-master-thesis",
+      "stars": 3,
+      "desc": "Master thesis written during the spring of 2017 as part of the course \"TTK4900 Teknisk kybernetikk, masteroppgave\" at the Norwegian University of Science and Technology (NTNU). This course corresponds to a workload of 30 ECTS credits, equivalent to an entire semester workload. The master thesis is titled \"Robotic rehabilitation of upper-limb after stroke\" and is a continuation of my work in a prior project thesis with the same title.",
+      "pushed_at": "2017-06-07T08:59:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tsyl-tsyl/ai-rehabilitation-platform",
+      "stars": 2,
+      "desc": "ai rehabilitation robot",
+      "pushed_at": "2025-11-21T07:52:42Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "awkyu/upper-limb-exoskeleton",
+      "stars": 2,
+      "desc": "BME 590 Rehabilitation Robotics Project",
+      "pushed_at": "2023-12-22T04:27:53Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "812021664/Hand-Rehabilitation-Robot",
+      "stars": 2,
+      "desc": "Stroke and hand injuries reduce finger mobility and grip strength, requiring repetitive physiotherapy. Traditional rehab is costly, time-consuming, and lacks objective tracking. An affordable hand rehab robot provides controlled, adaptive movements for clinical/home use with progress monitoring for better recovery. ",
+      "pushed_at": "2026-04-05T16:52:44Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jeferal/parallel_robot",
+      "stars": 2,
+      "desc": "Real time control of a 4DOF parallel robot based on ROS2.",
+      "pushed_at": "2021-03-15T09:57:12Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "control-systems",
+        "parallel-robot",
+        "real-time",
+        "rehabilitation",
+        "robot",
+        "ros2"
+      ]
+    },
+    {
+      "full_name": "harshvardhanshah63/Robotic-Arm-Esp-Now-Flex-Sensor-",
+      "stars": 2,
+      "desc": "A robotic hand that mimics human finger movements can be useful in rehabilitation, prosthetics, automation, and research. This project focuses on designing and developing a wireless robotic hand using flex sensors and ESP32 microcontrollers.",
+      "pushed_at": "2026-01-30T13:53:57Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ersozberk/brain-signal-controlled-robotic-glove",
+      "stars": 2,
+      "desc": "EEG-Controlled Robotic Glove: An assistive neuro-rehabilitation system designed for stroke patients with right-hand paralysis. It decodes brain signals using a NeuroSky MindWave EEG headset and translates them into physical hand movements via a pneumatic-actuated robotic glove controlled by Arduino.",
+      "pushed_at": "2026-04-26T18:06:35Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "assistive-technology",
+        "bci",
+        "biomedical-engineering",
+        "brain-computer-interface",
+        "eeg"
+      ]
+    },
+    {
+      "full_name": "Raine-4/PNF_master",
+      "stars": 2,
+      "desc": "This is a graduation design project, a program that controls a lower limb rehabilitation robot through Bluetooth connection. It also includes the functionality of registering an account to use cloud storage and assisting patients in customizing personalized rehabilitation plans.",
+      "pushed_at": "2024-05-22T11:27:38Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Dongjie-Cheng/RNR-TATD",
+      "stars": 2,
+      "desc": "Rehabilitation Nursing Robot-Trust Assessment Trial Database, 康复护理机器人信任度评估试验数据库",
+      "pushed_at": "2024-04-10T12:40:34Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "full_name": "PrefectHQ/prefect",
+  "html_url": "https://github.com/PrefectHQ/prefect",
+  "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+  "stargazers_count": 24324,
+  "forks_count": 2733,
+  "open_issues_count": 827,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2018-06-29T21:59:26Z",
+  "pushed_at": "2026-12-13T08:12:26Z",
+  "default_branch": "main",
+  "homepage": "https://prefect.io",
+  "license": "Apache-2.0",
+  "topics": [
+    "automation",
+    "data",
+    "data-engineering",
+    "data-ops",
+    "data-science",
+    "infrastructure",
+    "ml-ops",
+    "observability",
+    "orchestration",
+    "pipeline",
+    "prefect",
+    "python"
+  ],
+  "query": "PrefectHQ/prefect",
+  "latest_release": {
+    "tag": "3.9.8",
+    "published_at": "2026-12-10T21:46:37Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/PrefectHQ/prefect/blob/main/README.md",
+    "blob_sha": "95f2bfa8a02f6bf45ed4ee32e1db57dba73b035d"
+  }
+}

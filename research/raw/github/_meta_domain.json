@@ -1,0 +1,283 @@
+[
+  {
+    "full_name": "opencap-org/opencap-core",
+    "html_url": "https://github.com/opencap-org/opencap-core",
+    "description": "Main OpenCap processing pipeline",
+    "stargazers_count": 398,
+    "forks_count": 264,
+    "open_issues_count": 54,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2022-10-04T18:44:36Z",
+    "pushed_at": "2026-12-08T19:39:41Z",
+    "default_branch": "main",
+    "homepage": null,
+    "license": "Apache-2.0",
+    "topics": [],
+    "query": "stanfordnmbl/opencap-core",
+    "latest_release": {
+      "tag": "v1.0.0",
+      "published_at": "2022-12-09T20:49:42Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/opencap-org/opencap-core/blob/main/README.md",
+      "blob_sha": "4b07c88b0a9e365719912098fd1e85f7046158b0"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+    "html_url": "https://github.com/avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+    "description": "A framework for quality assessment of exercises in physical rehabilitation based on skeletal joint displacements collected with a motion capture system.",
+    "stargazers_count": 75,
+    "forks_count": 22,
+    "open_issues_count": 0,
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "created_at": "2020-01-22T21:53:31Z",
+    "pushed_at": "2023-12-20T16:00:35Z",
+    "default_branch": "master",
+    "homepage": "",
+    "license": null,
+    "topics": [
+      "deep-neural-networks",
+      "movement-modeling",
+      "physical-rehabilitation",
+      "spatio-temporal-models"
+    ],
+    "query": "avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises/blob/master/README.md",
+      "blob_sha": "5a287b685118324c3e11c96599680ecb99aeb586"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "jessicaxtang/ExerciseLLM",
+    "html_url": "https://github.com/jessicaxtang/ExerciseLLM",
+    "description": "[ARIAL@IJCAI2025] Rehabilitation Exercise Quality Assessment and Feedback Generation Using Large Language Models with Prompt Engineering",
+    "stargazers_count": 8,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "language": "Jupyter Notebook",
+    "archived": false,
+    "created_at": "2024-06-28T15:17:46Z",
+    "pushed_at": "2025-11-07T01:19:48Z",
+    "default_branch": "main",
+    "homepage": "",
+    "license": null,
+    "topics": [],
+    "query": "jessicaxtang/ExerciseLLM",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/jessicaxtang/ExerciseLLM/blob/main/README.md",
+      "blob_sha": "327a9a6ebfaaa837615b1100881ac4c2326b184d"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "knowledge-ukraine/medlocalgpt",
+    "html_url": "https://github.com/knowledge-ukraine/medlocalgpt",
+    "description": "⚕️ Applying LLM-powered AI Agents to Support for Physical Rehabilitation & Telerehabilitation Therapists, Students, and Patients. Use EBSCO articles dataset; Embeddings; local/external LLMs (Phi-4-mini, Gemma-3-1B-it, Llama-3.2-1B-Instruct, etc.).",
+    "stargazers_count": 15,
+    "forks_count": 6,
+    "open_issues_count": 2,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-08-14T14:33:12Z",
+    "pushed_at": "2025-09-11T11:04:22Z",
+    "default_branch": "master",
+    "homepage": "https://demo.medlocalgpt.pp.ua/",
+    "license": "BSD-3-Clause-Clear",
+    "topics": [
+      "ai-assistant",
+      "chatbot",
+      "computational-linguistics",
+      "dialogue-systems",
+      "digital-health",
+      "embeddings",
+      "gpt",
+      "human-computer-interaction",
+      "llm",
+      "openai",
+      "telemedicine",
+      "telerehabilitation"
+    ],
+    "query": "knowledge-ukraine/medlocalgpt",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/knowledge-ukraine/medlocalgpt/blob/master/README.md",
+      "blob_sha": "7d72d5dcf092be348d83be906129644cffd23d5d"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "MSD-IRIMAS/DeepRehabPile",
+    "html_url": "https://github.com/MSD-IRIMAS/DeepRehabPile",
+    "description": "A Standardized Benchmark for Skeleton-Based Rehabilitation Assessment Using Deep Learning",
+    "stargazers_count": 19,
+    "forks_count": 1,
+    "open_issues_count": 0,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2025-07-22T15:28:39Z",
+    "pushed_at": "2026-06-07T16:00:16Z",
+    "default_branch": "main",
+    "homepage": "https://msd-irimas.github.io/pages/DeepRehabPile/",
+    "license": "GPL-3.0",
+    "topics": [
+      "deep-learning",
+      "human-motion",
+      "human-motion-analysis",
+      "machine-learning",
+      "physical-rehabilitation",
+      "rehabilitation-assessment",
+      "skeleton-based-models",
+      "time-series-classification",
+      "time-series-regression"
+    ],
+    "query": "MSD-IRIMAS/DeepRehabPile",
+    "latest_release": {
+      "tag": "v0.1.3",
+      "published_at": "2026-06-07T16:00:17Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/MSD-IRIMAS/DeepRehabPile/blob/main/README.md",
+      "blob_sha": "df86a74153fe91e7b6fe71ff7c601ff25dec068b"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "celaltrk/rehab-robot-mcp",
+    "html_url": "https://github.com/celaltrk/rehab-robot-mcp",
+    "description": "Instructing rehabilitation robots with language models over the Model Context Protocol. A robot-agnostic core with a deterministic safety validator between the model and the hardware, demonstrated on a Novint Falcon under ROS 2. ETH Zurich SMS Lab semester project.",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2026-10-08T09:56:59Z",
+    "pushed_at": "2026-10-12T07:40:43Z",
+    "default_branch": "main",
+    "homepage": null,
+    "license": "MIT",
+    "topics": [
+      "chai3d",
+      "eth-zurich",
+      "haptics",
+      "llm",
+      "mcp",
+      "model-context-protocol",
+      "novint-falcon",
+      "rehabilitation-robotics",
+      "robotics",
+      "ros2"
+    ],
+    "query": "celaltrk/rehab-robot-mcp",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/celaltrk/rehab-robot-mcp/blob/main/README.md",
+      "blob_sha": "fa68b458afb3c7c78b8b3237f874b7f967062e5f"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "lobehub/lobehub",
+    "html_url": "https://github.com/lobehub/lobehub",
+    "description": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+    "stargazers_count": 86638,
+    "forks_count": 16416,
+    "open_issues_count": 1374,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-05-21T07:19:12Z",
+    "pushed_at": "2026-12-13T12:11:01Z",
+    "default_branch": "canary",
+    "homepage": "https://lobehub.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "agent",
+      "agent-collaboration",
+      "agent-harness",
+      "loop-engineering",
+      "mcp",
+      "personal-assistant",
+      "proactive-agent",
+      "skills",
+      "super-agent",
+      "task-management"
+    ],
+    "query": "lobehub/lobe-chat",
+    "latest_release": {
+      "tag": "v2.3.9",
+      "published_at": "2026-12-10T17:22:39Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/lobehub/lobehub/blob/canary/README.md",
+      "blob_sha": "a07b440485e6721235edf71d7e809a0f241d31f4"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "ml-explore/mlx-lm",
+    "html_url": "https://github.com/ml-explore/mlx-lm",
+    "description": "Run LLMs with MLX",
+    "stargazers_count": 7942,
+    "forks_count": 1291,
+    "open_issues_count": 381,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2025-03-11T16:38:30Z",
+    "pushed_at": "2026-12-11T21:25:38Z",
+    "default_branch": "main",
+    "homepage": "",
+    "license": "MIT",
+    "topics": [
+      "llms",
+      "mlx"
+    ],
+    "query": "ml-explore/mlx-lm",
+    "latest_release": {
+      "tag": "v0.32.2",
+      "published_at": "2026-10-16T02:49:02Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/ml-explore/mlx-lm/blob/main/README.md",
+      "blob_sha": "0346168a1d71377b9baf51edb35d9a5b176a0dc4"
+    },
+    "group": "domain"
+  },
+  {
+    "full_name": "PingYe616/Actioneval-Medbench",
+    "html_url": "https://github.com/PingYe616/Actioneval-Medbench",
+    "description": "ActionEval-MedBench benchmarks multimodal LLMs on rehabilitation and biomechanics videos, measuring movement understanding, clinical reasoning, pathological compensation, and visual-grounding safety across 522 videos and 26 models.",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "language": "CSS",
+    "archived": false,
+    "created_at": "2026-09-16T10:06:55Z",
+    "pushed_at": "2026-09-16T13:35:52Z",
+    "default_branch": "main",
+    "homepage": null,
+    "license": null,
+    "topics": [],
+    "query": "PingYe616/Actioneval-MedBench",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/PingYe616/Actioneval-Medbench/blob/main/README.md",
+      "blob_sha": "b2e515e400981b9e6a0f0d633e849b29328003ea"
+    },
+    "group": "domain"
+  }
+]

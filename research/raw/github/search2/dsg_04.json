@@ -1,0 +1,750 @@
+{
+  "q": "headless ui in:name,description,readme",
+  "total": 474928,
+  "items": [
+    {
+      "full_name": "sindresorhus/awesome",
+      "stars": 551905,
+      "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ]
+    },
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 345772,
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ]
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "stars": 199315,
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "farion1231/cc-switch",
+      "stars": 160851,
+      "desc": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-tools",
+        "claude-code",
+        "codex",
+        "deepseek-harness",
+        "desktop-app",
+        "grok"
+      ]
+    },
+    {
+      "full_name": "harry0703/MoneyPrinterTurbo",
+      "stars": 149004,
+      "desc": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-video-generator",
+        "content-creation",
+        "ffmpeg",
+        "instagram-reels",
+        "llm",
+        "python"
+      ]
+    },
+    {
+      "full_name": "ripienaar/free-for-dev",
+      "stars": 145442,
+      "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free-for-developers"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139883,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "stars": 128831,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "full_name": "jaywcjlove/awesome-mac",
+      "stars": 120869,
+      "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "nexu-io/open-design",
+      "stars": 112099,
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ]
+    },
+    {
+      "full_name": "D4Vinci/Scrapling",
+      "stars": 109242,
+      "desc": "🕷️ The BEST Web Scraping framework that handles everything from a single request to a full-scale crawl! Don't be shy, join here: https://discord.gg/EMgGbDceNQ a",
+      "pushed_at": "2026-12-12",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-scraping",
+        "automation",
+        "crawler",
+        "crawling",
+        "crawling-python"
+      ]
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "stars": 101002,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ]
+    },
+    {
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "stars": 99120,
+      "desc": "A collection of MCP servers.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "mcp"
+      ]
+    },
+    {
+      "full_name": "puppeteer/puppeteer",
+      "stars": 95962,
+      "desc": "JavaScript API for Chrome and Firefox",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "automation",
+        "chrome",
+        "chromium",
+        "developer-tools",
+        "firefox",
+        "headless-chrome"
+      ]
+    },
+    {
+      "full_name": "cheaper-inference/OmniRoute",
+      "stars": 93795,
+      "desc": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ]
+    },
+    {
+      "full_name": "career-ops-hq/career-ops",
+      "stars": 88179,
+      "desc": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover le",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agent",
+        "ai-job-search",
+        "ats",
+        "career",
+        "career-ops"
+      ]
+    },
+    {
+      "full_name": "cloudflare/security-audit-skill",
+      "stars": 86579,
+      "desc": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "storytold/photocraft",
+      "stars": 84331,
+      "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing"
+      ]
+    },
+    {
+      "full_name": "unslothai/unsloth",
+      "stars": 83754,
+      "desc": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma"
+      ]
+    },
+    {
+      "full_name": "Z4nzu/hackingtool",
+      "stars": 82652,
+      "desc": "ALL IN ONE Hacking Tool For Hackers",
+      "pushed_at": "2026-12-08",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-all-in-one-hackingtool",
+        "ai-hacking",
+        "ai-security-tool",
+        "ai-security-tools",
+        "allinonehackingtool",
+        "besthackingtool"
+      ]
+    },
+    {
+      "full_name": "abi/screenshot-to-code",
+      "stars": 81773,
+      "desc": "Drop in a screenshot and convert it to clean code (HTML/Tailwind/React/Vue)",
+      "pushed_at": "2026-11-15",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "usestrix/strix",
+      "stars": 80203,
+      "desc": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-pentesting",
+        "ai-security",
+        "artificial-intelligence"
+      ]
+    },
+    {
+      "full_name": "enaqx/awesome-react",
+      "stars": 75560,
+      "desc": "A collection of awesome things regarding React ecosystem",
+      "pushed_at": "2026-09-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "javascript",
+        "react",
+        "react-apps",
+        "react-native"
+      ]
+    },
+    {
+      "full_name": "vuejs/awesome-vue",
+      "stars": 73433,
+      "desc": "🎉 A curated list of awesome things related to Vue.js",
+      "pushed_at": "2026-11-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "HKUDS/CLI-Anything",
+      "stars": 73067,
+      "desc": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "pushed_at": "2026-11-20",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cline/cline",
+      "stars": 72220,
+      "desc": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "stars": 69846,
+      "desc": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agentic-ai",
+        "agentic-coding",
+        "agentic-engineering",
+        "agentic-workflow",
+        "ai",
+        "ai-agents"
+      ]
+    },
+    {
+      "full_name": "bilawalsidhu/gods-eye-view",
+      "stars": 69176,
+      "desc": "God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "3d-globe",
+        "cesium",
+        "flight-tracking",
+        "geospatial",
+        "geospatial-intelligence",
+        "gis"
+      ]
+    },
+    {
+      "full_name": "openinterpreter/openinterpreter",
+      "stars": 69065,
+      "desc": "A coding agent for open models like Kimi K3.1 and GLM 5.3",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "acp",
+        "coding-agent",
+        "deepseek",
+        "kimi",
+        "python",
+        "qwen"
+      ]
+    },
+    {
+      "full_name": "sindresorhus/awesome-nodejs",
+      "stars": 67807,
+      "desc": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "javascript",
+        "list",
+        "node",
+        "nodejs"
+      ]
+    },
+    {
+      "full_name": "bradtraversy/design-resources-for-developers",
+      "stars": 67573,
+      "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "xtekky/gpt4free",
+      "stars": 67189,
+      "desc": "The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3",
+      "pushed_at": "2026-12-12",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "chatbot",
+        "chatbots",
+        "chatgpt",
+        "chatgpt-4",
+        "chatgpt-api",
+        "chatgpt-free"
+      ]
+    },
+    {
+      "full_name": "HKUDS/DeepTutor",
+      "stars": 67135,
+      "desc": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch",
+        "interactive-learning"
+      ]
+    },
+    {
+      "full_name": "microsoft/autogen",
+      "stars": 61997,
+      "desc": "A programming framework for agentic AI",
+      "pushed_at": "2026-11-12",
+      "license": "CC-BY-4.0",
+      "archived": true,
+      "topics": [
+        "agentic",
+        "agentic-agi",
+        "agents",
+        "ai",
+        "autogen",
+        "autogen-ecosystem"
+      ]
+    },
+    {
+      "full_name": "rust-unofficial/awesome-rust",
+      "stars": 61354,
+      "desc": "A curated list of Rust code and resources.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "rust"
+      ]
+    },
+    {
+      "full_name": "hesreallyhim/awesome-claude-code",
+      "stars": 59950,
+      "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-code",
+        "agentic-coding",
+        "ai-workflow-optimization",
+        "ai-workflows",
+        "anthropic"
+      ]
+    },
+    {
+      "full_name": "agalwood/Motrix",
+      "stars": 59566,
+      "desc": "A full-featured download manager.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "aria2",
+        "bt",
+        "download",
+        "electron",
+        "linux",
+        "mac"
+      ]
+    },
+    {
+      "full_name": "vsouza/awesome-ios",
+      "stars": 54291,
+      "desc": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects ",
+      "pushed_at": "2026-08-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "apple-swift",
+        "arkit",
+        "awesome",
+        "ios",
+        "ios-animation",
+        "ios-libraries"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/awesome-openclaw-skills",
+      "stars": 54232,
+      "desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "clawd",
+        "clawdbot"
+      ]
+    },
+    {
+      "full_name": "moeru-ai/airi",
+      "stars": 52326,
+      "desc": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. ",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-companion",
+        "ai-vtuber",
+        "airi",
+        "digital-life",
+        "grok-companion",
+        "live2d"
+      ]
+    },
+    {
+      "full_name": "serhii-londar/open-source-mac-os-apps",
+      "stars": 52298,
+      "desc": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus"
+      ]
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "stars": 51421,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows"
+      ]
+    },
+    {
+      "full_name": "huginn/huginn",
+      "stars": 50767,
+      "desc": "Create agents that monitor and act on your behalf.  Your agents are standing by!",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent",
+        "automation",
+        "feed",
+        "feedgenerator",
+        "huginn",
+        "monitoring"
+      ]
+    },
+    {
+      "full_name": "brillout/awesome-react-components",
+      "stars": 49086,
+      "desc": "Curated List of React Components & Libraries.",
+      "pushed_at": "2026-01-26",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "react",
+        "react-component",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "9001/copyparty",
+      "stars": 47617,
+      "desc": "Portable file server with accelerated resumable uploads, dedup, WebDAV, SFTP, FTP, TFTP, zeroconf, media indexer, thumbnails++ all in one file",
+      "pushed_at": "2026-12-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "copyparty",
+        "file-server",
+        "file-sharing",
+        "file-upload-server",
+        "ftp-server",
+        "nas-frontend"
+      ]
+    },
+    {
+      "full_name": "juspay/hyperswitch",
+      "stars": 46753,
+      "desc": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and toke",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "adyen",
+        "beginner-friendly",
+        "featured",
+        "finance",
+        "fintech",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "payloadcms/payload",
+      "stars": 46246,
+      "desc": "Payload is the open-source, fullstack Next.js framework, giving you instant backend superpowers. Get a full TypeScript backend and admin panel instantly. Use Pa",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cms",
+        "content-management",
+        "content-management-system",
+        "express",
+        "graphql",
+        "headless"
+      ]
+    },
+    {
+      "full_name": "charmbracelet/bubbletea",
+      "stars": 46133,
+      "desc": "A powerful little TUI framework 🏗",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cli",
+        "elm-architecture",
+        "framework",
+        "functional",
+        "go",
+        "golang"
+      ]
+    },
+    {
+      "full_name": "tinyhumansai/openhuman",
+      "stars": 43147,
+      "desc": "The fastest, cheapest, most efficient open-source agent harness. Run more than 500 agents on a $10 VPS.",
+      "pushed_at": "2026-12-12",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "desktop",
+        "llm",
+        "local-first"
+      ]
+    },
+    {
+      "full_name": "Donchitos/Claude-Code-Game-Studios",
+      "stars": 43077,
+      "desc": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
+      "pushed_at": "2026-11-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "ai-assisted-development",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "game-design"
+      ]
+    }
+  ]
+}

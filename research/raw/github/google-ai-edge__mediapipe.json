@@ -1,0 +1,39 @@
+{
+  "full_name": "google-ai-edge/mediapipe",
+  "html_url": "https://github.com/google-ai-edge/mediapipe",
+  "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+  "stargazers_count": 38140,
+  "forks_count": 6275,
+  "open_issues_count": 227,
+  "language": "C++",
+  "archived": false,
+  "created_at": "2019-06-13T19:16:41Z",
+  "pushed_at": "2026-12-12T01:32:32Z",
+  "default_branch": "master",
+  "homepage": "https://ai.google.dev/edge/mediapipe",
+  "license": "Apache-2.0",
+  "topics": [
+    "android",
+    "audio-processing",
+    "c-plus-plus",
+    "calculator",
+    "computer-vision",
+    "deep-learning",
+    "framework",
+    "graph-based",
+    "graph-framework",
+    "inference",
+    "machine-learning",
+    "mediapipe"
+  ],
+  "query": "google-ai-edge/mediapipe",
+  "latest_release": {
+    "tag": "v1.4.0",
+    "published_at": "2026-12-11T22:40:42Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/google-ai-edge/mediapipe/blob/master/README.md",
+    "blob_sha": "746f32d0d9d77200be506f50a8afcb812b1314ec"
+  }
+}

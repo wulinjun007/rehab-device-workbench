@@ -1,0 +1,406 @@
+{
+  "q": "design-system in:name",
+  "total": 72765,
+  "items": [
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380247,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "ByteByteGoHq/system-design-101",
+      "stars": 91694,
+      "desc": "Explain complex systems using visuals and simple terms. Help you prepare for system design interviews.",
+      "pushed_at": "2025-04-04",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "karanpratapsingh/system-design",
+      "stars": 47376,
+      "desc": "Learn how to design systems at scale and prepare for system design interviews",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "ashishps1/awesome-system-design-resources",
+      "stars": 43903,
+      "desc": "Learn System Design concepts and prepare for interviews using free resources.",
+      "pushed_at": "2026-12-05",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "systemdesign42/system-design-academy",
+      "stars": 30044,
+      "desc": "If you want to become good at AI engineering & system design, join this newsletter 👇",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "liquidslr/system-design-notes",
+      "stars": 29852,
+      "desc": "Notes of the book System Desgin Interview - An Insider's Guide",
+      "pushed_at": "2026-08-12",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "alexpate/awesome-design-systems",
+      "stars": 26550,
+      "desc": "💅🏻 ⚒ A collection of awesome design systems",
+      "pushed_at": "2026-11-13",
+      "license": "Unlicense",
+      "archived": false
+    },
+    {
+      "full_name": "checkcheckzz/system-design-interview",
+      "stars": 23917,
+      "desc": "System design interview for IT companies",
+      "pushed_at": "2023-04-03",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "InterviewReady/system-design-resources",
+      "stars": 18581,
+      "desc": "These are the best resources for System Design on the Internet",
+      "pushed_at": "2025-07-16",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "madd86/awesome-system-design",
+      "stars": 12690,
+      "desc": "A curated list of awesome System Design (A.K.A. Distributed Systems) resources. ",
+      "pushed_at": "2026-11-24",
+      "license": "CC0-1.0",
+      "archived": false
+    },
+    {
+      "full_name": "Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies",
+      "stars": 11175,
+      "desc": "This repository contains a curated collection of 300+ case studies from over 80 companies, detailing practical applications and insights int",
+      "pushed_at": "2025-08-05",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "chiphuyen/machine-learning-systems-design",
+      "stars": 10764,
+      "desc": "A booklet on machine learning systems design with exercises. NOT the repo for the book \"Designing Machine Learning Systems\", which is `dmls-",
+      "pushed_at": "2023-04-15",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon",
+      "stars": 9691,
+      "desc": "A design system built by IBM",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "shashank88/system_design",
+      "stars": 9300,
+      "desc": "Preparation links and resources for system design questions",
+      "pushed_at": "2024-05-10",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "greatfrontend/awesome-front-end-system-design",
+      "stars": 8662,
+      "desc": "Curated front end system design resources for interviews and learning",
+      "pushed_at": "2026-11-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Jeevan-kumar-Raj/Grokking-System-Design",
+      "stars": 6617,
+      "desc": "Systems design is the process of defining the architecture, modules, interfaces, and data for a system to satisfy specified requirements. Sy",
+      "pushed_at": "2024-03-06",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "weeeBox/mobile-system-design",
+      "stars": 5896,
+      "desc": "A simple framework for mobile system design interviews",
+      "pushed_at": "2026-01-07",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "Coder-World04/Complete-System-Design",
+      "stars": 5597,
+      "desc": "This repository contains everything you need to become proficient in System Design",
+      "pushed_at": "2024-10-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ombharatiya/ai-system-design-guide",
+      "stars": 4983,
+      "desc": "AI system design guide for engineers building production AI systems and evals.",
+      "pushed_at": "2026-11-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "javabuddy/best-system-design-resources",
+      "stars": 4559,
+      "desc": "A collection of best resources to learn System Design, Software architecture, and prepare for System Design Interviews",
+      "pushed_at": "2026-11-28",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "salesforce-ux/design-system",
+      "stars": 3699,
+      "desc": "Salesforce Lightning Design System",
+      "pushed_at": "2026-06-02",
+      "license": "NOASSERTION",
+      "archived": true
+    },
+    {
+      "full_name": "puncsky/system-design-and-architecture",
+      "stars": 3660,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.",
+      "pushed_at": "2026-11-14",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "arpitbbhayani/system-design-questions",
+      "stars": 3191,
+      "desc": "A no-fluff and highly practical masterclass that reignites engineering curiosity and helps SDE-2, SDE-3, and above become great at designing",
+      "pushed_at": "2026-07-14",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "Admol/SystemDesign",
+      "stars": 3130,
+      "desc": "系统设计面试：内幕指南（System Design Interview: An Insider’s Guide）",
+      "pushed_at": "2026-06-08",
+      "license": "BSD-3-Clause",
+      "archived": false
+    },
+    {
+      "full_name": "mercari/ml-system-design-pattern",
+      "stars": 2941,
+      "desc": "System design patterns for machine learning",
+      "pushed_at": "2021-10-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon-components-svelte",
+      "stars": 2925,
+      "desc": "Svelte implementation of the Carbon Design System",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "creativetimofficial/argon-design-system",
+      "stars": 2477,
+      "desc": "Argon - Design System for Bootstrap 4 by Creative Tim",
+      "pushed_at": "2024-06-26",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/design-system",
+      "stars": 2265,
+      "desc": "Design system that was used by @modulz. It’s now archived and superceded by Radix Themes. (See https://github.com/radix-ui/themes)",
+      "pushed_at": "2024-03-15",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "arielsalminen/vue-design-system",
+      "stars": 2191,
+      "desc": "An open source tool for building UI Design Systems with Vue.js",
+      "pushed_at": "2023-04-19",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "codersguild/System-Design",
+      "stars": 2182,
+      "desc": "It's just fascinating. How is modern software designed? 🤔 Some design-level considerations for scalability, maintainability eventual consist",
+      "pushed_at": "2024-02-21",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "DreamOfTheRedChamber/system-design-interviews",
+      "stars": 2138,
+      "desc": "",
+      "pushed_at": "2024-05-13",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "storybookjs/design-system",
+      "stars": 2015,
+      "desc": "🗃 Storybook Design System",
+      "pushed_at": "2025-05-30",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "resumejob/system-design-algorithms",
+      "stars": 1605,
+      "desc": "Advanced data structure and algorithm for system design，系统设计需要了解的算法",
+      "pushed_at": "2025-09-23",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "seek-oss/braid-design-system",
+      "stars": 1580,
+      "desc": "Themeable design system for the SEEK Group",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "NirmalSilwal/system-design-resources",
+      "stars": 1456,
+      "desc": "Contains system design materials to prepare for system design interviews 🚩👨‍💻👨‍💻👨‍💻 ",
+      "pushed_at": "2023-04-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "armankhondker/best-system-design-resources",
+      "stars": 1436,
+      "desc": "Learn System Design concepts and prepare for interviews using free resources. ",
+      "pushed_at": "2025-02-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "victordibia/designing-multiagent-systems",
+      "stars": 1405,
+      "desc": "Building LLM-Enabled Multi Agent Applications from Scratch",
+      "pushed_at": "2026-08-24",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "soulmachine/system-design",
+      "stars": 1370,
+      "desc": "系统设计面试题精选",
+      "pushed_at": "2022-10-20",
+      "license": "CC0-1.0",
+      "archived": false
+    },
+    {
+      "full_name": "bregman-arie/system-design-notebook",
+      "stars": 1349,
+      "desc": "Learn System Design step by step",
+      "pushed_at": "2023-08-06",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "brendandburns/designing-distributed-systems-labs",
+      "stars": 1310,
+      "desc": "Labs for the Designing Distributed Systems book.",
+      "pushed_at": "2023-01-31",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "Sairyss/system-design-patterns",
+      "stars": 1293,
+      "desc": "Resources related to distributed systems, system design, microservices, scalability and performance, etc",
+      "pushed_at": "2025-01-22",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "lahin31/system-design-bangla",
+      "stars": 1255,
+      "desc": "System Design Tutorial in Bangla",
+      "pushed_at": "2026-08-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "amitshekhariitbhu/ai-system-design",
+      "stars": 1197,
+      "desc": "AI System Design - Learn how to design AI systems built on LLMs, RAG, and AI Agents step by step.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon-design-kit",
+      "stars": 1113,
+      "desc": "A versioned, comprehensive kit of the Carbon Design System visual assets (components, icons, pictograms, text styles, color styles, grid tem",
+      "pushed_at": "2025-08-21",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "SweetCodey/system-design-masterclass",
+      "stars": 1108,
+      "desc": "This material is based on the System Design Masterclass (2025) course available on Udemy. You can find the course here: System Design Master",
+      "pushed_at": "2026-05-16",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "devkodeio/frontend-system-design",
+      "stars": 1105,
+      "desc": "Frontend System Design Guide",
+      "pushed_at": "2022-02-24",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "design-first/system-designer",
+      "stars": 1075,
+      "desc": "A low-code development platform for creating systems 🇺🇦#standwithUkraine",
+      "pushed_at": "2026-01-07",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon-components-react",
+      "stars": 1071,
+      "desc": "React components for the Carbon Design System",
+      "pushed_at": "2020-07-27",
+      "license": "Apache-2.0",
+      "archived": true
+    },
+    {
+      "full_name": "brendandburns/designing-distributed-systems",
+      "stars": 1065,
+      "desc": "Sample code and configuration files from the Designing Distributed Systems book.",
+      "pushed_at": "2024-12-04",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "OpesanyaAdebayo/systems-design",
+      "stars": 1061,
+      "desc": "All things systems design. Resources, Interview questions, e.t.c",
+      "pushed_at": "2021-08-27",
+      "license": "MIT",
+      "archived": false
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+{
+  "q": "component library in:name,description,readme",
+  "total": 3208193,
+  "items": [
+    {
+      "full_name": "codecrafters-io/build-your-own-x",
+      "stars": 568987,
+      "desc": "Master programming by recreating your favorite technologies from scratch.",
+      "pushed_at": "2026-11-19",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ]
+    },
+    {
+      "full_name": "sindresorhus/awesome",
+      "stars": 551905,
+      "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ]
+    },
+    {
+      "full_name": "public-apis/public-apis",
+      "stars": 504590,
+      "desc": "A collective list of free APIs",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list"
+      ]
+    },
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380244,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "design",
+        "design-patterns",
+        "design-system",
+        "development",
+        "interview",
+        "interview-practice"
+      ]
+    },
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 345772,
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ]
+    },
+    {
+      "full_name": "vinta/awesome-python",
+      "stars": 339807,
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ]
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "stars": 322095,
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "stars": 265626,
+      "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "pushed_at": "2024-11-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "cheatsheets",
+        "devops",
+        "guidelines"
+      ]
+    },
+    {
+      "full_name": "react/react",
+      "stars": 252565,
+      "desc": "The library for web and native user interfaces.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "declarative",
+        "frontend",
+        "javascript",
+        "library",
+        "react",
+        "ui"
+      ]
+    },
+    {
+      "full_name": "firecrawl/firecrawl",
+      "stars": 219895,
+      "desc": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "pushed_at": "2026-12-13",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-crawler",
+        "ai-scraping",
+        "ai-search",
+        "crawler"
+      ]
+    },
+    {
+      "full_name": "yt-dlp/yt-dlp",
+      "stars": 215109,
+      "desc": "A feature-rich command-line audio/video downloader",
+      "pushed_at": "2026-12-13",
+      "license": "Unlicense",
+      "archived": false,
+      "topics": [
+        "cli",
+        "downloader",
+        "python",
+        "sponsorblock",
+        "youtube-dl",
+        "youtube-downloader"
+      ]
+    },
+    {
+      "full_name": "vuejs/vue",
+      "stars": 211888,
+      "desc": "This is the repo for Vue 2. For Vue 3, go to https://github.com/vuejs/core",
+      "pushed_at": "2024-10-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "framework",
+        "frontend",
+        "javascript",
+        "vue"
+      ]
+    },
+    {
+      "full_name": "DietrichGebert/ponytail",
+      "stars": 211135,
+      "desc": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules"
+      ]
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "stars": 199315,
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "flutter/flutter",
+      "stars": 181602,
+      "desc": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
+      "pushed_at": "2026-12-13",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": [
+        "android",
+        "app-framework",
+        "cross-platform",
+        "dart",
+        "dart-platform",
+        "desktop"
+      ]
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "stars": 174641,
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163136,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ]
+    },
+    {
+      "full_name": "Graphify-Labs/graphify",
+      "stars": 160397,
+      "desc": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "antigravity",
+        "ast",
+        "claude-code",
+        "code-analysis",
+        "code-search"
+      ]
+    },
+    {
+      "full_name": "langflow-ai/langflow",
+      "stars": 157248,
+      "desc": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "chatgpt",
+        "generative-ai",
+        "large-language-models",
+        "multiagent",
+        "react-flow"
+      ]
+    },
+    {
+      "full_name": "langchain-ai/langchain",
+      "stars": 150728,
+      "desc": "The agent engineering platform.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "deepagents"
+      ]
+    },
+    {
+      "full_name": "Shubhamsaboo/awesome-llm-apps",
+      "stars": 147906,
+      "desc": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "pushed_at": "2026-12-11",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ]
+    },
+    {
+      "full_name": "ripienaar/free-for-dev",
+      "stars": 145442,
+      "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free-for-developers"
+      ]
+    },
+    {
+      "full_name": "excalidraw/excalidraw",
+      "stars": 137342,
+      "desc": "Virtual whiteboard for sketching hand-drawn like diagrams",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "canvas",
+        "collaboration",
+        "diagrams",
+        "drawing",
+        "hacktoberfest",
+        "productivity"
+      ]
+    },
+    {
+      "full_name": "shadcn-ui/ui",
+      "stars": 130519,
+      "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "base-ui",
+        "components",
+        "gen-ui",
+        "generative-ai",
+        "generative-ui"
+      ]
+    },
+    {
+      "full_name": "kubernetes/kubernetes",
+      "stars": 128889,
+      "desc": "Production-Grade Container Scheduling and Management",
+      "pushed_at": "2026-12-10",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "cncf",
+        "containers",
+        "go",
+        "kubernetes"
+      ]
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "stars": 128831,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "claude-code",
+        "codex",
+        "cursor"
+      ]
+    },
+    {
+      "full_name": "react/react-native",
+      "stars": 127110,
+      "desc": "A framework for building native applications using React",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "android",
+        "app-framework",
+        "cross-platform",
+        "ios",
+        "mobile",
+        "mobile-development"
+      ]
+    },
+    {
+      "full_name": "addyosmani/agent-skills",
+      "stars": 124450,
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "thedotmack/claude-mem",
+      "stars": 122746,
+      "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-agents",
+        "ai-memory",
+        "anthropic",
+        "artificial-intelligence",
+        "chromadb"
+      ]
+    },
+    {
+      "full_name": "jaywcjlove/awesome-mac",
+      "stars": 120869,
+      "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "nexu-io/open-design",
+      "stars": 112099,
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ]
+    },
+    {
+      "full_name": "axios/axios",
+      "stars": 109390,
+      "desc": "Promise based HTTP client for the browser and node.js",
+      "pushed_at": "2026-12-08",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "hacktoberfest",
+        "http-client",
+        "javascript",
+        "nodejs",
+        "promise"
+      ]
+    },
+    {
+      "full_name": "pytorch/pytorch",
+      "stars": 105955,
+      "desc": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "autograd",
+        "deep-learning",
+        "gpu",
+        "machine-learning",
+        "neural-network",
+        "numpy"
+      ]
+    },
+    {
+      "full_name": "goldbergyoni/nodebestpractices",
+      "stars": 105808,
+      "desc": "✅ The Node.js best practices list (July 2026)",
+      "pushed_at": "2026-06-15",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "best-practices",
+        "es6",
+        "eslint",
+        "express",
+        "expressjs",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "microsoft/terminal",
+      "stars": 105645,
+      "desc": "The new Windows Terminal and the original Windows console host, all in the same place!",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cmd",
+        "command-line",
+        "console",
+        "contributions-welcome",
+        "good-first-issue",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "fastapi/fastapi",
+      "stars": 105358,
+      "desc": "FastAPI framework, high performance, easy to learn, fast to code, ready for production",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "async",
+        "fastapi",
+        "framework",
+        "json",
+        "json-schema"
+      ]
+    },
+    {
+      "full_name": "react/create-react-app",
+      "stars": 103194,
+      "desc": "Set up a modern web app by running one command.",
+      "pushed_at": "2025-02-15",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "build-tools",
+        "react",
+        "zero-configuration"
+      ]
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "stars": 101003,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ]
+    },
+    {
+      "full_name": "ant-design/ant-design",
+      "stars": 100572,
+      "desc": "An enterprise-class UI design language and React UI library",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ant-design",
+        "antd",
+        "design-systems",
+        "react",
+        "typescript",
+        "ui-kit"
+      ]
+    },
+    {
+      "full_name": "mui/material-ui",
+      "stars": 99484,
+      "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "stars": 99120,
+      "desc": "A collection of MCP servers.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "mcp"
+      ]
+    },
+    {
+      "full_name": "oven-sh/bun",
+      "stars": 97347,
+      "desc": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "bun",
+        "bundler",
+        "javascript",
+        "javascriptcore",
+        "jsx",
+        "nodejs"
+      ]
+    },
+    {
+      "full_name": "infiniflow/ragflow",
+      "stars": 95489,
+      "desc": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai"
+      ]
+    },
+    {
+      "full_name": "PaddlePaddle/PaddleOCR",
+      "stars": 94331,
+      "desc": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports",
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai4science",
+        "chineseocr",
+        "document-parsing",
+        "document-translation",
+        "kie",
+        "ocr"
+      ]
+    },
+    {
+      "full_name": "cheaper-inference/OmniRoute",
+      "stars": 93795,
+      "desc": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ]
+    },
+    {
+      "full_name": "microsoft/ML-For-Beginners",
+      "stars": 92773,
+      "desc": "12 weeks, 26 lessons, 52 quizzes, classic Machine Learning for all",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "data-science",
+        "education",
+        "machine-learning",
+        "machine-learning-algorithms",
+        "machinelearning",
+        "machinelearning-python"
+      ]
+    },
+    {
+      "full_name": "MunGell/awesome-for-beginners",
+      "stars": 92389,
+      "desc": "A list of awesome beginners-friendly projects.",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "beginner-project",
+        "beginners-friendly",
+        "list"
+      ]
+    },
+    {
+      "full_name": "storybookjs/storybook",
+      "stars": 91939,
+      "desc": "Storybook is the industry standard workshop for building, documenting, and testing UI components in isolation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "angular",
+        "components",
+        "design-systems",
+        "documentation",
+        "html",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "bregman-arie/devops-exercises",
+      "stars": 87155,
+      "desc": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualizat",
+      "pushed_at": "2025-12-27",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ansible",
+        "aws",
+        "azure",
+        "coding",
+        "containers",
+        "devops"
+      ]
+    },
+    {
+      "full_name": "lobehub/lobehub",
+      "stars": 86634,
+      "desc": "🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better every week.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent",
+        "agent-collaboration",
+        "agent-harness",
+        "loop-engineering",
+        "mcp",
+        "personal-assistant"
+      ]
+    }
+  ]
+}

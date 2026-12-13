@@ -1,0 +1,313 @@
+{
+  "q": "rehabilitation exercise",
+  "total": 268,
+  "items": [
+    {
+      "full_name": "avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+      "stars": 75,
+      "desc": "A framework for quality assessment of exercises in physical rehabilitation based on skeletal joint displacements collected with a motion capture system.",
+      "pushed_at": "2023-12-20T16:00:35Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "deep-neural-networks",
+        "movement-modeling",
+        "physical-rehabilitation",
+        "spatio-temporal-models"
+      ]
+    },
+    {
+      "full_name": "Kelly510/RehabExerAssess",
+      "stars": 14,
+      "desc": "[TNSRE 2023] The official PyTorch code for A Skeleton-Based Rehabilitation Exercise Assessment System With Rotation Invariance",
+      "pushed_at": "2025-07-27T12:17:05Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ulkudilemre/a-deep-learning-framework-for-assesing-physical-rehabilitation-exercises",
+      "stars": 9,
+      "desc": "trying to understand the framework",
+      "pushed_at": "2022-09-18T20:11:14Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jessicaxtang/ExerciseLLM",
+      "stars": 8,
+      "desc": "[ARIAL@IJCAI2025] Rehabilitation Exercise Quality Assessment and Feedback Generation Using Large Language Models with Prompt Engineering",
+      "pushed_at": "2025-11-07T01:19:48Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Gualor/aequus",
+      "stars": 5,
+      "desc": "Low cost portable system for interactive balance exercise games for rehabilitation.",
+      "pushed_at": "2020-05-16T15:57:21Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "python",
+        "raspberry-pi",
+        "rehabilitation",
+        "telemedicine"
+      ]
+    },
+    {
+      "full_name": "John-Prabu-A/Smart-Rehab-AI",
+      "stars": 4,
+      "desc": " Smart Rehabilitation: AI-Driven Exercise Assessment  and Live Feedback for Enhanced Recovery",
+      "pushed_at": "2025-07-12T23:38:47Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "amirmohammadnsh/fist-and-ball",
+      "stars": 4,
+      "desc": "Fist&Ball is a rehabilitation exercise game developed in Blender. Patients who suffer from hand amputees practice fist gestures with the help of magnets implanted in their forearms.",
+      "pushed_at": "2023-03-12T19:45:56Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "keanu77/exercise-prescription-recommendation",
+      "stars": 4,
+      "desc": "開源運動衛教工具：FITT-VP 規則式處方、PAR-Q+ 篩檢、中文 PDF，選用 Groq AI 行動建議。一般處方不需 API 金鑰。",
+      "pushed_at": "2026-10-19T14:58:37Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "acsm",
+        "ai",
+        "cloudflare-pages",
+        "exercise-prescription",
+        "fitt-vp",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "Ya-lin/Deep-Learning-Method-to-Assess-Rehabilitation-Exercises",
+      "stars": 3,
+      "desc": null,
+      "pushed_at": "2019-04-20T18:08:44Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tyrue/Graduation_project",
+      "stars": 3,
+      "desc": "다중 무선 컨트롤러를 이용한 VR 노인  재활 근력 운동 (VR Rehabilitation Exercise development for Elderly people’s muscle using multiple wireless controllers)",
+      "pushed_at": "2018-09-22T16:11:14Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "xiaolu-liu73/rehab-exercise-intervention-workbench",
+      "stars": 3,
+      "desc": "运康工作台（中国医疗体系版）- 运动康复临床工作台：心肺/呼吸/代谢/癌症/神经/肌骨损伤/精神健康/老年/残疾康复模块与循证运动处方 Exercise Rehabilitation Clinical Workbench",
+      "pushed_at": "2026-08-12T08:36:00Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "NataliaDiaz/RemoteRehabilitationKinect",
+      "stars": 2,
+      "desc": "Remote Rehabilitation application for exercise tracking for knee and hip abduction at home with Kinect",
+      "pushed_at": "2017-03-29T22:32:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "YashBaviskar1/Rehabilitation-Posture-AI",
+      "stars": 2,
+      "desc": "RehabAI is a smart rehab monitoring system for trauma recovery, using MediaPipe Pose for real-time pose estimation, joint angle tracking, and exercise form evaluation. It offers instant posture correction and generates progress reports for doctors.",
+      "pushed_at": "2026-04-09T11:28:08Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Sujata005/PhysioAI",
+      "stars": 2,
+      "desc": "PhysioAI is an AI-powered web application that utilizes real-time pose estimation and computer vision to monitor exercise posture and provide instant corrective feedback for home-based physiotherapy.",
+      "pushed_at": "2026-04-10T17:07:49Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "computer-vision",
+        "healthtech",
+        "human-computer-interaction",
+        "kinematics",
+        "pose-estimation"
+      ]
+    },
+    {
+      "full_name": "LovroSantek/Motion-Quality-Tracker",
+      "stars": 2,
+      "desc": "Motion Quality Tracker is a wearable system that provides real-time feedback on exercise form using an ESP32 and IMU sensor. Designed for fitness, sports, and rehabilitation, it enables independent and accurate training by detecting improper movement patterns with on-device AI model.",
+      "pushed_at": "2025-08-31T14:00:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Rushikesh042/Form_Assessment_REHAB24-6",
+      "stars": 1,
+      "desc": "REHAB24-6: SKELETON-BASED REHABILITATION EXERCISE FORM ASSESSMENT",
+      "pushed_at": "2026-06-05T09:01:42Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zjw2zrcx-pixel/RehabEval-UI-PRMD-Rehabilitation-Exercise-Recognition-Correctness-Assessment",
+      "stars": 1,
+      "desc": "RehabEval-UI-PRMD-Rehabilitation-Exercise-Recognition-Correctness-Assessment",
+      "pushed_at": "2026-08-22T09:09:52Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "abediai/rehab24-6-dataset-creation",
+      "stars": 1,
+      "desc": "Processing, segmenting, and annotating REHAB24-6 rehabilitation exercise dataset",
+      "pushed_at": "2024-12-05T15:30:26Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Yurockkk/SociallyAssistiveRobotics-PTA-Bot",
+      "stars": 1,
+      "desc": "A socially assistive robotics that assists patients in cardiac rehabilitation exercise ",
+      "pushed_at": "2018-03-19T19:48:21Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "cardiac-rehabilitation-exercise",
+        "face-detection",
+        "gestures-recognition",
+        "socially-assistive-robotics",
+        "webots"
+      ]
+    },
+    {
+      "full_name": "JudeRagudo/Thesis-Orthopedic-Rehabilitation-Exercise-System",
+      "stars": 1,
+      "desc": null,
+      "pushed_at": "2024-12-21T06:32:10Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Manucar/Aequus",
+      "stars": 1,
+      "desc": "Low cost portable system for interactive balance exercise games for rehabilitation",
+      "pushed_at": "2020-05-16T15:58:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dawnknight/Intervention_system",
+      "stars": 1,
+      "desc": "Kinect intervention system for rehabilitated exercise",
+      "pushed_at": "2018-01-31T23:43:33Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "vishal-r07/Rehabilitation-gamified",
+      "stars": 1,
+      "desc": "Adaptive prevention and relabilitation gamified system for those who are doing exercise in their home.",
+      "pushed_at": "2026-11-07T16:25:33Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cutemo0953/open-recovery-loop",
+      "stars": 1,
+      "desc": "Recovery Loop (康復飛輪) — Open Rehabilitation Protocol: Evaluate → Prescribe → Exercise → Re-evaluate",
+      "pushed_at": "2026-04-04T00:52:03Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "CarlosCunha99/Software-for-Cognitive-rehabilitation",
+      "stars": 1,
+      "desc": "The project aims to help everyone who's going through cognitive rehabilitation using serious games to exercise the brain ",
+      "pushed_at": "2021-10-21T22:50:24Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "adby2915-code/Home-Based-Ankle-Rehabilitation-System",
+      "stars": 1,
+      "desc": "Wearable ankle rehabilitation system using ESP32, MPU9250 IMUs, and Python Streamlit for exercise guidance and monitoring.",
+      "pushed_at": "2026-10-09T19:43:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "beadeepr/Kangjian-Atlas-LLM-Powered-Personalized-Exercise-Rehabilitation-Prescription-System",
+      "stars": 1,
+      "desc": null,
+      "pushed_at": "2026-07-01T08:08:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "codefornorway/OpenPhysio",
+      "stars": 1,
+      "desc": "OpenPhysio is a free and open platform designed to make rehabilitation and exercise programs accessible to everyone in Norway.",
+      "pushed_at": "2026-04-15T09:25:23Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "HariniCJ/Interactive-Brain-Activity-Enhancement-Using-Hand-Based-Exercises-A-Game-for-Alzheimer-Patients",
+      "stars": 1,
+      "desc": "An interactive, gamified rehabilitation platform designed to improve motor coordination and cognitive function using hand gesture recognition powered by MediaPipe and deep learning models.",
+      "pushed_at": "2025-07-11T21:11:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Amanchander/Towards-an-RGB-camera-based-rehabilitation-exercise-assessment-enhanced-spatio-temporal-transformer",
+      "stars": 1,
+      "desc": "This contains code and dataset for the an enhanced spatio-temporal transformer framework for human motion quality assessment. The codes and results are available for our custom dataset and publicly available datasets (KIMORE and UI-PRMD).",
+      "pushed_at": "2025-09-03T19:00:33Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "exercise",
+        "exergaming",
+        "human-motion-analysis",
+        "human-motion-quality-assessment",
+        "machine-learning",
+        "mediapipe"
+      ]
+    }
+  ]
+}

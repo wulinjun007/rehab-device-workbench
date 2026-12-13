@@ -1,0 +1,87 @@
+{
+  "q": "Fugl-Meyer",
+  "total": 9,
+  "items": [
+    {
+      "full_name": "wilbefast/zigfugl-meyer",
+      "stars": 1,
+      "desc": "A partial \"Fugl-Meyer\" test perform using a Kinect, Unity3D and the Zigfu plugin",
+      "pushed_at": "2013-04-23T10:45:42Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "awest25/research-report-mechae-199",
+      "stars": 1,
+      "desc": "A report detailing my contributions to the project automating the Fugl-Meyer Assessment as part of the Bionics laboratory at UCLA.",
+      "pushed_at": "2025-03-21T00:23:30Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KongTree/Fugl-Meyer-DL",
+      "stars": 0,
+      "desc": "딥러닝",
+      "pushed_at": "2018-01-16T10:58:39Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KanduHealth/ipsihand-rwe-uefm",
+      "stars": 0,
+      "desc": "Analysis code: Upper Extremity Fugl-Meyer outcomes with home-based brain-computer interface therapy in routine care",
+      "pushed_at": "2026-10-25T23:07:23Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "LohanaPSB/Automatizaci-n-de-la-Evaluaci-n-Fugl-Meyer-para-manos-y-mu-eca",
+      "stars": 0,
+      "desc": "aquí se presentan todo los scripts utilizados para el desarrollo del proyecto",
+      "pushed_at": "2024-08-15T18:18:28Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aschiru1/Accelerometer-Based-Patient-Movement-Monitoring-outside-Clinical-Settings",
+      "stars": 0,
+      "desc": "Conventional vs Physical Data, Conventional Approaches • Fugl-Meyer Assessment • Motor Activity Log • Accelerometer-based Movements • M2 (in this particular project)",
+      "pushed_at": "2025-04-18T15:56:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rlacotn571-glitch/fma-ue-boundary-kinematics",
+      "stars": 0,
+      "desc": "Analysis code for: Wearable kinematics detect whether, more than how fully, Fugl-Meyer upper-extremity movements are performed (REHAB dataset, 222 assessments)",
+      "pushed_at": "2026-11-25T10:59:57Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Putrino-Lab/Markerless_Mocap",
+      "stars": 0,
+      "desc": "Markerless upper-limb motion capture for ARAT and Fugl-Meyer sessions: multi-camera recording, MediaPipe tracking, 3D reconstruction and joint angles",
+      "pushed_at": "2026-12-10T15:22:01Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "braytwing/ReBrain",
+      "stars": 0,
+      "desc": "ReBrain is a pack of games for pacient's post-TBI. These games areable to record metrics based in the Stroop test, Trail Making Test and Fugl-Meyer test. It's useful for patientes, caregivers and medics.",
+      "pushed_at": "2026-06-21T11:03:28Z",
+      "license": "BSD-2-Clause",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

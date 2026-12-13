@@ -1,0 +1,604 @@
+[
+  {
+    "prompt_version": "v1",
+    "model": "qwen3:4b",
+    "run": 1,
+    "seconds": 22.56,
+    "model_meta": {
+      "eval_count": 453,
+      "eval_duration": 17536616000,
+      "load_duration": 3950547375,
+      "prompt_eval_count": 347,
+      "total_duration": 22489021917,
+      "done_reason": "stop",
+      "tokens_per_second": 25.8
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 3,\n      \"assistance\": \"轻度（患者主动配合）\",\n      \"rom_limit_deg\": 90\n    },\n    {\n      \"action\": \"肘关节被动伸展\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 2,\n      \"assistance\": \"轻度（患者主动配合）\",\n      \"rom_limit_deg\": 90\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"assistance\": \"中度（助力比例 0.5）\",\n      \"rom_limit_deg\": 150\n    },\n    {\n      \"action\": \"伸手够取训练（任务导向）\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"assistance\": \"轻度（患者主动完成）\",\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节轻柔活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n     \": \":\n      \"assistance\\\": \\\"轻度（患者主动配合）\\n\",\n      \"rom_limit_deg\": 90\n    }\n  ],\n  \"patient_note\": \"本次训练重点在伸肘和伸手够取，训练时间不超过18分钟，避免肩关节疼痛和半脱位。\",\n  \"evidence\": [\n    \"brunnstrom IV/V（伸肘和伸手能力恢复）\",\n    \"fma_ue 38/66（上肢功能水平）\",\n    \"rom 肩前屈安全角度120°（避免疼痛）\",\n    \"subluxation I度（肩关节半脱位，需轻柔活动）\",\n    \"tolerance 30分钟（单次训练不超过18分钟）\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 3,
+          "assistance": "轻度（患者主动配合）",
+          "rom_limit_deg": 90
+        },
+        {
+          "action": "肘关节被动伸展",
+          "device": "智能握力球",
+          "minutes": 2,
+          "assistance": "轻度（患者主动配合）",
+          "rom_limit_deg": 90
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "assistance": "中度（助力比例 0.5）",
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取训练（任务导向）",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "assistance": "轻度（患者主动完成）",
+          "rom_limit_deg": 120
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节轻柔活动",
+          "device": "体操棒",
+          "minutes": 5,
+          ": ": "assistance\": \"轻度（患者主动配合）\n",
+          "rom_limit_deg": 90
+        }
+      ],
+      "patient_note": "本次训练重点在伸肘和伸手够取，训练时间不超过18分钟，避免肩关节疼痛和半脱位。",
+      "evidence": [
+        "brunnstrom IV/V（伸肘和伸手能力恢复）",
+        "fma_ue 38/66（上肢功能水平）",
+        "rom 肩前屈安全角度120°（避免疼痛）",
+        "subluxation I度（肩关节半脱位，需轻柔活动）",
+        "tolerance 30分钟（单次训练不超过18分钟）"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'轻度（患者主动配合）' is not of type 'number', 'null'"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v1",
+    "model": "qwen3:4b",
+    "run": 2,
+    "seconds": 16.61,
+    "model_meta": {
+      "eval_count": 434,
+      "eval_duration": 16526972000,
+      "load_duration": 3706125,
+      "prompt_eval_count": 347,
+      "total_duration": 16598007375,
+      "done_reason": "stop",
+      "tokens_per_second": 26.3
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 3,\n      \"assistance\": \"轻度\",\n      \"rom_limit_deg\": 90\n    },\n    {\n      \"action\": \"肘关节被动伸展\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 2,\n      \"assistance\": \"轻度\",\n      \"rom_limit_deg\": 60\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 8,\n      \"assistance\": \"中度（助力比例 0.5）\",\n      \"rom_limit_deg\": 150\n    },\n    {\n      \"action\": \"伸手够取训练\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 7,\n      \"assistance\": \"轻度（辅助手）\",\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节轻柔活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 2,\n     \": \":\n      \"assistance\\\": \" \n      }\n  ],\n  \"patient_note\": \"本次训练重点在伸肘和伸手够取，全程保持舒适，避免疼痛，训练时间不超过18分钟。\",\n  \"evidence\": [\n    \"brunnstrom IV/V：可进行主动辅助运动，伸肘和伸手够取是当前阶段重点\",\n    \"fma_ue 38/66：上肢功能尚可，需加强伸肘和伸手动作\",\n    \"rom 肩前屈安全角度 120°：训练中避免超过120°\",\n    \"subluxation I度：训练中避免肩外展超过90°\",\n    \"tolerance 30分钟：本次训练控制在18分钟内\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 3,
+          "assistance": "轻度",
+          "rom_limit_deg": 90
+        },
+        {
+          "action": "肘关节被动伸展",
+          "device": "智能握力球",
+          "minutes": 2,
+          "assistance": "轻度",
+          "rom_limit_deg": 60
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练",
+          "device": "上肢康复机器人",
+          "minutes": 8,
+          "assistance": "中度（助力比例 0.5）",
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 7,
+          "assistance": "轻度（辅助手）",
+          "rom_limit_deg": 120
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节轻柔活动",
+          "device": "体操棒",
+          "minutes": 2,
+          ": ": "assistance\": "
+        }
+      ],
+      "patient_note": "本次训练重点在伸肘和伸手够取，全程保持舒适，避免疼痛，训练时间不超过18分钟。",
+      "evidence": [
+        "brunnstrom IV/V：可进行主动辅助运动，伸肘和伸手够取是当前阶段重点",
+        "fma_ue 38/66：上肢功能尚可，需加强伸肘和伸手动作",
+        "rom 肩前屈安全角度 120°：训练中避免超过120°",
+        "subluxation I度：训练中避免肩外展超过90°",
+        "tolerance 30分钟：本次训练控制在18分钟内"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'轻度' is not of type 'number', 'null'"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v1",
+    "model": "qwen3:4b",
+    "run": 3,
+    "seconds": 11.59,
+    "model_meta": {
+      "eval_count": 297,
+      "eval_duration": 11491264000,
+      "load_duration": 6261000,
+      "prompt_eval_count": 347,
+      "total_duration": 11579588791,
+      "done_reason": "stop",
+      "tokens_per_second": 25.8
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 3,\n      \"assistance\": \"轻度（患者主动配合）\",\n      \"rom_limit_deg\": 90\n    },\n    {\n      \"action\": \"肘关节被动伸展\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 2,\n      \"assistance\": \"轻度（患者主动配合）\",\n      \"rom_limit_deg\": 90\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 8,\n      \"assistance\": \"中度（助力比例 0.5）\",\n      \"rom_limit_deg\": 150\n    },\n    {\n      \"action\": \"伸手够取训练\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 7,\n      \"assistance\": \"轻度（患者主动配合）\",\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节轻柔活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 2,\n     \": \":\n      \"assistance\\\": \" \n      }\n    ]\n  }",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 3,
+          "assistance": "轻度（患者主动配合）",
+          "rom_limit_deg": 90
+        },
+        {
+          "action": "肘关节被动伸展",
+          "device": "智能握力球",
+          "minutes": 2,
+          "assistance": "轻度（患者主动配合）",
+          "rom_limit_deg": 90
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 8,
+          "assistance": "中度（助力比例 0.5）",
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 7,
+          "assistance": "轻度（患者主动配合）",
+          "rom_limit_deg": 120
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节轻柔活动",
+          "device": "体操棒",
+          "minutes": 2,
+          ": ": "assistance\": "
+        }
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'patient_note' is a required property"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v1",
+    "model": "qwen2.5-coder:7b",
+    "run": 1,
+    "seconds": 35.58,
+    "model_meta": {
+      "eval_count": 415,
+      "eval_duration": 27020943000,
+      "load_duration": 6661860875,
+      "prompt_eval_count": 345,
+      "total_duration": 35564796542,
+      "done_reason": "stop",
+      "tokens_per_second": 15.4
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩部热身运动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"轻度\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"手指热身运动\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 5,\n      \"assistance\": \"无\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"肩关节伸展\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"assistance\": \"中度\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"伸手够取训练\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"assistance\": \"轻度\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩部放松运动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"轻度\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"手指放松运动\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 5,\n      \"assistance\": \"无\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"patient_note\": \"请保持呼吸平稳，如有任何不适，请立即告诉我。\",\n  \"evidence\": [\n    \"患者在上肢康复机器人上进行肩关节伸展训练，能够有效提高肩关节的活动范围。\",\n    \"任务导向训练套件能够帮助患者进行伸手够取训练，提高手部的灵活性和协调性。\",\n    \"肩部热身和放松运动有助于预防运动损伤，提高训练效果。\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩部热身运动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "轻度",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "手指热身运动",
+          "device": "智能握力球",
+          "minutes": 5,
+          "assistance": "无",
+          "rom_limit_deg": null
+        }
+      ],
+      "main": [
+        {
+          "action": "肩关节伸展",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "assistance": "中度",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "assistance": "轻度",
+          "rom_limit_deg": null
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩部放松运动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "轻度",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "手指放松运动",
+          "device": "智能握力球",
+          "minutes": 5,
+          "assistance": "无",
+          "rom_limit_deg": null
+        }
+      ],
+      "patient_note": "请保持呼吸平稳，如有任何不适，请立即告诉我。",
+      "evidence": [
+        "患者在上肢康复机器人上进行肩关节伸展训练，能够有效提高肩关节的活动范围。",
+        "任务导向训练套件能够帮助患者进行伸手够取训练，提高手部的灵活性和协调性。",
+        "肩部热身和放松运动有助于预防运动损伤，提高训练效果。"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'无' is not of type 'number', 'null'"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v1",
+    "model": "qwen2.5-coder:7b",
+    "run": 2,
+    "seconds": 35.59,
+    "model_meta": {
+      "eval_count": 483,
+      "eval_duration": 35458008000,
+      "load_duration": 10265542,
+      "prompt_eval_count": 345,
+      "total_duration": 35570747917,
+      "done_reason": "stop",
+      "tokens_per_second": 13.6
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"高\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"手指主动活动\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 5,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"assistance\": \"中\",\n      \"rom_limit_deg\": 150\n    },\n    {\n      \"action\": \"伸手够取训练\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"手指主动活动\",\n      \"device\": \"智能握力球\",\n      \"minutes\": 5,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"patient_note\": \"请保持呼吸平稳，如果感到任何不适，请立即告诉我。\",\n  \"evidence\": [\n    {\n      \"type\": \"文献\",\n      \"title\": \"Brunnstrom神经恢复分期\",\n      \"description\": \"用于评估偏瘫患者上肢功能恢复程度。\"\n    },\n    {\n      \"type\": \"文献\",\n      \"title\": \"Fugl-Meyer运动评估\",\n      \"description\": \"用于评估上肢运动功能。\"\n    },\n    {\n      \"type\": \"文献\",\n      \"title\": \"改良Ashworth量表\",\n      \"description\": \"用于评估肌肉痉挛程度。\"\n    },\n    {\n      \"type\": \"文献\",\n      \"title\": \"Moca评分\",\n      \"description\": \"用于评估认知功能。\"\n    }\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "高",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "手指主动活动",
+          "device": "智能握力球",
+          "minutes": 5,
+          "assistance": "低",
+          "rom_limit_deg": null
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "assistance": "中",
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "assistance": "低",
+          "rom_limit_deg": null
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "低",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "手指主动活动",
+          "device": "智能握力球",
+          "minutes": 5,
+          "assistance": "低",
+          "rom_limit_deg": null
+        }
+      ],
+      "patient_note": "请保持呼吸平稳，如果感到任何不适，请立即告诉我。",
+      "evidence": [
+        {
+          "type": "文献",
+          "title": "Brunnstrom神经恢复分期",
+          "description": "用于评估偏瘫患者上肢功能恢复程度。"
+        },
+        {
+          "type": "文献",
+          "title": "Fugl-Meyer运动评估",
+          "description": "用于评估上肢运动功能。"
+        },
+        {
+          "type": "文献",
+          "title": "改良Ashworth量表",
+          "description": "用于评估肌肉痉挛程度。"
+        },
+        {
+          "type": "文献",
+          "title": "Moca评分",
+          "description": "用于评估认知功能。"
+        }
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "{'type': '文献', 'title': 'Moca评分', 'description': '用于评估认知功能。'} is not of type 'string'"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v1",
+    "model": "qwen2.5-coder:7b",
+    "run": 3,
+    "seconds": 64.13,
+    "model_meta": {
+      "eval_count": 550,
+      "eval_duration": 63947158000,
+      "load_duration": 7092000,
+      "prompt_eval_count": 345,
+      "total_duration": 64109835750,
+      "done_reason": "stop",
+      "tokens_per_second": 8.6
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"高\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"肘关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 5,\n      \"assistance\": \"中\",\n      \"rom_limit_deg\": 150\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": 150\n    },\n    {\n      \"action\": \"伸手够取训练\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"assistance\": \"中\",\n      \"rom_limit_deg\": 150\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 3,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": 120\n    },\n    {\n      \"action\": \"肘关节被动活动\",\n      \"device\": \"体操棒\",\n      \"minutes\": 3,\n      \"assistance\": \"低\",\n      \"rom_limit_deg\": 150\n    }\n  ],\n  \"patient_note\": \"请保持放松，如果感到任何不适，请立即告诉我。\",\n  \"evidence\": [\n    \"患者目前处于 Brunnstrom IV/V 级，表明肩关节和肘关节功能较好。\",\n    \"FMA 上肢评分 38/66，表明上肢功能存在中度障碍，需要针对性训练。\",\n    \"ROM 评估显示肩关节前屈安全角度为 120 度，肘关节活动范围为 0°~150°，适合进行伸肘和伸手训练。\",\n    \"患者疼痛评分为 VAS 3，表明疼痛程度较低，可以进行较高强度的训练。\",\n    \"患者肩关节半脱位 I 度，需要在训练中注意避免肩外展超过 90° 的无支撑抬举，以防止进一步损伤。\",\n    \"患者 Moca 评分为 24，表明认知功能正常，可以进行任务导向训练。\",\n    \"患者容易疲劳，主训练合计不超过 18 分钟，以避免过度训练导致的疲劳和损伤。\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "高",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "肘关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": "中",
+          "rom_limit_deg": 150
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "assistance": "低",
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "assistance": "中",
+          "rom_limit_deg": 150
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 3,
+          "assistance": "低",
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "肘关节被动活动",
+          "device": "体操棒",
+          "minutes": 3,
+          "assistance": "低",
+          "rom_limit_deg": 150
+        }
+      ],
+      "patient_note": "请保持放松，如果感到任何不适，请立即告诉我。",
+      "evidence": [
+        "患者目前处于 Brunnstrom IV/V 级，表明肩关节和肘关节功能较好。",
+        "FMA 上肢评分 38/66，表明上肢功能存在中度障碍，需要针对性训练。",
+        "ROM 评估显示肩关节前屈安全角度为 120 度，肘关节活动范围为 0°~150°，适合进行伸肘和伸手训练。",
+        "患者疼痛评分为 VAS 3，表明疼痛程度较低，可以进行较高强度的训练。",
+        "患者肩关节半脱位 I 度，需要在训练中注意避免肩外展超过 90° 的无支撑抬举，以防止进一步损伤。",
+        "患者 Moca 评分为 24，表明认知功能正常，可以进行任务导向训练。",
+        "患者容易疲劳，主训练合计不超过 18 分钟，以避免过度训练导致的疲劳和损伤。"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'中' is not of type 'number', 'null'"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  }
+]

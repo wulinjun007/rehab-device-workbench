@@ -1,0 +1,248 @@
+[dsg 00] design system in:name,description,readme  total=8362142
+       551904  sindresorhus/awesome                             😎 Awesome lists about all kinds of interesting topics [NOTE: P
+       504590  public-apis/public-apis                          A collective list of free APIs
+       380244  donnemartin/system-design-primer                 Learn how to design large-scale systems. Prep for the system d
+       373765  nilbuild/developer-roadmap                       Interactive roadmaps, guides and other educational content to 
+       365714  jwasham/coding-interview-university              A complete computer science study plan to become a software en
+       345971  mattpocock/skills                                Skills for Real Engineers. Straight from my .agents directory.
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       339807  vinta/awesome-python                             The definitive list that answers "I want to do X in Python, wh
+       337040  obra/superpowers                                 An agentic skills framework & software development methodology
+       322094  affaan-m/ECC                                     The agent harness performance optimization system. Skills, ins
+       277232  996icu/996.ICU                                   Repo for counting stars and contributing. Press F to pay respe
+       265625  trimstray/the-book-of-secret-knowledge           A collection of inspiring lists, manuals, cheatsheets, blogs, 
+       214012  n8n-io/n8n                                       Fair-code workflow automation platform with native AI capabili
+       213154  ossu/computer-science                            🎓 Path to a free self-taught education in Computer Science!
+       207589  anthropics/skills                                Public repository for Agent Skills
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       194561  ultraworkers/claw-code                           An agent-managed museum exhibit, built in Rust with Gajae-Code
+       174641  msitarzewski/agency-agents                       A complete AI agency at your fingertips - From frontend wizard
+       169777  huggingface/transformers                         🤗 Transformers: the model-definition framework for state-of-th
+       163136  nextlevelbuilder/ui-ux-pro-max-skill             An AI skill that provides design intelligence for building pro
+       160851  farion1231/cc-switch                             A cross-platform desktop All-in-One assistant for Claude Code,
+       160397  Graphify-Labs/graphify                           Turn any codebase, with its docs, SQL schemas, configs, and PD
+       148015  airbnb/javascript                                JavaScript Style Guide
+       147906  Shubhamsaboo/awesome-llm-apps                    100+ AI Agents, Agent Skills and RAG Apps - Free and Open Sour
+       145442  ripienaar/free-for-dev                           A list of SaaS, PaaS and IaaS offerings that have free tiers o
+       145143  x1xhlol/system-prompts-and-models-of-ai-tools    FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Curs
+       143951  yangshun/tech-interview-handbook                 Curated coding interview preparation materials for busy softwa
+       142180  microsoft/PowerToys                              Microsoft PowerToys is a collection of utilities that supercha
+       139883  VoltAgent/awesome-design-md                      A collection of DESIGN.md files analysis by popular brand desi
+       135038  rustdesk/rustdesk                                An open-source remote desktop application designed for self-ho
+[dsg 01] design-system in:name,topics  total=82556
+       380244  donnemartin/system-design-primer                 Learn how to design large-scale systems. Prep for the system d
+       139883  VoltAgent/awesome-design-md                      A collection of DESIGN.md files analysis by popular brand desi
+       128831  Leonxlnx/taste-skill                             Agent skills that give coding agents taste: art direction, ref
+        99484  mui/material-ui                                  Material UI: Comprehensive React component library that implem
+        91693  ByteByteGoHq/system-design-101                   Explain complex systems using visuals and simple terms. Help y
+        47375  karanpratapsingh/system-design                   Learn how to design systems at scale and prepare for system de
+        43903  ashishps1/awesome-system-design-resources        Learn System Design concepts and prepare for interviews using 
+        43193  saadeghi/daisyui                                 🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS
+        40796  chakra-ui/chakra-ui                              Chakra UI is a component system for building SaaS products wit
+        30044  systemdesign42/system-design-academy             If you want to become good at AI engineering & system design, 
+        29852  liquidslr/system-design-notes                    Notes of the book System Desgin Interview - An Insider's Guide
+        28301  onlook-dev/onlook                                The Developer Tool for Designers • An Open-Source AI-First Des
+        26550  alexpate/awesome-design-systems                  💅🏻 ⚒ A collection of awesome design systems
+        23917  checkcheckzz/system-design-interview             System design interview for IT companies
+        23551  pedronauck/docz                                  ✍ It has never been so easy to document your things!
+        18581  InterviewReady/system-design-resources           These are the best resources for System Design on the Internet
+        17899  gztchan/awesome-design                           🌟 Curated design resources from all over the world.
+        13168  stenciljs/core                                   A toolchain for building scalable, enterprise-ready component 
+        13068  primer/css                                       Primer is GitHub's design system. This is the CSS implementati
+        12690  madd86/awesome-system-design                     A curated list of awesome System Design (A.K.A. Distributed Sy
+        12294  markmead/hyperui                                 Free Tailwind CSS v4 components for your next project, designe
+        11670  jdan/98.css                                      A design system for building faithful recreations of old UIs
+        11630  mui/base-ui                                      Unstyled UI components for building accessible web apps and de
+        11537  material-components/material-web                 Material Design Web Components
+        11175  Engineer1999/A-Curated-List-of-ML-System-Design-Case-Studies This repository contains a curated collection of 300+ case stu
+        10764  chiphuyen/machine-learning-systems-design        A booklet on machine learning systems design with exercises. N
+        10715  DouyinFE/semi-design                             🚀A modern, comprehensive, flexible design system and React UI 
+        10670  akveo/react-native-ui-kitten                     React Native UI library built on the Eva Design System: 30+ th
+         9691  carbon-design-system/carbon                      A design system built by IBM
+         9415  themesberg/flowbite                              Open-source UI component library and front-end development fra
+[dsg 02] ui component library in:name,description  total=11991
+       130519  shadcn-ui/ui                                     Composable, accessible components with thoughtful defaults. Bu
+        99484  mui/material-ui                                  Material UI: Comprehensive React component library that implem
+        24190  magicuidesign/magicui                            UI Library for Design Engineers. Animated components and effec
+        19782  radix-ui/primitives                              Radix Primitives is an open-source UI component library for bu
+        18644  tusen-ai/naive-ui                                A Vue 3 Component Library. Fairly Complete. Theme Customizable
+        14924  riot/riot                                        Simple and elegant component-based UI library
+        14449  primefaces/primevue                              Next Generation Vue UI Component Library
+        12487  primefaces/primeng                               The Most Complete Angular UI Component Library
+        10670  akveo/react-native-ui-kitten                     React Native UI library built on the Eva Design System: 30+ th
+         9415  themesberg/flowbite                              Open-source UI component library and front-end development fra
+         9204  NG-ZORRO/ng-zorro-antd                           Angular UI Component Library based on Ant Design
+         8925  radix-ui/themes                                  Radix Themes is an open-source component library optimized for
+         8310  primefaces/primereact                            The Most Complete React UI Component Library
+         7310  react95-io/React95                               🌈🕹  Windows 95 style UI component library for React
+         7150  wix/react-native-ui-lib                          UI Components Library for React Native
+         7005  unovue/reka-ui                                   An open-source UI component library for building high-quality,
+         5897  DavidHDev/canvas-ui                              A library of creative canvas components. Real HTML with WebGL 
+         5789  arco-design/arco-design                          A comprehensive React UI components library based on Arco Desi
+         5278  guokaigdg/animal-island-ui                       A Kawaii React UI component library | Vibe-coding friendly 一个可
+         4988  dotnetcore/BootstrapBlazor                       Bootstrap Blazor is an enterprise-level UI component library b
+         4868  microsoft/fluentui-blazor                        Microsoft Fluent UI Blazor components library. For use with AS
+         4398  radzenhq/radzen-blazor                           Radzen Blazor is the most sophisticated free UI component libr
+         4105  taiga-family/taiga-ui                            Angular components library for awesome people
+         3906  ui-layouts/uilayouts                             UI Layouts isn’t just a library. It’s your complete front-end 
+         3851  React95/React95                                  A React components library with Win95 UI
+         3748  epicmaxco/vuestic-ui                             Vuestic UI is an open-source Vue 3 component library designed 
+         3720  stfalcon-studio/ChatKit                          Android library. Flexible components for chat UI implementatio
+         3719  Ramotion/swift-ui-animation-components-and-libraries Swift UI libraries, iOS components and animations by @Ramotion
+         2951  pedrovgs/DraggablePanel                          Android library used to create an awesome Android UI based on 
+         2926  rilyu/teaset                                     A UI library for react native, provides 20+ pure JS(ES6) compo
+[dsg 03] ui components in:name,description,readme  total=5636365
+       551904  sindresorhus/awesome                             😎 Awesome lists about all kinds of interesting topics [NOTE: P
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       339807  vinta/awesome-python                             The definitive list that answers "I want to do X in Python, wh
+       322094  affaan-m/ECC                                     The agent harness performance optimization system. Skills, ins
+       252565  react/react                                      The library for web and native user interfaces.
+       219895  firecrawl/firecrawl                              Firecrawl is the knowledge infrastructure to make your agents 
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       181602  flutter/flutter                                  Flutter makes it easy and fast to build beautiful apps for mob
+       174641  msitarzewski/agency-agents                       A complete AI agency at your fingertips - From frontend wizard
+       163136  nextlevelbuilder/ui-ux-pro-max-skill             An AI skill that provides design intelligence for building pro
+       147906  Shubhamsaboo/awesome-llm-apps                    100+ AI Agents, Agent Skills and RAG Apps - Free and Open Sour
+       145442  ripienaar/free-for-dev                           A list of SaaS, PaaS and IaaS offerings that have free tiers o
+       139883  VoltAgent/awesome-design-md                      A collection of DESIGN.md files analysis by popular brand desi
+       137342  excalidraw/excalidraw                            Virtual whiteboard for sketching hand-drawn like diagrams
+       130519  shadcn-ui/ui                                     Composable, accessible components with thoughtful defaults. Bu
+       128831  Leonxlnx/taste-skill                             Agent skills that give coding agents taste: art direction, ref
+       127110  react/react-native                               A framework for building native applications using React
+       126473  JuliusBrussee/caveman                            why use many token when few token do trick. Skill + local prox
+       125934  pbakaus/impeccable                               The design vocabulary for your coding agent. Steer with polish
+       124450  addyosmani/agent-skills                          Production-grade engineering skills for AI coding agents.
+       122746  thedotmack/claude-mem                            Persistent Context Across Sessions for Every Agent –  Captures
+       121418  paperclipai/paperclip                            The open-source app everyone uses to manage agents at work
+       120869  jaywcjlove/awesome-mac                            This project is dedicated to collecting high-quality macOS s
+       112099  nexu-io/open-design                              The 1st Collaborative AI Design Agent Workspace. Local-first a
+       105645  microsoft/terminal                               The new Windows Terminal and the original Windows console host
+       105358  fastapi/fastapi                                  FastAPI framework, high performance, easy to learn, fast to co
+       100999  heygen-com/hyperframes                           Open-source AI video editor: edit your own footage, or create 
+       100572  ant-design/ant-design                            An enterprise-class UI design language and React UI library
+        99484  mui/material-ui                                  Material UI: Comprehensive React component library that implem
+        99120  punkpeye/awesome-mcp-servers                     A collection of MCP servers.
+[dsg 04] headless ui in:name,description,readme  total=474928
+       551905  sindresorhus/awesome                             😎 Awesome lists about all kinds of interesting topics [NOTE: P
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       160851  farion1231/cc-switch                             A cross-platform desktop All-in-One assistant for Claude Code,
+       149004  harry0703/MoneyPrinterTurbo                      利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos fr
+       145442  ripienaar/free-for-dev                           A list of SaaS, PaaS and IaaS offerings that have free tiers o
+       139883  VoltAgent/awesome-design-md                      A collection of DESIGN.md files analysis by popular brand desi
+       128831  Leonxlnx/taste-skill                             Agent skills that give coding agents taste: art direction, ref
+       120869  jaywcjlove/awesome-mac                            This project is dedicated to collecting high-quality macOS s
+       112099  nexu-io/open-design                              The 1st Collaborative AI Design Agent Workspace. Local-first a
+       109242  D4Vinci/Scrapling                                🕷️ The BEST Web Scraping framework that handles everything fro
+       101002  heygen-com/hyperframes                           Open-source AI video editor: edit your own footage, or create 
+        99120  punkpeye/awesome-mcp-servers                     A collection of MCP servers.
+        95962  puppeteer/puppeteer                              JavaScript API for Chrome and Firefox
+        93795  cheaper-inference/OmniRoute                      ~11.8B free tokens a month. 423 providers, 66 with free access
+        88179  career-ops-hq/career-ops                         Open-source AI job search agent and job finder: scan job board
+        86579  cloudflare/security-audit-skill                  A coding-agent skill for multi-phase security audits with inde
+        84331  storytold/photocraft                             PhotoCraft: An open-source photo editor written from scratch i
+        83754  unslothai/unsloth                                Local UI to run and train LLMs and diffusion models. Supports 
+        82652  Z4nzu/hackingtool                                ALL IN ONE Hacking Tool For Hackers
+        81773  abi/screenshot-to-code                           Drop in a screenshot and convert it to clean code (HTML/Tailwi
+        80203  usestrix/strix                                   Open-source AI penetration testing tool to find and fix your a
+        75560  enaqx/awesome-react                              A collection of awesome things regarding React ecosystem
+        73433  vuejs/awesome-vue                                🎉 A curated list of awesome things related to Vue.js
+        73067  HKUDS/CLI-Anything                               "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: h
+        72220  cline/cline                                      Autonomous coding agent as an SDK, IDE extension, or CLI assis
+        69846  shanraisshan/claude-code-best-practice           from vibe coding to agentic engineering - practice makes claud
+        69176  bilawalsidhu/gods-eye-view                       God's Eye View: a spy satellite simulator in your browser, exc
+        69065  openinterpreter/openinterpreter                  A coding agent for open models like Kimi K3.1 and GLM 5.3
+        67807  sindresorhus/awesome-nodejs                      :zap: Delightful Node.js packages and resources [BECAUSE OF TO
+[dsg 05] human interface guidelines in:name,description,readme  total=67461
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       339807  vinta/awesome-python                             The definitive list that answers "I want to do X in Python, wh
+       322095  affaan-m/ECC                                     The agent harness performance optimization system. Skills, ins
+       201334  microsoft/markitdown                             Python tool for converting files and office documents to Markd
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       174641  msitarzewski/agency-agents                       A complete AI agency at your fingertips - From frontend wizard
+       163136  nextlevelbuilder/ui-ux-pro-max-skill             An AI skill that provides design intelligence for building pro
+       126948  earendil-works/pi                                AI agent toolkit: unified LLM API, agent loop, TUI, coding age
+       124450  addyosmani/agent-skills                          Production-grade engineering skills for AI coding agents.
+       120869  jaywcjlove/awesome-mac                            This project is dedicated to collecting high-quality macOS s
+       105808  goldbergyoni/nodebestpractices                   ✅ The Node.js best practices list (July 2026)
+        99120  punkpeye/awesome-mcp-servers                     A collection of MCP servers.
+        94669  ryanmcdermott/clean-code-javascript              Clean Code concepts adapted for JavaScript
+        93795  cheaper-inference/OmniRoute                      ~11.8B free tokens a month. 423 providers, 66 with free access
+        92389  MunGell/awesome-for-beginners                    A list of awesome beginners-friendly projects.
+        87155  bregman-arie/devops-exercises                    Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible,
+        85688  mlabonne/llm-course                              Course to get into Large Language Models (LLMs) with roadmaps 
+        85167  Developer-Y/cs-video-courses                     List of Computer Science courses with video lectures.
+        76097  sdmg15/Best-websites-a-programmer-should-visit   :link: Some useful websites for programmers.
+        74906  fffaraz/awesome-cpp                              A curated list of awesome C++ (or C) frameworks, libraries, re
+        73433  vuejs/awesome-vue                                🎉 A curated list of awesome things related to Vue.js
+        67807  sindresorhus/awesome-nodejs                      :zap: Delightful Node.js packages and resources [BECAUSE OF TO
+        67573  bradtraversy/design-resources-for-developers     Curated list of design and UI resources from stock photos, web
+        61997  microsoft/autogen                                A programming framework for agentic AI
+        61354  rust-unofficial/awesome-rust                     A curated list of Rust code and resources.
+        60423  K-Dense-AI/scientific-agent-skills               Turn any AI agent into an AI Scientist. The #1 Agent Skills li
+        59950  hesreallyhim/awesome-claude-code                 A hand-picked collection of the finest of resources for the mo
+        54291  vsouza/awesome-ios                               A curated list of awesome iOS ecosystem, including Objective-C
+        54232  VoltAgent/awesome-openclaw-skills                The awesome collection of OpenClaw skills. 5,400+ skills filte
+        54102  lllyasviel/Fooocus                               Focus on prompting and generating
+[dsg 06] animation library in:name,description,readme  total=813727
+       568987  codecrafters-io/build-your-own-x                 Master programming by recreating your favorite technologies fr
+       551905  sindresorhus/awesome                             😎 Awesome lists about all kinds of interesting topics [NOTE: P
+       504590  public-apis/public-apis                          A collective list of free APIs
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       339807  vinta/awesome-python                             The definitive list that answers "I want to do X in Python, wh
+       265626  trimstray/the-book-of-secret-knowledge           A collection of inspiring lists, manuals, cheatsheets, blogs, 
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       174641  msitarzewski/agency-agents                       A complete AI agency at your fingertips - From frontend wizard
+       163136  nextlevelbuilder/ui-ux-pro-max-skill             An AI skill that provides design intelligence for building pro
+       145442  ripienaar/free-for-dev                           A list of SaaS, PaaS and IaaS offerings that have free tiers o
+       121025  mrdoob/three.js                                  JavaScript 3D Library.
+       120869  jaywcjlove/awesome-mac                            This project is dedicated to collecting high-quality macOS s
+       112099  nexu-io/open-design                              The 1st Collaborative AI Design Agent Workspace. Local-first a
+       101003  heygen-com/hyperframes                           Open-source AI video editor: edit your own footage, or create 
+        99120  punkpeye/awesome-mcp-servers                     A collection of MCP servers.
+        98903  florinpop17/app-ideas                            A Collection of application ideas which can be used to improve
+        97678  3b1b/manim                                       Animation engine for explanatory math videos
+        87300  OpenMontageInc/OpenMontage                       World's first open-source, agentic video production system. 12
+        84331  storytold/photocraft                             PhotoCraft: An open-source photo editor written from scratch i
+        83131  animate-css/animate.css                          🍿 A cross-browser library of CSS animations. As easy to use as
+        81810  cathrynlavery/diagram-design                     Editorial diagram design for Claude Code, Codex, GitHub Copilo
+        81559  ComposioHQ/awesome-claude-skills                 A curated list of awesome Claude Skills, resources, and tools 
+        76097  sdmg15/Best-websites-a-programmer-should-visit   :link: Some useful websites for programmers.
+        75560  enaqx/awesome-react                              A collection of awesome things regarding React ecosystem
+        74997  thedaviddias/Front-End-Checklist                 🗂 The essential checklist for modern web development, for huma
+        74906  fffaraz/awesome-cpp                              A curated list of awesome C++ (or C) frameworks, libraries, re
+        73608  prakhar1989/awesome-courses                      :books: List of awesome university courses for learning Comput
+        73433  vuejs/awesome-vue                                🎉 A curated list of awesome things related to Vue.js
+        67807  sindresorhus/awesome-nodejs                      :zap: Delightful Node.js packages and resources [BECAUSE OF TO
+        67573  bradtraversy/design-resources-for-developers     Curated list of design and UI resources from stock photos, web
+[dsg 07] component library in:name,description,readme  total=3208193
+       568987  codecrafters-io/build-your-own-x                 Master programming by recreating your favorite technologies fr
+       551905  sindresorhus/awesome                             😎 Awesome lists about all kinds of interesting topics [NOTE: P
+       504590  public-apis/public-apis                          A collective list of free APIs
+       380244  donnemartin/system-design-primer                 Learn how to design large-scale systems. Prep for the system d
+       345772  awesome-selfhosted/awesome-selfhosted            A list of Free Software network services and web applications 
+       339807  vinta/awesome-python                             The definitive list that answers "I want to do X in Python, wh
+       322095  affaan-m/ECC                                     The agent harness performance optimization system. Skills, ins
+       265626  trimstray/the-book-of-secret-knowledge           A collection of inspiring lists, manuals, cheatsheets, blogs, 
+       252565  react/react                                      The library for web and native user interfaces.
+       219895  firecrawl/firecrawl                              Firecrawl is the knowledge infrastructure to make your agents 
+       215109  yt-dlp/yt-dlp                                    A feature-rich command-line audio/video downloader
+       211888  vuejs/vue                                        This is the repo for Vue 2. For Vue 3, go to https://github.co
+       211135  DietrichGebert/ponytail                          Makes your AI agent think like the laziest senior dev in the r
+       199315  avelino/awesome-go                               A curated list of awesome Go frameworks, libraries and softwar
+       181602  flutter/flutter                                  Flutter makes it easy and fast to build beautiful apps for mob
+       174641  msitarzewski/agency-agents                       A complete AI agency at your fingertips - From frontend wizard
+       163136  nextlevelbuilder/ui-ux-pro-max-skill             An AI skill that provides design intelligence for building pro
+       160397  Graphify-Labs/graphify                           Turn any codebase, with its docs, SQL schemas, configs, and PD
+       157248  langflow-ai/langflow                             Langflow is a powerful tool for building and deploying AI-powe
+       150728  langchain-ai/langchain                           The agent engineering platform.
+       147906  Shubhamsaboo/awesome-llm-apps                    100+ AI Agents, Agent Skills and RAG Apps - Free and Open Sour
+       145442  ripienaar/free-for-dev                           A list of SaaS, PaaS and IaaS offerings that have free tiers o
+       137342  excalidraw/excalidraw                            Virtual whiteboard for sketching hand-drawn like diagrams
+       130519  shadcn-ui/ui                                     Composable, accessible components with thoughtful defaults. Bu
+       128889  kubernetes/kubernetes                            Production-Grade Container Scheduling and Management
+       128831  Leonxlnx/taste-skill                             Agent skills that give coding agents taste: art direction, ref
+       127110  react/react-native                               A framework for building native applications using React
+       124450  addyosmani/agent-skills                          Production-grade engineering skills for AI coding agents.
+       122746  thedotmack/claude-mem                            Persistent Context Across Sessions for Every Agent –  Captures
+       120869  jaywcjlove/awesome-mac                            This project is dedicated to collecting high-quality macOS s

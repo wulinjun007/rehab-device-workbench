@@ -1,0 +1,476 @@
+{
+  "q": "kinect rehabilitation",
+  "total": 46,
+  "items": [
+    {
+      "full_name": "jacobodeharo/ARehab",
+      "stars": 22,
+      "desc": "ARehab is a free software for physical rehab, aided by augmented reality technologies and user tracking systems, such as Microsoft Kinect v2.",
+      "pushed_at": "2020-10-24",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "topics": [
+        "ar",
+        "c",
+        "c-plus-plus",
+        "cpp",
+        "glm",
+        "kinect"
+      ]
+    },
+    {
+      "full_name": "petteriTeikari/KiMoRe_wrapper",
+      "stars": 14,
+      "desc": "MATLAB/R wrangling for the KiMoRe kinematic rehabilitation dataset (Capecci et al., 2019, IEEE TNSRE). Kinect motion capture for stroke and Parkinson's",
+      "pushed_at": "2026-02-16",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "kimore-dataset",
+        "kinect",
+        "matlab",
+        "motion-capture",
+        "parkinsons-disease",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "davecroman/TouchAndPlay",
+      "stars": 6,
+      "desc": "A Kinect-based game for upper extremeties burns rehabilitation",
+      "pushed_at": "2019-03-24",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "game",
+        "kinect",
+        "kinect-sensors-connected",
+        "microsoft-xna"
+      ]
+    },
+    {
+      "full_name": "HuyVu0508/kinect-rehabilitation",
+      "stars": 4,
+      "desc": "A proposed model for physical rehabilitation assisting using Kinect. ",
+      "pushed_at": "2020-09-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "andydaly/HeartHealthKinect",
+      "stars": 3,
+      "desc": "Home-based rehabilitation system using motion capture with Serious Games",
+      "pushed_at": "2015-05-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "NataliaDiaz/RemoteRehabilitationKinect",
+      "stars": 2,
+      "desc": "Remote Rehabilitation application for exercise tracking for knee and hip abduction at home with Kinect",
+      "pushed_at": "2017-03-29",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "NguyenPatrick/Kinect-The-Rhythm",
+      "stars": 2,
+      "desc": "Turns rehabilitation therapy treatment sessions at hospitals into a fun Kinetic session. ",
+      "pushed_at": "2020-05-06",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "edwardjackchandler/Kinect-Development-for-Stroke-Rehabilitation",
+      "stars": 2,
+      "desc": "My third year (Computer Science BsC) Project and Dissertation. ",
+      "pushed_at": "2016-04-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "keny91/Kinect-Rehab-Experiment",
+      "stars": 2,
+      "desc": "Experiment that will analyze a patient´s rehabilitation exercises comparing them with previously recorded sample performed by a specialist. The application will",
+      "pushed_at": "2016-11-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MotionRecovery/MotionRecovery",
+      "stars": 2,
+      "desc": "Sports rehabilitation project based on Kinect for the Embodied and Augmented Interfaces course, present in our software engineering master's degree.",
+      "pushed_at": "2024-07-04",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "csharp",
+        "kinect",
+        "kinect-v2",
+        "motion-detection",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "Dynamical-Systems-Laboratory/Citizen-Science-Telerehabilitation",
+      "stars": 2,
+      "desc": "Nintendo Switch Interface for Citizen Science-Base Telerehabilitation (Falcon to Kinect to Switch): The project I'm working on as part of my undergraduate resea",
+      "pushed_at": "2020-12-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lightnarcissus/ReKinect",
+      "stars": 1,
+      "desc": "stroke therapy rehabilitation application developed at NYU Ability Lab",
+      "pushed_at": "2017-02-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yashatgit/KinectoTherapy",
+      "stars": 1,
+      "desc": "Physical Rehabilitation using Motion Sensing Games.",
+      "pushed_at": "2021-04-30",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Umair069/Final_year_project",
+      "stars": 1,
+      "desc": "Rehabilitation of stroke patient using kinect ",
+      "pushed_at": "2023-06-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SwaksharDeb/Real-Time-Rehabilitation-Interface-with-kinecv2",
+      "stars": 1,
+      "desc": "Real time rehabilitation interface with kinect v2",
+      "pushed_at": "2023-09-18",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "human-computer-interaction",
+        "kinectv2",
+        "rehabilitation-system"
+      ]
+    },
+    {
+      "full_name": "Ricardo-Silva91/stroke_rehab_kinect",
+      "stars": 1,
+      "desc": "kinect minigames for upper body mobility rehabilitation after stroke.",
+      "pushed_at": "2017-06-14",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "scottmeng/kinect_3d_skeleton",
+      "stars": 1,
+      "desc": "3D Virtual Reality Game for rehabilitation using Kinect",
+      "pushed_at": "2014-05-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "juanlu-sanz/Mobility-Rehabilitation-with-Kinect2",
+      "stars": 1,
+      "desc": "Project designed to track user movement using Kinect and compare them to a previously recorded base. The final milestone is to give an objective evaluation of h",
+      "pushed_at": "2016-05-10",
+      "license": null,
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "peripheral/DigitalPhysiotherapeuticAssistant",
+      "stars": 1,
+      "desc": "Project around machine learning and tele rehabilitation kinect",
+      "pushed_at": "2018-05-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dawnknight/Intervention_system",
+      "stars": 1,
+      "desc": "Kinect intervention system for rehabilitated exercise",
+      "pushed_at": "2018-01-31",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoeVey22/KIE4033_22004672_Assignment2",
+      "stars": 1,
+      "desc": "Data Analytics Of Compensatory Movements In PROM Assisted Stroke Rehabilitation Using Kinect Pose Data",
+      "pushed_at": "2026-01-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "vedya017/Assistive-Glove-for-Stroke-Rehabilitation",
+      "stars": 1,
+      "desc": "Microsoft Kinect-based assistive glove integrating system-assisted task practice and real-time performance feedback for hand rehabilitation",
+      "pushed_at": "2026-05-29",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "syiraaj/DataCap-Games",
+      "stars": 1,
+      "desc": "My diploma final year project. I developed a kinect exergame in order to demonstrate how Kinect sensor captures data for use of Parkinson's patient rehabilitati",
+      "pushed_at": "2021-08-12",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gabrielclaret/rehab-game",
+      "stars": 1,
+      "desc": "A repo for a scientific research game that aims to help the rehabilitation of the upper limb. Made with Kinect and Unity.",
+      "pushed_at": "2021-04-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Corcoleison/TFG-PabloCorcoles-Rehab",
+      "stars": 1,
+      "desc": "Final project: adding a 3D Avatar Model Guide and improving the interface of a rehabilitation app. Kinect, WPF, XAML, C# and Blender",
+      "pushed_at": "2021-07-11",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Majjor140/Rehabilitation-GO",
+      "stars": 1,
+      "desc": "商務科技管理系實務專題成果展-復健GO，分為三個子系統，分別處理使用者復健的偵測系統、復健師編輯復健動作之系統、使用者查看復健資訊及使用復健資訊之管理系統，其中透過Unity處理模型同步，Kinect負責患者動作偵測，Django設計前端及後端畫面，並透過設計之演算法處理患者動作之標準度即完成度",
+      "pushed_at": "2023-06-14",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alebruck/Dance2Rehab3D",
+      "stars": 0,
+      "desc": "Kinect + Rehabilitation",
+      "pushed_at": "2012-06-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Jessyim/Kinection",
+      "stars": 0,
+      "desc": "rehabilitation to the ankle",
+      "pushed_at": "2024-10-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "goodboychan/jumperV",
+      "stars": 0,
+      "desc": "simple xna-based kinect rehabilitation game",
+      "pushed_at": "2016-05-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Umair069/Final",
+      "stars": 0,
+      "desc": "Rehabilitation of stroke patient using kinect ",
+      "pushed_at": "2023-06-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "y312853466/Kinect-rehabilitation",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2019-04-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "UygarTarakci/Bachelor",
+      "stars": 0,
+      "desc": "Bachelor project. A rehabilitation game with Kinect and Oculus. ",
+      "pushed_at": "2018-03-14",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nartexyu/Azure-Kinect-Knee-Rehabilitation-Python-Test",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2021-04-23",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "selinagu/rehabilitation-motion-assessment",
+      "stars": 0,
+      "desc": "Real-time C++ rehabilitation assessment system using Azure Kinect tracking, confidence-aware filtering, and DTW-based motion scoring.",
+      "pushed_at": "2026-10-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KarolinaWidz/match-the-animals",
+      "stars": 0,
+      "desc": "Match the Animals is a simple game for Kinect which can support the rehabilitation of children with intellectual disabilities",
+      "pushed_at": "2020-11-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KleberDotNet/LowerLimbRehabilitation",
+      "stars": 0,
+      "desc": "This is a 3D Kinect game made with Unity as part of a physical therapy study that took place in the University Federal do Triângulo Mineiro. Developed in collab",
+      "pushed_at": "2023-09-17",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AditGupta25/TheraTech",
+      "stars": 0,
+      "desc": "TheraTech is a cool kinect enabled app that lets users enjoy rehabilitation back to normal, like is is a game.",
+      "pushed_at": "2016-10-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "NataliaDiaz/HumanActivityRecognitionOntologies",
+      "stars": 0,
+      "desc": "Fuzzy and crisp Ontologies for human activity modelling, eHealth ontology for hospital information systems security, and remote rehabilitation at home with Kine",
+      "pushed_at": "2016-01-20",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "melissa-hoang-e/real-time-gait-analysis",
+      "stars": 0,
+      "desc": "A markerless, real-time gait analysis and rehabilitation system using Microsoft Azure Kinect, 3D body tracking, and machine learning for automated gait phase cl",
+      "pushed_at": "2026-02-18",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "3d-body-tracking",
+        "azure-kinect",
+        "biomechanics",
+        "computer-vision",
+        "gait-analysis",
+        "healthcare-tech"
+      ]
+    },
+    {
+      "full_name": "Talalhaider123/Alice-In-Borderland-",
+      "stars": 0,
+      "desc": "An educational rehabilitation game developed using Microsoft Kinect for real-time body tracking and gesture recognition. The system helps patients perform physi",
+      "pushed_at": "2026-05-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Talalhaider123/Alice-In-Borderland",
+      "stars": 0,
+      "desc": "An educational rehabilitation game developed using Microsoft Kinect for real-time body tracking and gesture recognition. The system helps patients perform physi",
+      "pushed_at": "2026-05-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MelanChathu/rehabilation",
+      "stars": 0,
+      "desc": "A system designed to collect and analyze motion data from upper arm exercises to aid rehabilitation. Utilizes sensors (IMUs, flex sensors, or Kinect) to capture",
+      "pushed_at": "2025-07-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "spraveena/momudashsiteproject",
+      "stars": 0,
+      "desc": "Processing and Visualisation of Kinematic data captured by Kinect, implementation is described in : Satkunarajah, P., & Agres, K. (2021). Web Platform for Visua",
+      "pushed_at": "2026-09-14",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "motion-capture-processing",
+        "motor-rehabilitation",
+        "music-based-rehabilitation",
+        "telerehabilitation",
+        "visualisation"
+      ]
+    },
+    {
+      "full_name": "23f3002138/rehabitation",
+      "stars": 0,
+      "desc": "Markerless rehab games: 27 physiotherapy games driven by Kinect V2 or webcam (MediaPipe) motion tracking, with joint-angle measurement, rep validation and sessi",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "exergames",
+        "healthcare",
+        "kinect",
+        "mediapipe",
+        "motion-tracking"
+      ]
+    },
+    {
+      "full_name": "leeMeredith/AugmentedRealityMirror",
+      "stars": 0,
+      "desc": "(ARM) is for individuals with unilateral limb loss and intended to manage phantom limb pain (PLP).",
+      "pushed_at": "2026-10-31",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "assistive-technology",
+        "augmented-reality",
+        "javascript",
+        "kinect",
+        "limb-loss",
+        "mirror-therapy"
+      ]
+    },
+    {
+      "full_name": "Fiza-Syd/CardioHealth",
+      "stars": 0,
+      "desc": "The proposed project idea is concerned with the utilization of Serious Games in terms of home-based patient rehabilitation. The main goal here is to attempt to ",
+      "pushed_at": "2024-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,306 @@
+{
+  "q": "upper limb rehabilitation",
+  "total": 122,
+  "items": [
+    {
+      "full_name": "PrithivirajManiram/Robotic-EXoskeleton-for-Arm-Rehabilitation-REXAR-",
+      "stars": 16,
+      "desc": "Rehabilitation of people afflicted with elbow joint ailments is quite challenging. Studies reveal that rehabilitation through robotic devices exhibits promising results, in particular exoskeleton robots. In this work, 1 degree of freedom active upper-limb exoskeleton robot with artificial intelligence aided myoelectric control system has been developed for elbow joint rehabilitation. The raw surface electromyogram (sEMG) signals from seventeen different subjects for five different elbow joint angles were acquired using the Myo armband. Time-domain statistical features such as waveform length, root mean square, variance, and a number of zero crossings were extracted and the most advantageous feature was investigated for Artificial Neural Network (ANN) – a backpropagation neural network with Levenberg-Marquardt training algorithm and Support Vector Machine (SVM) – with Gaussian kernel. The results show that waveform length consumes the least amount of computation time. With waveform length as an input feature, ANN and SVM exhibited an average overall classification accuracy of 91.33% and 91.03% respectively. Moreover, SVM consumed 36% more time than ANN or classification.",
+      "pushed_at": "2021-11-25T18:42:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "neural-bit/RehabSystem",
+      "stars": 11,
+      "desc": "A real-time upper-limb rehabilitation application that uses an Intel RealSense depth camera",
+      "pushed_at": "2026-06-20T18:47:07Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "depth-camera",
+        "intelrealsense",
+        "pose-estimation",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "simosgorby/ASPEN-DEMO",
+      "stars": 6,
+      "desc": "Assisted-as-needed sEMG-triggered control of an upper limb exoskeleton for Post-stroke home rEhabilitatioN",
+      "pushed_at": "2026-01-18T22:18:56Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cobots",
+        "emg",
+        "exoskeleton",
+        "medical-robot",
+        "stroke-rehabilitation",
+        "upper-limb-exoskeleton"
+      ]
+    },
+    {
+      "full_name": "david-s-martinez/Wearable-Robotics",
+      "stars": 3,
+      "desc": "Design and implementation of 2-DoF upper-limb exoskeleton with combined force and position control for rehabilitation",
+      "pushed_at": "2024-12-09T01:24:06Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DART-Lab-LLUI/diff-biomech-mmc-icorr-2025",
+      "stars": 3,
+      "desc": "[ICORR 2025] Differentiable Biomechanics for Markerless Motion Capture in Upper Limb Stroke Rehabilitation: A Comparison with Optical Motion Capture",
+      "pushed_at": "2026-05-28T10:18:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JiajunGuo1027/Tendon-Driven-Soft-Glove",
+      "stars": 3,
+      "desc": "This project aims to construct a soft glove-based passive rehabilitation training system to serve the finger rehabilitation process of patients with upper limb motor dysfunction after stroke.",
+      "pushed_at": "2026-05-16T12:44:59Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "madlaa/NTNU-master-thesis",
+      "stars": 3,
+      "desc": "Master thesis written during the spring of 2017 as part of the course \"TTK4900 Teknisk kybernetikk, masteroppgave\" at the Norwegian University of Science and Technology (NTNU). This course corresponds to a workload of 30 ECTS credits, equivalent to an entire semester workload. The master thesis is titled \"Robotic rehabilitation of upper-limb after stroke\" and is a continuation of my work in a prior project thesis with the same title.",
+      "pushed_at": "2017-06-07T08:59:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "awkyu/upper-limb-exoskeleton",
+      "stars": 2,
+      "desc": "BME 590 Rehabilitation Robotics Project",
+      "pushed_at": "2023-12-22T04:27:53Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SaiTeja-002/VR-Based-Upper-Limb-Rehabilitation",
+      "stars": 2,
+      "desc": "An interactive Virtual Reality based approach to rehabilitate the people suffering with partial paralysis of their upper limb",
+      "pushed_at": "2022-12-18T14:09:15Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "bluetooth",
+        "game-development",
+        "rehabilitation",
+        "unity3d",
+        "virtual-reality"
+      ]
+    },
+    {
+      "full_name": "JiayangCai/AI-Body-Rehabilitation",
+      "stars": 2,
+      "desc": "A portable non-contact AI auxiliary diagnosis method and system for rehabilitation training of upper and lower limbs after orthopedic surgery based on BlazePose human key point recognition",
+      "pushed_at": "2026-04-28T03:49:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KhaledAlabweh/IFRHS",
+      "stars": 2,
+      "desc": "People suffering from functional problems of upper limbs as a result of health cases such as      stroke, physical trauma and others, sometimes they face long and complicated post injury treatments for recovery. According to the World Health Organization, 15 million people suffer from stroke worldwide annually. Of these, 5 million fail to fully recover, and remain permanently disabled. Among the affected body parts which face difficulties in recovery are hands. Post injury rehabilitation involves physical training of the affected hand, like the use of SaeboGlove, a therapeutic glove supplied with tensioners to train fingers and wrist and also allows for challenge adjustment upon adaptation. The incorporation of technology in such rehabilitation gloves, throughout assistive tools in form of games, with challenge functions, targeted motor sensoring, and responding, would allow for a more effective, independent, and attractive rehabilitation process, throughout which physician as well as patient would be able to monitor progress in therapy. This project aims to program such software, aiding in rehabilitation of disabled hands, throughout the use of a SaeboGlove coupled to a programmed game to challenge, improve, and monitor rehabilitation process. The game will incorporate 2 levels of increasing complexity, each composed of 3 exercises to challenge fingers, wrist, and elbow. Leap Motion Sensor will be utilized for motion tracking and input, followed by conversion into virtual hand on screen. Further levels may be developed with higher complexity exercises to improve rehabilitation process.",
+      "pushed_at": "2020-10-03T20:01:27Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lijiezuo/RehabRobot",
+      "stars": 1,
+      "desc": "An exoskeleton rehabilitation robot for upper limb",
+      "pushed_at": "2017-07-16T12:03:22Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "15LucasAlves/PrevenGame-UpperLimb-Rehabilitation",
+      "stars": 1,
+      "desc": null,
+      "pushed_at": "2026-07-19T12:32:49Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "shehabhussien/upper-limb-exoskeleton",
+      "stars": 1,
+      "desc": "7-DOF Upper-Limb Exoskeleton (Right Arm) - ROS 2 Humble, ESP32, EMG control, rehabilitation robotics",
+      "pushed_at": "2026-05-11T13:04:25Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Amiliyily/iira-stroke-rehab",
+      "stars": 1,
+      "desc": "IIRA algorithms for simulated 6-DOF robot-assisted upper-limb stroke rehabilitation",
+      "pushed_at": "2026-10-14T05:53:24Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MalakaSupun/EMG-Controlled-Adaptive-Wearable-Robotic-Exoskeleton-for-Upper-Limb-Rehabilitation",
+      "stars": 1,
+      "desc": null,
+      "pushed_at": "2025-02-17T04:49:28Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Zefyr61-Liu/upper-limb-rehab-trainer",
+      "stars": 1,
+      "desc": "Camera-based upper-limb rehab trainer for post-stroke patients (PySide6 + MediaPipe): real-time pose tracking, 2-D/3-D joint angles, One Euro filtering, rep state machine with calibration, gesture control, voice prompts, therapist/patient workflow. 卒中偏瘫上肢体感康复训练系统。",
+      "pushed_at": "2026-11-02T00:04:40Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "github-actions",
+        "healthcare",
+        "human-computer-interaction",
+        "mediapipe",
+        "motion-tracking"
+      ]
+    },
+    {
+      "full_name": "denizjafari/quest_interface",
+      "stars": 1,
+      "desc": "this repo contains all the necessary developments for the meta quest 3 headset as part of the upper limb rehabilitation platform",
+      "pushed_at": "2026-04-09T06:36:58Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "shutangpelagietheres-hash/Gamified-Assistive-Squeeze-Project-for-Stroke-Rehabilitation",
+      "stars": 1,
+      "desc": "A gamified assistive squeeze device for hand rehabilitation in stroke survivors with upper limb paralysis with manual muscle test score of 3 and above.",
+      "pushed_at": "2026-08-11T12:37:25Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gabrielclaret/rehab-game",
+      "stars": 1,
+      "desc": "A repo for a scientific research game that aims to help the rehabilitation of the upper limb. Made with Kinect and Unity.",
+      "pushed_at": "2021-04-26T19:47:17Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "denizjafari/hub",
+      "stars": 1,
+      "desc": "this is the brain of the upper limb rehabilitation platform, communicating with the imu and other potentially added sensors, haptic modules, and the quest headset",
+      "pushed_at": "2025-11-15T21:15:55Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alokbhowmik/tiCtaC-toe",
+      "stars": 1,
+      "desc": "\"Playing Tic Tac Toe with a set of X's and O's is one example of a game that can help rehabilitate an upper limb\".",
+      "pushed_at": "2018-05-12T16:08:47Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "KingintheNorth001/EMG-signal-based-Robotic-Hand-implementation",
+      "stars": 1,
+      "desc": "Electromyography (EMG) is a powerful tool for detecting neuromuscular activity, enabling  the development of intelligent prosthetics, gesture-controlled systems, and rehabilitation  devices. This project focuses on the classification of upper limb movements using surface  EMG signals collected from multiple participants.",
+      "pushed_at": "2025-07-31T08:04:33Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "digital-signal-processing",
+        "feature-extraction",
+        "machine-learning-algorithms",
+        "python"
+      ]
+    },
+    {
+      "full_name": "ODRxJade/stroke_rehab_glove",
+      "stars": 1,
+      "desc": "This repository contains the ongoing development of a next-generation stroke rehabilitation device created by the Monash Automation MedTech Team. The system is designed to restore upper-limb function through soft robotics, biosignal-driven intention detection, and personalized motor training programs.",
+      "pushed_at": "2026-01-26T07:36:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Yueyuanh/AURA",
+      "stars": 0,
+      "desc": "Adaptive Upper-limb Rehabilitation Assistant ",
+      "pushed_at": "2026-12-05T20:14:23Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "1972119/NITA01-UpperLimb-Exoskeleton",
+      "stars": 0,
+      "desc": "5-DoF upper-limb robotic exoskeleton for stroke rehabilitation",
+      "pushed_at": "2026-04-05T03:16:02Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "symatevo/RehabOrchestra",
+      "stars": 0,
+      "desc": "Music Based Game for Upper Limb Rehabilitation",
+      "pushed_at": "2026-05-03T21:20:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lucal505/IMR-upper-limb-rehab_project",
+      "stars": 0,
+      "desc": "Hands vs. Controllers in Upper-Limb Rehabilitation",
+      "pushed_at": "2026-11-09T23:12:07Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "diegoguz1990/ULRehabGame3D",
+      "stars": 0,
+      "desc": "Game for testing the rehabilitation of upper limb",
+      "pushed_at": "2016-04-06T16:33:16Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tbazina/rehab",
+      "stars": 0,
+      "desc": "ROS compact upper limb mechatronics rehabilitation device package",
+      "pushed_at": "2026-08-03T15:26:50Z",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

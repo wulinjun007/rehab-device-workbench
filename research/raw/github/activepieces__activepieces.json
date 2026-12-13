@@ -1,0 +1,39 @@
+{
+  "full_name": "activepieces/activepieces",
+  "html_url": "https://github.com/activepieces/activepieces",
+  "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+  "stargazers_count": 26053,
+  "forks_count": 4664,
+  "open_issues_count": 915,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2022-12-03T02:52:46Z",
+  "pushed_at": "2026-12-13T10:29:32Z",
+  "default_branch": "main",
+  "homepage": "https://www.activepieces.com",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai-agent",
+    "ai-agent-tools",
+    "ai-agents",
+    "ai-agents-framework",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "mcps",
+    "n8n-alternative",
+    "no-code-automation",
+    "workflow",
+    "workflow-automation"
+  ],
+  "query": "activepieces/activepieces",
+  "latest_release": {
+    "tag": "0.94.0-hotfix.1",
+    "published_at": "2026-12-01T12:39:08Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/activepieces/activepieces/blob/main/README.md",
+    "blob_sha": "a0b8adff34d2909d02480a2ed61a13b4e87a2ce4"
+  }
+}

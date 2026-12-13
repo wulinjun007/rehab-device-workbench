@@ -1,0 +1,358 @@
+{
+  "q": "exoskeleton control",
+  "total": 338,
+  "items": [
+    {
+      "full_name": "sylvchev/dataset-ssvep-exoskeleton",
+      "stars": 46,
+      "desc": "SSVEP-based BCI recording of 12 subjects operating an upper limb exoskeleton during a shared control task. The exoskeleton is either controlled with a touchless interface detecting hand poses or with BCI.",
+      "pushed_at": "2020-12-06T17:32:04Z",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "arm-exoskeleton",
+        "bci",
+        "dataset",
+        "exoskeleton",
+        "ssvep",
+        "stimulation"
+      ]
+    },
+    {
+      "full_name": "hhz0328/ros1_canopen_maxon_control",
+      "stars": 40,
+      "desc": "在Ubuntu20.04（×86）+ ros1-noetic环境下，使用了ros_control和ros_canopen功能包，完成了can通讯驱动maxon电机，实现了对下肢外骨骼机器人的ppm、pvm、csp三种模式的控制",
+      "pushed_at": "2024-06-03T03:45:49Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "csp",
+        "epos4",
+        "exoskeleton",
+        "maxon",
+        "ppm",
+        "pvm"
+      ]
+    },
+    {
+      "full_name": "kpaonaut/ExoskeletonForKids",
+      "stars": 27,
+      "desc": "This project generates the motor control commands for exoskeleton.",
+      "pushed_at": "2017-12-28T19:16:14Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "exoskeleton",
+        "gait",
+        "gait-analysis",
+        "matplotlib",
+        "plotting",
+        "spline"
+      ]
+    },
+    {
+      "full_name": "DaebangStn/exo-plore",
+      "stars": 26,
+      "desc": "EXO-PLORE: Exploring Exoskeleton Control Space through Human-Aligned Simulation, ICLR 2026",
+      "pushed_at": "2026-12-05T05:48:13Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "FabianFalck/de_vito",
+      "stars": 23,
+      "desc": "Kinematic control algorithms and software for 🦾  DE VITO 🦾: A dual-arm, high degree-of-freedom, lightweight, inexpensive, passive upper-limb exoskeleton for robot teleoperation. ",
+      "pushed_at": "2019-07-05T19:56:09Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "abdallahkhairy/GP-Data_Analysis_and_ML",
+      "stars": 23,
+      "desc": "Human locomotion affects our daily living activities. Losing limbs or having neurological disorders with motor deficits could affect the quality of life. Gait analysis is a systematic study of human locomotion, which is defined as body movements through aerial, aquatic, or terrestrial space. This analysis has been used to study people ambulation, registration, and reconstruction of physical location and orientation of individual limbs used to quantify and characterize human locomotion using different gait parameters including gait activities such as walking, stairs ascending/descending, … etc., phases, and spatiotemporal parameters of human gait. Additionally, gait analysis parameters can be used to evaluate the functionality of patients and wearable system users. The evaluation is based on patient's stability, energy consumption, gait symmetry, ability to recover from perturbations, and ability to perform activities of daily living. Many companies develop assistive, wearable, and rehabilitation devices for patients with lower limb neurological disorders. These devices are tested and evaluated inside controlled lab environments. However, they don’t have enough data on the patient's performance in real world and harsh environments. Collecting large datasets of device users and their gait performance data in real environment are notoriously difficult. Additionally, collecting data on less prevalent or on gait activities other than level walking, stair ascending/descending, sitting, standing, …etc. on hard surfaces is rarely attempted. However, the scope for collecting gait data from alternative sources other than traditional gait labs could be attained with the help of IoT data collection embedded on the wearable and assistive devices and well-established cloud platforms equipped with big-data analytics and data visualization capabilities. This project aims to develop a cloud platform capable of collect data from wearable and assistive devices such as prostheses, exoskeleton, gait analysis wearable sensors, …etc. using IoT technologies. This platform is capable of automatically use data mining and visualization tools. Additionally, it uses statistical and machine learning techniques to estimate gait events, gait symmetry, gait speed, gait activities, stability, energy consumption, …etc. Also, it is capable of predicting patient's progress over time. The project will be composed of two major components, hardware component and software component. In hardware component, the students will design and implement the IoT that collects the different readings for gait analysis and send them to the cloud. Meanwhile, in the software component, the students will design and implement a set of algorithms to visualize the collected data, then design and implement data analytics to automatically analyze the collected data, so that we can estimate gait events, gait symmetry, gait speed, classify gait activities, stability, energy consumption, …etc. and predicting patient's progress over time. By analyzing the collected data, the patient's progress can be predicted over time. Additionally, these data can be used through manufacturers of prostheses legs to improve their products, as well as through health-care centers to assess the patient's performance. The following figures describe the main modules of our graduation project.",
+      "pushed_at": "2020-03-04T01:14:12Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "q2380626203/exoskeleton-control-system3",
+      "stars": 17,
+      "desc": "ESP32外骨骼控制系统 - 基于宇树电机的外骨骼控制项目",
+      "pushed_at": "2026-03-17T02:56:43Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Democratizing-Dexterous/libgex",
+      "stars": 17,
+      "desc": "Python library to control GX11(Dexterous Hand) and EX12(Exoskeleton Glove)",
+      "pushed_at": "2025-08-30T05:15:23Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Muhammad-Arsalan03/Adaptive-Control-of-Lower-limb-exoskeleton-Robot",
+      "stars": 16,
+      "desc": "Developed an adaptive (Robust and passivity based ) controller for the lower limb exoskeleton device/ walk assist device to provide rehabilitation to the stroke effected patients.",
+      "pushed_at": "2022-07-12T15:19:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PrithivirajManiram/Robotic-EXoskeleton-for-Arm-Rehabilitation-REXAR-",
+      "stars": 16,
+      "desc": "Rehabilitation of people afflicted with elbow joint ailments is quite challenging. Studies reveal that rehabilitation through robotic devices exhibits promising results, in particular exoskeleton robots. In this work, 1 degree of freedom active upper-limb exoskeleton robot with artificial intelligence aided myoelectric control system has been developed for elbow joint rehabilitation. The raw surface electromyogram (sEMG) signals from seventeen different subjects for five different elbow joint angles were acquired using the Myo armband. Time-domain statistical features such as waveform length, root mean square, variance, and a number of zero crossings were extracted and the most advantageous feature was investigated for Artificial Neural Network (ANN) – a backpropagation neural network with Levenberg-Marquardt training algorithm and Support Vector Machine (SVM) – with Gaussian kernel. The results show that waveform length consumes the least amount of computation time. With waveform length as an input feature, ANN and SVM exhibited an average overall classification accuracy of 91.33% and 91.03% respectively. Moreover, SVM consumed 36% more time than ANN or classification.",
+      "pushed_at": "2021-11-25T18:42:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alejandrodomin/ExoskeletonAI",
+      "stars": 14,
+      "desc": "It holds the code for both the hardware and software protion of an AI controlled lower extremeties exoskeleton.",
+      "pushed_at": "2018-04-25T16:58:32Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai",
+        "exoskeleton",
+        "neural-network",
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "morianrojas/Robotic-Hand-controlled-by-different-interfaces",
+      "stars": 13,
+      "desc": "School project mechatronics engineering Universidad Tecnológica de Tijuana. Robotic hand 3D printing, exoskeleton 3D printing, HMI with LabVIEW, arduino DUE, Mediapipe with python for hand gesture recognition",
+      "pushed_at": "2021-04-20T06:52:23Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "arduino-due",
+        "computer-vision",
+        "cv2",
+        "exoskeleton"
+      ]
+    },
+    {
+      "full_name": "DamienG2/Lower-limb-Exoskeleton-controller",
+      "stars": 12,
+      "desc": null,
+      "pushed_at": "2018-05-28T11:55:27Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "project-march/hardware-interface",
+      "stars": 10,
+      "desc": "ros_control compatible hardware interface to send commands to the March exoskeleton 🦾",
+      "pushed_at": "2020-12-01T10:49:35Z",
+      "license": null,
+      "archived": true,
+      "topics": [
+        "control-systems",
+        "cpp",
+        "ethercat",
+        "ethercat-master",
+        "exoskeleton",
+        "hardware-interface"
+      ]
+    },
+    {
+      "full_name": "PanchalM19/Structured-Review-of-Machine-Learning-Control-of-Lower-Limb-Exoskeletons",
+      "stars": 9,
+      "desc": "Researched state-of-the-art ML control algorithms for exoskeleton, identifying motion intent-based controllers as most suitable for clinical trials. All the research papers have been linked.",
+      "pushed_at": "2024-02-18T22:52:06Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AhmedFahmySoliman/RobustExoControl",
+      "stars": 9,
+      "desc": "In this research, we aim for robust locomotion control of an underactuated bipedal exoskeleton with arbitrary human users. To ensure robust and dynamic walking behavior despite parameter uncertainties and external disturbances, we synthesized three distinct controllers, namely, Centroidal Momentum Control (CMC), Basic Admittance Controller (BAC), and ZMP Impedance Feedback (ZIF). In order to understand the best performing controller, we ran several simulations with 12 distinct anthropomorphic subjects concerning two walking scenarios, 1) perturbation free dynamic walking, 2) perturbed dynamic walking. The results are statistically analyzed.",
+      "pushed_at": "2024-11-13T15:13:21Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Evangelos-Karavas/ROS2-Lower-Limb-Exoskeleton-Control",
+      "stars": 8,
+      "desc": "ROS2 packages for vizualising neural network models output on simulated exoskeleton robot",
+      "pushed_at": "2026-08-28T20:43:35Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomechanical-analysis",
+        "cnn",
+        "gazebo-ignition",
+        "lstm",
+        "neural-networks",
+        "ros2"
+      ]
+    },
+    {
+      "full_name": "karahanyilmazer/neuroexon-neurotechx-hackathon22",
+      "stars": 8,
+      "desc": "Neuroexon presents a hybrid-BCI system that utilizes motor imagery (MI) and steady-state visual-evoked potential (SSVEP) to control a one degree of freedom arm exoskeleton which provides the user with haptic feedback as part of the 2022 NeuroTechX hackathon.",
+      "pushed_at": "2025-10-10T09:06:16Z",
+      "license": "GPL-3.0",
+      "archived": true,
+      "topics": [
+        "bci",
+        "brain-computer-interface",
+        "eeg",
+        "electroencephalography",
+        "exoskeleton",
+        "hackathon"
+      ]
+    },
+    {
+      "full_name": "cdbharath/impedance-control-exoskeleton",
+      "stars": 7,
+      "desc": "A design of exoskeleton for arm assistance",
+      "pushed_at": "2021-11-03T03:07:28Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PanchalM19/Human-Gait-Analysis-with-Exoskeletons-3",
+      "stars": 7,
+      "desc": "Implemented a phase-based controller for an ankle exoskeleton, optimizing heel strike detection and gait phase identification, achieving a low RMSE of 2.177 in torque prediction. Explored alternative EMG-based control, comparing user-friendly aspects and providing insights for future exoskeleton control strategies.",
+      "pushed_at": "2024-01-31T22:34:23Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "fabianjust/classroom-exo",
+      "stars": 6,
+      "desc": "Classroom-ready open-source educational exoskeleton for biomedical and control engineering",
+      "pushed_at": "2025-01-30T21:06:29Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "szf2020/exoskeleton-control-system",
+      "stars": 6,
+      "desc": "登山外骨骼核心控制系统 - ESP32智能运动识别与自适应助力系统",
+      "pushed_at": "2025-07-24T05:39:30Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Charalambos-Hadjipanayi/Cybathlon-2020-Powered-Exoskeleton-Race",
+      "stars": 6,
+      "desc": "The project with title \"Cybathlon 2020 Powered Exoskeleton Race - Closing the sensory and control loop of assistive gait technology for spinal cord injury patients - A center of pressure estimation with vibrotactile feedback case study\", aimed at developing an external portable system to improve the control performance of a powered lower limb exoskeleton. This was achieved through development of a foot pressure sensing system providing additional sensor information to exoskeleton motion controller based on plantar pressure measurements, specifically the centre of pressure (CoP) shift of the body, and meaningful and intuitive haptic feedback to the user, based on plantar pressure measurements.",
+      "pushed_at": "2020-07-05T22:03:04Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PanchalM19/Human-Gait-Analysis-with-Exoskeletons-2-",
+      "stars": 6,
+      "desc": "Implemented impedance-based finite state machine controllers for knee and ankle prostheses, optimizing parameters for natural gait emulation. Developed a high-level classifier to adaptively adjust control parameters based on ground angles, enhancing prosthetic limb performance across diverse walking modes.",
+      "pushed_at": "2024-01-31T21:09:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Wangbaiyue007/adaptive-natural-osicllator",
+      "stars": 6,
+      "desc": "control and simulation for an exo-skeleton LEXO from STARX @ U-M",
+      "pushed_at": "2023-04-01T15:26:34Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "adaptive-control",
+        "control-systems",
+        "exoskeleton",
+        "matlab",
+        "nonlinear-dynamics",
+        "oscillator"
+      ]
+    },
+    {
+      "full_name": "simosgorby/ASPEN-DEMO",
+      "stars": 6,
+      "desc": "Assisted-as-needed sEMG-triggered control of an upper limb exoskeleton for Post-stroke home rEhabilitatioN",
+      "pushed_at": "2026-01-18T22:18:56Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cobots",
+        "emg",
+        "exoskeleton",
+        "medical-robot",
+        "stroke-rehabilitation",
+        "upper-limb-exoskeleton"
+      ]
+    },
+    {
+      "full_name": "Mowbray-R-V/Exoskeleton_control_Tmotor",
+      "stars": 5,
+      "desc": "Control of Lower Limb Exoskeleton",
+      "pushed_at": "2025-11-01T03:57:06Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "canbus",
+        "control",
+        "cubemars",
+        "exoskeleton",
+        "tmotors"
+      ]
+    },
+    {
+      "full_name": "msu-starx/starx",
+      "stars": 5,
+      "desc": "A software for controlling the robotic exoskeleton.",
+      "pushed_at": "2019-01-21T03:37:40Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "research",
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "meijie-jesse/MiMoCo",
+      "stars": 5,
+      "desc": "MiMoCo: A Multimodal Imitation Learning Framework for Whole-Body Mobile Control with Exoskeleton-VR Teleoperation",
+      "pushed_at": "2026-05-28T07:01:08Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alisaadatpour2003-cmd/hexa-hip-exoskeleton",
+      "stars": 4,
+      "desc": "HEXA hip-exoskeleton control and gait-analysis research sources",
+      "pushed_at": "2026-12-09T11:53:57Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "exoskeleton",
+        "gait-analysis",
+        "rehabilitation-robotics",
+        "ros2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "q": "exergame rehabilitation",
+  "total": 16,
+  "items": [
+    {
+      "full_name": "Attivita-di-laboratorio-RAMS/BalanceBoardMenu",
+      "stars": 3,
+      "desc": "GUI for the Balance Platform System, a robotic rehabilitation device for exergame-based physical therapy, built in C# and Unity.",
+      "pushed_at": "2026-09-07T08:45:11Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "akskat/VR-Exergame-for-Stroke-Rehabilitation",
+      "stars": 1,
+      "desc": "VR Exergame for Stroke Rehabilitation",
+      "pushed_at": "2025-06-21T02:09:46Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "doms-17/runbilitation",
+      "stars": 1,
+      "desc": "Exergame project to support Parkinson rehabilitation",
+      "pushed_at": "2023-05-01T14:53:04Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "kkkhansa/Exergame_LSTM_Stroke",
+      "stars": 1,
+      "desc": "Exergame for Stroke Rehabilitation using LSTM-based Hand Gesture Recognition",
+      "pushed_at": "2025-07-25T07:50:12Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "UCL/AstroBalance",
+      "stars": 1,
+      "desc": "Vestibular Rehabilitation Exergames for Children with Vestibular Disorders",
+      "pushed_at": "2026-11-10T11:57:40Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "venturamario/Exergames",
+      "stars": 1,
+      "desc": "Exergaming android app that uses Google ML Kit's AI to allow users to play videogames while making cervical rehabilitation",
+      "pushed_at": "2024-11-14T14:33:26Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "syiraaj/DataCap-Games",
+      "stars": 1,
+      "desc": "My diploma final year project. I developed a kinect exergame in order to demonstrate how Kinect sensor captures data for use of Parkinson's patient rehabilitation.",
+      "pushed_at": "2021-08-12T16:30:44Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Monse125/SGames",
+      "stars": 0,
+      "desc": "Exergame for muscle rehabilitation",
+      "pushed_at": "2025-04-14T05:12:25Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AlexanderFrag/DeQuervainGame",
+      "stars": 0,
+      "desc": "Master Thesis - De Quervain Syndrome Rehabilitation using exergames",
+      "pushed_at": "2024-05-24T17:04:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Chiaraguadagno/exergaming-rehabilitation",
+      "stars": 0,
+      "desc": "Video-based exergaming system for balance and lower limb training using pose estimation.",
+      "pushed_at": "2026-04-12T14:01:30Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "l232550/KOAstride",
+      "stars": 0,
+      "desc": "A webcam-based physiotherapy exergame combining knee osteoarthritis rehabilitation with cognitive-motor training.",
+      "pushed_at": "2026-12-12T21:01:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rehabit-swim/rehabit-swim.github.io",
+      "stars": 0,
+      "desc": "Rehabit:Swim — a motion-sensing exergame for bed-rest rehabilitation (CHI PLAY 2026 SGDC)",
+      "pushed_at": "2026-11-02T17:24:08Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "edwingamboa/A_Model_for_Evaluating_PX_in_Rehabilitation_Exergames_FinalDoc",
+      "stars": 0,
+      "desc": null,
+      "pushed_at": "2018-11-06T00:53:46Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Jess-Dichakdjian/eduexo-brick-breaker-rehabilitation",
+      "stars": 0,
+      "desc": "EduExo Pro rehabilitation-style exergame with Unity, Arduino, active transparent control, assist-as-needed support, real-time feedback and performance logging.",
+      "pushed_at": "2026-10-03T20:32:01Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arduino",
+        "assist-as-needed",
+        "collaborative-robotics",
+        "control-systems",
+        "csharp",
+        "embedded-systems"
+      ]
+    },
+    {
+      "full_name": "biokineticum/bodhisatva_shooter",
+      "stars": 0,
+      "desc": "Side-scrolling shooter with head-camera + keyboard controls for movement breaks.",
+      "pushed_at": "2026-11-06T15:26:12Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "exergame",
+        "head-tracking",
+        "physiotherapy",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "biokineticum/lotus-break",
+      "stars": 0,
+      "desc": "Head-tracking Breakout for neck micro-breaks — camera lean controls + keyboard.",
+      "pushed_at": "2026-11-06T15:26:10Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "exergame",
+        "head-tracking",
+        "neck-exercise",
+        "physiotherapy",
+        "rehabilitation"
+      ]
+    }
+  ]
+}

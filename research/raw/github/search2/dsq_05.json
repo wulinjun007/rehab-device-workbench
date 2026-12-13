@@ -1,0 +1,406 @@
+{
+  "q": "topic:design-tokens",
+  "total": 3262,
+  "items": [
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139888,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/panda",
+      "stars": 6273,
+      "desc": "🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Shopify/polaris-react-archive",
+      "stars": 6144,
+      "desc": "Shopify's Polaris Design System - React implementation (Deprecated)",
+      "pushed_at": "2026-09-11",
+      "license": "NOASSERTION",
+      "archived": true
+    },
+    {
+      "full_name": "system-ui/theme-ui",
+      "stars": 5411,
+      "desc": "Build consistent, themeable React apps based on constraint-based design principles",
+      "pushed_at": "2026-06-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Manavarya09/design-extract",
+      "stars": 5318,
+      "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "style-dictionary/style-dictionary",
+      "stars": 4939,
+      "desc": "A build system for creating cross-platform styles.",
+      "pushed_at": "2026-11-03",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "dembrandt/dembrandt",
+      "stars": 4186,
+      "desc": "Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "plugin87/ux-ui-agent-skills",
+      "stars": 3307,
+      "desc": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skill",
+      "pushed_at": "2026-11-18",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "itmeo/webgradients",
+      "stars": 2507,
+      "desc": "180 free CSS3, Figma, Sketch & PSD gradients — plus a JSON dataset for design tools, generators, and AI agents.",
+      "pushed_at": "2026-08-03",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "zanwei/design-dna",
+      "stars": 2223,
+      "desc": "Turn reference UIs (images, screenshots, URLs) into quantified Design DNA JSON—tokens, qualitative style, visual effects—then generate match",
+      "pushed_at": "2026-08-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "design-tokens/community-group",
+      "stars": 2202,
+      "desc": "This is the official DTCG repository for the design tokens site and specification.",
+      "pushed_at": "2026-11-01",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "salesforce-ux/theo",
+      "stars": 1989,
+      "desc": "Theo is a an abstraction for transforming and formatting Design Tokens",
+      "pushed_at": "2025-06-09",
+      "license": "BSD-3-Clause",
+      "archived": true
+    },
+    {
+      "full_name": "tokens-studio/figma-plugin",
+      "stars": 1637,
+      "desc": "Official repository of the plugin 'Tokens Studio for Figma' (Figma Tokens)",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "sturobson/Awesome-Design-Tokens",
+      "stars": 1298,
+      "desc": "A list of resources on all things to do with Design Tokens",
+      "pushed_at": "2026-02-20",
+      "license": "Unlicense",
+      "archived": false
+    },
+    {
+      "full_name": "feimacode/open-design-agent-kit",
+      "stars": 1257,
+      "desc": "Make posters, social posts, slides and landing pages in the coding agent or chat you already use (Copilot, Claude, Codex, Cursor), with 198 ",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "diez/diez",
+      "stars": 1237,
+      "desc": "The Design Token Framework — Adopt a unified design language across platforms, codebases, and teams",
+      "pushed_at": "2022-12-10",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "lukasoppermann/design-tokens",
+      "stars": 1132,
+      "desc": "🎨 Figma plugin to export design tokens to json in an amazon style dictionary compatible format.",
+      "pushed_at": "2026-02-16",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "bitjaru/styleseed",
+      "stars": 1097,
+      "desc": "Open-source design-method engine for Claude Code, Codex & Cursor. One agent skill with 22 internal workflows for fixed design judgment, mult",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "AnxForever/stylekit",
+      "stars": 999,
+      "desc": "StyleKit（stylekit.top）— 149 curated web & UI design styles with copy-ready AI prompts, design tokens and component recipes. Open-source, by ",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "klaufel/awesome-design-systems",
+      "stars": 918,
+      "desc": "📒 A curated list of bookmarks, resources and articles about design systems focused on developers.",
+      "pushed_at": "2026-11-10",
+      "license": "CC0-1.0",
+      "archived": false
+    },
+    {
+      "full_name": "mikaelvesavuori/figmagic",
+      "stars": 861,
+      "desc": "Figmagic is the missing piece between DevOps and design: Generate design tokens, export graphics, and extract design token-driven React comp",
+      "pushed_at": "2025-06-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "patternfly/patternfly-react",
+      "stars": 859,
+      "desc": "A set of React components for the PatternFly project. ",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mocasus/unprompted",
+      "stars": 730,
+      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check ",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Tahul/pinceau",
+      "stars": 688,
+      "desc": "🖌️ Make your <script> lighter and your <style> smarter",
+      "pushed_at": "2024-11-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "UX-and-I/storybook-design-token",
+      "stars": 684,
+      "desc": "Display design token documentation generated from your stylesheets and icon files. Preview design token changes in the browser. Add your des",
+      "pushed_at": "2025-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "arla6ka/design.how",
+      "stars": 680,
+      "desc": "Design systems, skills and visuals for coding agents",
+      "pushed_at": "2026-11-18",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Meliwat/awesome-ios-design-md",
+      "stars": 669,
+      "desc": "200 production-grade DESIGN.md design systems for the world's best apps. Framework-neutral plus SwiftUI, Jetpack Compose, and Expo. Hand one",
+      "pushed_at": "2026-05-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "kwakseongjae/oh-my-design",
+      "stars": 668,
+      "desc": "Give your AI coding agent a design system. One command installs 500+ quality-graded company DESIGN.md references + skills into Claude Code, ",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Railly/tinte",
+      "stars": 639,
+      "desc": "Compile your design system into an Agent Plugin. Extract an identity from any reference, emit SKILL.md + tokens.css, lint what bypasses your",
+      "pushed_at": "2026-11-17",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "marvkr/better-design",
+      "stars": 631,
+      "desc": "Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "edisonmbli/refactoring-ui-skill",
+      "stars": 615,
+      "desc": "Unofficial Claude Skill derived from the book Refactoring UI — a design rulebook and diagnostic layer for web UI. 151 tracked rules, design ",
+      "pushed_at": "2026-11-16",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "components-ai/css.gui",
+      "stars": 583,
+      "desc": "Visual development environment for CSS",
+      "pushed_at": "2026-06-03",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "sinanata/unity-ui-toolkit-design-system",
+      "stars": 578,
+      "desc": "Drop-in design system for Unity 6 UI Toolkit (UIDocument + PanelRenderer, UXML + USS): tokens, fx shader material support, 42 components, 12",
+      "pushed_at": "2026-11-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "fatihaydost/brand-identity-skill",
+      "stars": 573,
+      "desc": "A Claude Code skill that designs a brand identity as one system: logo, typography and colour palette built together from one brief, measured",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "system-ui/theme-specification",
+      "stars": 551,
+      "desc": "A specification for defining theme objects & design tokens for use with UI components",
+      "pushed_at": "2024-02-15",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "VoltAgent/official-design-md",
+      "stars": 544,
+      "desc": "Official DESIGN.md files published by companies themselves. First-party design systems that AI agents read to generate consistent UI.",
+      "pushed_at": "2026-09-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mrmartineau/design-system-utils",
+      "stars": 542,
+      "desc": "👩‍🎨 Access your design tokens with ease",
+      "pushed_at": "2020-03-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "hashicorp/design-system",
+      "stars": 521,
+      "desc": "Helios Design System",
+      "pushed_at": "2026-12-12",
+      "license": "MPL-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "terrazzoapp/terrazzo",
+      "stars": 510,
+      "desc": "Use DTCG tokens JSON to generate code for web, mobile, native apps, and more",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "skydashnet/material-design-3-ui-skill",
+      "stars": 493,
+      "desc": "A reusable Agent Skill for designing, reviewing, and implementing UI/UX with Google Material Design 3, Material You, M3 Expressive, accessib",
+      "pushed_at": "2026-09-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ardov/huetone",
+      "stars": 461,
+      "desc": "A tool to create accessible color systems",
+      "pushed_at": "2023-11-19",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "primer/primitives",
+      "stars": 425,
+      "desc": "Color, typography, and spacing primitives in json.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "arvindrk/extract-design-system",
+      "stars": 394,
+      "desc": "Extract design tokens (colors, typography, spacing, border radius, shadows) from any public website. Generates JSON and CSS custom propertie",
+      "pushed_at": "2026-09-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Decathlon/vitamin-web",
+      "stars": 289,
+      "desc": "Decathlon Design System UI components for web applications",
+      "pushed_at": "2026-12-03",
+      "license": "Apache-2.0",
+      "archived": true
+    },
+    {
+      "full_name": "material-foundation/material-tokens",
+      "stars": 285,
+      "desc": "Material Design DSP",
+      "pushed_at": "2023-08-15",
+      "license": "Apache-2.0",
+      "archived": true
+    },
+    {
+      "full_name": "uxKero/anydesign",
+      "stars": 269,
+      "desc": "Claude skill that analyzes images, websites, and Figma files and generates a structured design.md with token system, component inventory, an",
+      "pushed_at": "2026-09-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "dembrandt/dembrandt-skills",
+      "stars": 258,
+      "desc": "Senior-level UX and design-system knowledge, packaged so your AI agent applies it automatically.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "madebymustafa/design-taste",
+      "stars": 257,
+      "desc": "24 open-source agent skills that turn taste into instructions — ten genre identities, each proven by a same-brief before/after demo",
+      "pushed_at": "2026-08-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ckryptickunal/OpenDesigner",
+      "stars": 246,
+      "desc": "A free, open-source add-on for Claude, ChatGPT, Codex and Cursor that turns a few plain answers into a design system, so everything you buil",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Shopify/polaris-tokens",
+      "stars": 246,
+      "desc": "Design tokens for Polaris, Shopify’s design system",
+      "pushed_at": "2022-01-11",
+      "license": "MIT",
+      "archived": true
+    }
+  ]
+}

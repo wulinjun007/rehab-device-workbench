@@ -1,0 +1,31 @@
+{
+  "full_name": "tremorlabs/tremor",
+  "html_url": "https://github.com/tremorlabs/tremor",
+  "description": "Copy & Paste React components to build modern web applications. ",
+  "stargazers_count": 3782,
+  "forks_count": 203,
+  "open_issues_count": 27,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2024-03-26T02:38:57Z",
+  "pushed_at": "2025-10-10T13:08:24Z",
+  "default_branch": "main",
+  "homepage": "https://tremor.so",
+  "license": "Apache-2.0",
+  "topics": [
+    "components",
+    "dashboard",
+    "radix-ui",
+    "react",
+    "tailwindcss",
+    "typescript",
+    "ui"
+  ],
+  "query": "tremorlabs/tremor",
+  "latest_release": null,
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/tremorlabs/tremor/blob/main/README.md",
+    "blob_sha": "e0acec6284119aee136f8518d8cb8004090e83f1"
+  }
+}

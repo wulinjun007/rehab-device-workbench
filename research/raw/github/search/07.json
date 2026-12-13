@@ -1,0 +1,327 @@
+{
+  "q": "rehabilitation LLM",
+  "total": 28,
+  "items": [
+    {
+      "full_name": "knowledge-ukraine/medlocalgpt",
+      "stars": 15,
+      "desc": "⚕️ Applying LLM-powered AI Agents to Support for Physical Rehabilitation & Telerehabilitation Therapists, Students, and Patients. Use EBSCO articles dataset; Embeddings; local/external LLMs (Phi-4-mini, Gemma-3-1B-it, Llama-3.2-1B-Instruct, etc.).",
+      "pushed_at": "2025-09-11T11:04:22Z",
+      "license": "BSD-3-Clause-Clear",
+      "archived": false,
+      "topics": [
+        "ai-assistant",
+        "chatbot",
+        "computational-linguistics",
+        "dialogue-systems",
+        "digital-health",
+        "embeddings"
+      ]
+    },
+    {
+      "full_name": "jessicaxtang/ExerciseLLM",
+      "stars": 8,
+      "desc": "[ARIAL@IJCAI2025] Rehabilitation Exercise Quality Assessment and Feedback Generation Using Large Language Models with Prompt Engineering",
+      "pushed_at": "2025-11-07T01:19:48Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Ltx-Leif/llm-rehab-recommendation",
+      "stars": 5,
+      "desc": "This project is an LLM-based Rehabilitation Recommendation System, developed by students from South China University of Technology (SCUT).",
+      "pushed_at": "2026-04-23T16:13:43Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "shuklabhay/tessera",
+      "stars": 4,
+      "desc": "Conversational LLM voice agent for auditory rehabilitation through adaptive listening exercises",
+      "pushed_at": "2025-08-09T02:33:13Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "rehabilitation",
+        "speech-therapy",
+        "text-to-speech",
+        "voice-agents",
+        "voice-assistant"
+      ]
+    },
+    {
+      "full_name": "advien/poar-research-assistant",
+      "stars": 4,
+      "desc": "AI research assistant for prosthetics, orthotics & rehabilitation robotics papers. RAG pipeline with streaming citations, structured summaries, terminology extraction, and paper comparison. Built with Next.js 15, Claude, pgvector. Includes observability tracing and DeepEval evaluation pipeline.",
+      "pushed_at": "2026-11-19T10:12:05Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "anthropic",
+        "assistive-robotics",
+        "biomechatronics",
+        "biomedical-engineering",
+        "claude"
+      ]
+    },
+    {
+      "full_name": "abhishek-pandey7/Spine-Guard",
+      "stars": 2,
+      "desc": "SpineIQ: An advanced AI-driven spinal rehabilitation ecosystem. Features real-time biomechanical form evaluation using Computer Vision (MediaPipe), interactive 3D MRI visualization (SpineViz), and LLM-powered clinical assistance. Built with React, FastAPI, and Supabase.",
+      "pushed_at": "2026-04-24T10:21:51Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "beadeepr/Kangjian-Atlas-LLM-Powered-Personalized-Exercise-Rehabilitation-Prescription-System",
+      "stars": 1,
+      "desc": null,
+      "pushed_at": "2026-07-01T08:08:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ShathaVarsha/Agentic-LLM-for-Neurological-Speech-Disorder-Diagnosis-Therapy-and-Voice-Restoration",
+      "stars": 1,
+      "desc": "An agentic LLM-based system for diagnosing neurological speech disorders and supporting therapy planning and voice restoration. Combines autonomous AI agents with speech and language models to assist clinicians in assessment and rehabilitation workflows.",
+      "pushed_at": "2026-07-16T05:47:35Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "agentic-ai",
+        "healthcare-ai",
+        "llm",
+        "nlp",
+        "python",
+        "speech-processing"
+      ]
+    },
+    {
+      "full_name": "PingYe616/Actioneval-Medbench",
+      "stars": 1,
+      "desc": "ActionEval-MedBench benchmarks multimodal LLMs on rehabilitation and biomechanics videos, measuring movement understanding, clinical reasoning, pathological compensation, and visual-grounding safety across 522 videos and 26 models.",
+      "pushed_at": "2026-09-16T13:35:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "celaltrk/rehab-robot-mcp",
+      "stars": 1,
+      "desc": "Instructing rehabilitation robots with language models over the Model Context Protocol. A robot-agnostic core with a deterministic safety validator between the model and the hardware, demonstrated on a Novint Falcon under ROS 2. ETH Zurich SMS Lab semester project.",
+      "pushed_at": "2026-10-12T07:40:43Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "chai3d",
+        "eth-zurich",
+        "haptics",
+        "llm",
+        "mcp",
+        "model-context-protocol"
+      ]
+    },
+    {
+      "full_name": "Biosheep227/llm_rehabilitation",
+      "stars": 0,
+      "desc": "use LLM and camera to realize rehabilitation ",
+      "pushed_at": "2025-06-03T06:25:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Mahdieh-Rafiei/icf-llm-physio-goals",
+      "stars": 0,
+      "desc": "Agentic ICF classification of physiotherapy goals using Large Language Models in inpatient rehabilitation",
+      "pushed_at": "2026-12-07T16:18:05Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "longhuying/SC-REHAB",
+      "stars": 0,
+      "desc": "safe and clinically compliant LLM-based rehabilitation decision-making",
+      "pushed_at": "2026-06-10T15:51:50Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sidnov6/Dam-Rehabilitation-Chatbot",
+      "stars": 0,
+      "desc": "AI assistant for dam condition assessment & rehabilitation planning — guides engineers through inspection, interprets damage data, recommends maintenance strategies.",
+      "pushed_at": "2026-05-24T23:35:09Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "chatbot",
+        "civil-engineering",
+        "llm",
+        "python",
+        "rag",
+        "streamlit"
+      ]
+    },
+    {
+      "full_name": "Boxxji/sophra-client-oss",
+      "stars": 0,
+      "desc": "Open-Source Edge Client for Sophra — Multi-Agent Entropy Control & Rehabilitation Framework",
+      "pushed_at": "2026-11-25T08:26:37Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-framework",
+        "ai",
+        "anti-hallucination",
+        "entropy",
+        "llm",
+        "multi-agent"
+      ]
+    },
+    {
+      "full_name": "Nazgolnvr/interactive-neuromotor-rehabilitation-case-study",
+      "stars": 0,
+      "desc": "Portfolio case study of a collaborative Unity-based neuromotor rehabilitation serious game using hand tracking, trajectory analysis, and LLM-assisted adaptation.",
+      "pushed_at": "2026-09-17T16:52:47Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "wangdushe/LLM-based-ASD-rehabilitation-system-for-personalized-training-and-cognitive-assessment.",
+      "stars": 0,
+      "desc": "本项目面向ASD儿童认知康复需求，融合大语言模型（LLM）、多模态人工智能和知识增强技术（RAG），开发智能化康复辅助系统。系统通过分析儿童训练数据、交互行为和认知表现，实现智能问答、训练任务生成、个性化方案推荐及康复效果评估，提高康复训练的智能化与个性化水平。",
+      "pushed_at": "2026-07-25T08:40:47Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zwcpu/RehabKD",
+      "stars": 0,
+      "desc": "RehabKD is a knowledge discovery framework for rehabilitation with LLM-KG-LDACX and other ML models or algorithms.",
+      "pushed_at": "2025-10-18T09:50:57Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ZhangWei-WORK/RehabKD",
+      "stars": 0,
+      "desc": "RehabKD is a knowledge discovery framework for rehabilitation with LLM-KG-LDACX engine and other models or algorithms of ML.",
+      "pushed_at": "2025-10-17T01:10:40Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nexorin9/rehabilitation-over-execution-detector",
+      "stars": 0,
+      "desc": "康复处方超次执行检测器，通过关联处方与执行记录，基于SPC控制图识别科室/治疗师的异常超次执行行为，输出Ledger式台账清单，用于医保办和医务科追回整改。纯规则引擎，无LLM幻觉风险。",
+      "pushed_at": "2026-04-15T11:45:53Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "WenhC09/AI-Blueprint-versus-Clinical-Ingenuity",
+      "stars": 0,
+      "desc": "This is the data link for the article \"AI Blueprint versus Clinical Ingenuity: A Blind, Multi-dimensional Evaluation of LLMs for Rehabilitation Planning\"",
+      "pushed_at": "2025-09-30T14:38:48Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "marcfawzi/meltdown",
+      "stars": 0,
+      "desc": "Uncensoring LLMs via Albiteration and rehabilitating via RLVR/GRPO with small post training corpus",
+      "pushed_at": "2025-08-16T16:20:38Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "abliteration",
+        "ai",
+        "grpo",
+        "llms",
+        "rlvr"
+      ]
+    },
+    {
+      "full_name": "biokineticum/kinesiology_analyzer_center",
+      "stars": 0,
+      "desc": "Offline lab suite: biomechanics PDF/CSV extraction, analytics, local RAG & LLM fine-tuning.",
+      "pushed_at": "2026-11-06T15:26:20Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "emg",
+        "force-plate",
+        "physiotherapy",
+        "rehabilitation",
+        "sports-science"
+      ]
+    },
+    {
+      "full_name": "sanjayrohith/DUO",
+      "stars": 0,
+      "desc": "Mobile rehabilitation companion robot that turns physio exercises into playful games — Expo/React Native phone as the head, FastAPI + local LLM (Ollama) as the brain, ESP32-C6 for motion. Winner, Superhuman Lab Hackathon.",
+      "pushed_at": "2026-08-12T14:53:46Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "esp32",
+        "expo",
+        "fastapi",
+        "healthtech",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "Krmzd/emg-quality-rag-agent",
+      "stars": 0,
+      "desc": "An AI agent that uses an LLM and RAG to help rehabilitation clinics and wearable tech teams with EMG data. Checks signal quality with Python and answers questions about data collection and signal quality issues with cited sources.",
+      "pushed_at": "2026-11-12T16:35:30Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yuuto-T/case-report-feedback-system",
+      "stars": 0,
+      "desc": "This repository provides an example implementation of an LLM-based feedback system for clinical case report writing.  The system connects Slack, Google Apps Script (GAS), and Dify to deliver structured feedback to novice rehabilitation staff, supporting scalable and reproducible educational use.",
+      "pushed_at": "2025-12-16T13:37:41Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "serhanayberkkilic/serhanayberkkilic-physiotherapy-evidence-qa",
+      "stars": 0,
+      "desc": "A large-scale bilingual (EN–TR) physiotherapy dataset containing 143,712 expert-curated question–answer pairs. Designed for research, academic projects, and fine-tuning LLMs on evidence-based physical therapy reasoning, clinical assessment, and rehabilitation knowledge. Licensed under CC-BY 4.0.",
+      "pushed_at": "2025-11-22T16:52:10Z",
+      "license": "CC-BY-4.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dahchengweng/VoiceMed",
+      "stars": 0,
+      "desc": "台灣本土醫療 RAG 全自動語音對話機器人系統。採用嚴謹的 MVC 與 Singleton 設計模式，整合全雙工 AEC 硬體引擎、Whisper ASR、bge-m3 向量庫與 Edge-TTS，實現具備智慧插嘴打斷（Barge-in）功能的高相容性身心復健科暖心諮詢前台。Tags/Keywords: rag, mental-health, rehabilitation, ollama, chromadb, whisper, edge-tts, pyqt6, mvc, taiwan-llm, python",
+      "pushed_at": "2026-09-22T12:45:08Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

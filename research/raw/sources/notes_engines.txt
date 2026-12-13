@@ -1,0 +1,57 @@
+## ADK transfer
+# https://github.com/google/adk-python/blob/v2.16.1/src/google/adk/tools/transfer_to_agent_tool.py  (132 行)
+   27      agent_name: str, tool_context: ToolContext
+      ...
+   48  def transfer_to_agent(
+      ...
+## ADK artifacts
+# https://github.com/google/adk-python/blob/v2.16.1/src/google/adk/artifacts/base_artifact_service.py  (266 行)
+   89    async def save_artifact(
+      ...
+  124    async def load_artifact(
+      ...
+## ADK sessions
+# https://github.com/google/adk-python/blob/v2.16.1/src/google/adk/sessions/base_session_service.py  (264 行)
+## ADK litellm
+# https://github.com/google/adk-python/blob/v2.16.1/src/google/adk/models/lite_llm.py  (5579 行)
+  552  _UPLOAD_ENDPOINT_KEYS = ("api_base", "api_key", "api_version")
+      ...
+  559      "api_key": "LITELLM_PROXY_API_KEY",
+      ...
+  583    ``https://api.openai.com/v1``, so a stray ``OPENAI_API_KEY`` in the
+      ...
+  629            "api_base", os.environ.get("OPENAI_BASE_URL", "")
+      ...
+## ADK callbacks
+ERR gh: Not Found (HTTP 404)
+## ADK cli
+# https://github.com/google/adk-python/blob/main/README.md  (237 行)
+   22    <a href="https://github.com/google/adk-web">ADK Web</a>.
+      ...
+  153  adk run path/to/my_agent
+      ...
+  156  adk web path/to/agents_dir
+      ...
+  163  [![ADK Web UI](https://raw.githubusercontent.com/google/adk-python/main/assets/adk-web-dev-ui.png)](https://youtu.be/TEjqk0eeNy8)
+      ...
+## OAI handoffs
+ERR gh: Not Found (HTTP 404)
+## OAI guardrail
+# https://github.com/openai/openai-agents-python/blob/v0.27.0/src/agents/guardrail.py  (353 行)
+   29      tripwire_triggered: bool
+      ...
+   36  class InputGuardrailResult:
+      ...
+   49  class OutputGuardrailResult:
+      ...
+## OAI sessions
+src/agents/memory/sqlite_session.py  …/src/agents/memory/sqlite_session.py
+docs/sessions/advanced_sqlite_session.md  …/docs/sessions/advanced_sqlite_session.md
+src/agents/extensions/memory/encrypt_session.py  …/src/agents/extensions/memory/encrypt_session.py
+total=42
+## OAI tracing env
+docs/tracing.md  …/docs/tracing.md
+docs/zh/tracing.md  …/docs/zh/tracing.md
+docs/ko/tracing.md  …/docs/ko/tracing.md
+docs/ja/tracing.md  …/docs/ja/tracing.md
+total=10

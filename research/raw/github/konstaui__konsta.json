@@ -1,0 +1,36 @@
+{
+  "full_name": "konstaui/konsta",
+  "html_url": "https://github.com/konstaui/konsta",
+  "description": "Mobile UI components made with Tailwind CSS",
+  "stargazers_count": 4309,
+  "forks_count": 160,
+  "open_issues_count": 11,
+  "language": "JavaScript",
+  "archived": false,
+  "created_at": "2021-01-18T19:52:48Z",
+  "pushed_at": "2026-12-02T16:49:14Z",
+  "default_branch": "master",
+  "homepage": "https://konstaui.com",
+  "license": "MIT",
+  "topics": [
+    "android",
+    "ios",
+    "material-design",
+    "mobile",
+    "react",
+    "svelte",
+    "tailwindcss",
+    "ui-components",
+    "vue"
+  ],
+  "query": "konstaui/konsta",
+  "latest_release": {
+    "tag": "v5.6.0",
+    "published_at": "2026-11-27T16:46:02Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/konstaui/konsta/blob/master/README.md",
+    "blob_sha": "f793ab481796d09e1f42e68dc0e1ccf418961512"
+  }
+}

@@ -1,0 +1,451 @@
+{
+  "q": "rehabilitation in:name,description,readme",
+  "total": 26929,
+  "items": [
+    {
+      "full_name": "hiyouga/LlamaFactory",
+      "stars": 76538,
+      "desc": "Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)",
+      "pushed_at": "2026-12-11T10:27:04Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent",
+        "ai",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "gpt"
+      ]
+    },
+    {
+      "full_name": "ai-boost/awesome-prompts",
+      "stars": 9447,
+      "desc": "Curated prompts, frameworks and papers for LLMs and agents, with an engineering bias. Prompt engineering, context engineering, agent harnesses, red teaming.",
+      "pushed_at": "2026-12-13T08:33:25Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "agents",
+        "awesome",
+        "awesome-list",
+        "chatgpt",
+        "context-engineering",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "vanshb03/Summer2027-Internships",
+      "stars": 9242,
+      "desc": "Collection of Summer, Fall, Spring 2027 tech internships!",
+      "pushed_at": "2026-12-13T09:10:34Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "fall-2025",
+        "fall-2026",
+        "github",
+        "internship",
+        "internships",
+        "job-search"
+      ]
+    },
+    {
+      "full_name": "kiloreux/awesome-robotics",
+      "stars": 7360,
+      "desc": "A list of awesome Robotics resources",
+      "pushed_at": "2024-09-22T20:24:10Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "uswds/uswds",
+      "stars": 7262,
+      "desc": "The U.S. Web Design System helps the federal government build fast, accessible, mobile-friendly websites.",
+      "pushed_at": "2026-12-11T22:02:31Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "design",
+        "design-systems",
+        "government",
+        "uswds"
+      ]
+    },
+    {
+      "full_name": "sindresorhus/awesome-scifi",
+      "stars": 5190,
+      "desc": "Sci-Fi worth consuming",
+      "pushed_at": "2025-12-22T20:07:37Z",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "books",
+        "list",
+        "movies",
+        "novels"
+      ]
+    },
+    {
+      "full_name": "AnsonZnl/RehabilitationGuide",
+      "stars": 3430,
+      "desc": "颈椎病腰突康复指南，为程序员群体提供简单可靠的康复指南。",
+      "pushed_at": "2023-12-25T02:18:56Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "markdown"
+      ]
+    },
+    {
+      "full_name": "FreedomIntelligence/OpenClaw-Medical-Skills",
+      "stars": 3142,
+      "desc": "The largest open-source medical AI skills library for OpenClaw🦞.",
+      "pushed_at": "2026-07-21T01:01:51Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "claude-code",
+        "clawhub",
+        "medical",
+        "nanoclaw",
+        "openclaw"
+      ]
+    },
+    {
+      "full_name": "DenisSergeevitch/ex-ussr-kinship-research",
+      "stars": 3066,
+      "desc": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+      "pushed_at": "2026-12-12T18:25:17Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "archives",
+        "claude-code",
+        "codex",
+        "family-history",
+        "familysearch"
+      ]
+    },
+    {
+      "full_name": "jupyter-naas/awesome-notebooks",
+      "stars": 3021,
+      "desc": "[Legacy] Data & AI Notebook templates catalog organized by tools, following the IMO (input, model, output) framework for easy usage and discovery..",
+      "pushed_at": "2024-10-21T10:10:48Z",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "hacktoberfest",
+        "hacktoberfest2023",
+        "jupyter",
+        "jupyter-notebook"
+      ]
+    },
+    {
+      "full_name": "simbody/simbody",
+      "stars": 2584,
+      "desc": "High-performance C++ multibody dynamics/physics library for simulating articulated biomechanical and mechanical systems like vehicles, robots, and the human skeleton.",
+      "pushed_at": "2026-12-12T20:22:17Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "multibody-dynamics",
+        "physics-engine",
+        "physics-simulation",
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "AI-in-Health/MedLLMsPracticalGuide",
+      "stars": 2051,
+      "desc": " [Nature Reviews Bioengineering🔥] Application of Large Language Models in Medicine.  A curated list of practical guide resources of Medical LLMs (Medical LLMs Tree, Tables, and Papers)",
+      "pushed_at": "2026-12-09T05:10:49Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-in-medicine",
+        "clinical-ai",
+        "large-language-models",
+        "medical-large-language-models",
+        "survey"
+      ]
+    },
+    {
+      "full_name": "oskardudycz/ArchitectureWeekly",
+      "stars": 1474,
+      "desc": "Architecture Weekly - links and resources to boost your knowledge and developer skills",
+      "pushed_at": "2024-07-08T10:51:19Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "architecture",
+        "newsletter",
+        "software-engineering"
+      ]
+    },
+    {
+      "full_name": "philsturgeon/awesome-earth",
+      "stars": 1429,
+      "desc": "\"What can I do about the climate crisis?\" Here are 326 things you can do.",
+      "pushed_at": "2026-01-30T16:29:43Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "carbon-emissions",
+        "carbon-footprint",
+        "carbon-reduction",
+        "climate-action"
+      ]
+    },
+    {
+      "full_name": "MyoHub/myosuite",
+      "stars": 1322,
+      "desc": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API. ",
+      "pushed_at": "2026-12-13T01:32:17Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "machine-learning",
+        "motor-control",
+        "mujoco",
+        "musculoskeletal"
+      ]
+    },
+    {
+      "full_name": "opensim-org/opensim-core",
+      "stars": 1179,
+      "desc": "SimTK OpenSim C++ libraries and command-line applications, and Java/Python wrapping.",
+      "pushed_at": "2026-12-13T06:38:54Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "biological-simulations",
+        "biomechanics",
+        "computational-biology",
+        "computational-science",
+        "engineering",
+        "musculoskeletal-models"
+      ]
+    },
+    {
+      "full_name": "modenaxe/awesome-biomechanics",
+      "stars": 1044,
+      "desc": "A curated, public list of resources for biomechanics and human motion analysis: datasets, processing tools,  software for simulation, educational videos, lectures, etc.",
+      "pushed_at": "2026-04-10T16:20:10Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bioengineering",
+        "biomechanics",
+        "computer-simulation",
+        "dataset"
+      ]
+    },
+    {
+      "full_name": "eselkin/awesome-computational-neuroscience",
+      "stars": 1019,
+      "desc": "A list of schools and researchers in computational neuroscience",
+      "pushed_at": "2024-08-02T18:19:50Z",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "computational",
+        "computational-biology",
+        "computational-linguistics",
+        "computational-neuroscience"
+      ]
+    },
+    {
+      "full_name": "huifer/WellAlly-health",
+      "stars": 979,
+      "desc": "Ally-Health is an intelligent healthcare assistant that harnesses advanced AI technology and medical expertise to transform personal health management. Through natural language interaction, it helps users record symptoms, manage medications, organize medical records, and access multidisciplinary health insights—making healthcare more intelligent, p",
+      "pushed_at": "2026-07-16T09:10:17Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "claude",
+        "claude-code",
+        "health",
+        "health-data"
+      ]
+    },
+    {
+      "full_name": "chrieke/awesome-geospatial-companies",
+      "stars": 899,
+      "desc": ":globe_with_meridians: List & Map of 800+ companies for geospatial jobs (GIS, Earth Observation, UAV, Satellite, Digital Farming, ..)",
+      "pushed_at": "2026-07-09T02:14:59Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "companies",
+        "earth-observation",
+        "farming",
+        "geospatial",
+        "gis",
+        "jobs"
+      ]
+    },
+    {
+      "full_name": "best-of-ai/best-of-ai",
+      "stars": 823,
+      "desc": "A curated list of best ai tools",
+      "pushed_at": "2026-12-13T07:18:54Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "ai-assistant",
+        "ai-chatbot",
+        "ai-engineering"
+      ]
+    },
+    {
+      "full_name": "flyingdoog/awesome-graph-explainability-papers",
+      "stars": 823,
+      "desc": "Papers about explainability of GNNs",
+      "pushed_at": "2026-11-12T12:14:26Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "deep-learning",
+        "explainability",
+        "explainable-ai",
+        "graph-mining",
+        "graph-neural-networks",
+        "machine-learning"
+      ]
+    },
+    {
+      "full_name": "mathiasmantelli/awesome-mobile-robotics",
+      "stars": 794,
+      "desc": "Useful links of different content related to AI, Computer Vision, and Robotics.",
+      "pushed_at": "2026-12-11T13:04:52Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "autonomous-robots",
+        "autonomous-systems",
+        "awesome-list",
+        "books",
+        "companies",
+        "datasets"
+      ]
+    },
+    {
+      "full_name": "eeyhsong/EEG-Conformer",
+      "stars": 777,
+      "desc": "[TNSRE 23] EEG Transformer 2.0. i. Convolutional Transformer for EEG Decoding. ii. Novel visualization - Class Activation Topography.",
+      "pushed_at": "2024-07-24T14:39:20Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "activation-map",
+        "attention",
+        "conformer",
+        "eeg",
+        "eeg-transformer",
+        "eeg-visualization"
+      ]
+    },
+    {
+      "full_name": "ryanbgriffiths/ICRA2024PaperList",
+      "stars": 589,
+      "desc": "ICRA2024 Paper List ",
+      "pushed_at": "2024-09-17T09:37:19Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "icra",
+        "icra2024",
+        "paper-list"
+      ]
+    },
+    {
+      "full_name": "PaoPaoRobot/ICRA2020-paper-list",
+      "stars": 583,
+      "desc": "ICRA2020 paperlist by paopaorobot",
+      "pushed_at": "2020-06-24T05:31:37Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "icra",
+        "icra2020",
+        "robotics",
+        "slam"
+      ]
+    },
+    {
+      "full_name": "earthians/marley",
+      "stars": 566,
+      "desc": "Open Source, Enterprise and Modern Health Information System",
+      "pushed_at": "2026-12-12T18:26:20Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "ehr",
+        "emr",
+        "erp",
+        "erpnext",
+        "health",
+        "healthcare"
+      ]
+    },
+    {
+      "full_name": "3DiVi/nuitrack-sdk",
+      "stars": 565,
+      "desc": "Nuitrack™ is a 3D tracking middleware developed by 3DiVi Inc.",
+      "pushed_at": "2026-08-09T19:06:27Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "ai",
+        "kinect",
+        "nuitrack",
+        "pose-estimation"
+      ]
+    },
+    {
+      "full_name": "jaymeh13/Keyboardgym",
+      "stars": 509,
+      "desc": "Prevent and alleviate repetitive strain injuries (RSIs) with this collection of exercise videos and ergonomic gear.",
+      "pushed_at": "2022-01-05T16:42:23Z",
+      "license": "Unlicense",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zhao62/Deep-Residual-Shrinkage-Networks",
+      "stars": 505,
+      "desc": "[Official Paper & Code] Free Author's Manuscript & implementation for DRSN: \"Deep Residual Shrinkage Networks for Fault Diagnosis\" (IEEE Transactions on Industrial Informatics, 2020).",
+      "pushed_at": "2026-12-08T03:48:25Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "attention-mechanism",
+        "deep-learning",
+        "deep-residual-shrinkage-network",
+        "fault-diagnosis",
+        "keras",
+        "phm"
+      ]
+    }
+  ]
+}

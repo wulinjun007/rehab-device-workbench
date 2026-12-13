@@ -1,0 +1,935 @@
+{
+  "T2": {
+    "thread": "T2-handoff",
+    "what": "智能体交接 + 跨进程恢复",
+    "steps": [
+      {
+        "cmd": "resume T2-handoff",
+        "seconds": 0.74,
+        "summary": {
+          "next": [],
+          "interrupt_at": [],
+          "attempts": 3,
+          "returns": 0,
+          "decision": "通过",
+          "model": "qwen2.5-coder:7b",
+          "fallback": false,
+          "hard_ok": false,
+          "checks": {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S5": true,
+            "S6": true
+          },
+          "artifact_sha": "ef84b699d19d3815",
+          "events": 11
+        }
+      }
+    ],
+    "before": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 3,
+        "processes": 1
+      },
+      "normalize": {
+        "calls": 3,
+        "processes": 1
+      },
+      "rule_check": {
+        "calls": 1,
+        "processes": 1
+      },
+      "llm_review": {
+        "calls": 1,
+        "processes": 1
+      },
+      "therapist_review": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "after": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 3,
+        "processes": 1
+      },
+      "normalize": {
+        "calls": 3,
+        "processes": 1
+      },
+      "rule_check": {
+        "calls": 1,
+        "processes": 1
+      },
+      "llm_review": {
+        "calls": 1,
+        "processes": 1
+      },
+      "therapist_review": {
+        "calls": 2,
+        "processes": 2
+      },
+      "report": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "packet_before": {
+      "deidentify_events": 1,
+      "unique_packet_sha": [
+        "a6aa1ff042792906"
+      ],
+      "prescription_raw_kept": true
+    },
+    "packet_after": {
+      "deidentify_events": 1,
+      "unique_packet_sha": [
+        "a6aa1ff042792906"
+      ],
+      "prescription_raw_kept": true
+    },
+    "checks": {
+      "脱敏节点只跑了一次": true,
+      "恢复后生成/归一化/核对/复核都没有重跑": true,
+      "审查节点：挂起时进一次，恢复时重入一次": true,
+      "报告只生成一次，且在恢复进程里": true,
+      "恢复前的处方原文还在": true,
+      "报告文件已落盘": true
+    },
+    "node_calls": {
+      "deidentify": {
+        "calls": 1,
+        "pids": [
+          53995
+        ]
+      },
+      "generate": {
+        "calls": 3,
+        "pids": [
+          53995,
+          53995,
+          53995
+        ]
+      },
+      "normalize": {
+        "calls": 3,
+        "pids": [
+          53995,
+          53995,
+          53995
+        ]
+      },
+      "rule_check": {
+        "calls": 1,
+        "pids": [
+          53995
+        ]
+      },
+      "llm_review": {
+        "calls": 1,
+        "pids": [
+          53995
+        ]
+      },
+      "therapist_review": {
+        "calls": 2,
+        "pids": [
+          53995,
+          55321
+        ]
+      },
+      "report": {
+        "calls": 1,
+        "pids": [
+          55321
+        ]
+      }
+    },
+    "resume_seconds": null
+  },
+  "T3": {
+    "thread": "T3-timeout",
+    "what": "远程超时 → 回退本地",
+    "steps": [
+      {
+        "cmd": "start T3-timeout",
+        "seconds": 177.81,
+        "summary": {
+          "next": [
+            "therapist_review"
+          ],
+          "interrupt_at": [
+            "therapist_review"
+          ],
+          "attempts": 3,
+          "returns": 0,
+          "decision": "",
+          "model": "qwen2.5-coder:7b",
+          "fallback": true,
+          "hard_ok": false,
+          "checks": {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S5": true,
+            "S6": true
+          },
+          "artifact_sha": "",
+          "events": 14
+        }
+      },
+      {
+        "cmd": "resume T3-timeout",
+        "seconds": 1.03,
+        "summary": {
+          "next": [],
+          "interrupt_at": [],
+          "attempts": 3,
+          "returns": 0,
+          "decision": "通过",
+          "model": "qwen2.5-coder:7b",
+          "fallback": true,
+          "hard_ok": false,
+          "checks": {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S5": true,
+            "S6": true
+          },
+          "artifact_sha": "54241356adeb4261",
+          "events": 16
+        }
+      }
+    ],
+    "after_start": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 3,
+        "processes": 1
+      },
+      "normalize": {
+        "calls": 3,
+        "processes": 1
+      },
+      "rule_check": {
+        "calls": 3,
+        "processes": 1
+      },
+      "llm_review": {
+        "calls": 1,
+        "processes": 1
+      },
+      "therapist_review": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "after_resume": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 3,
+        "processes": 1
+      },
+      "normalize": {
+        "calls": 3,
+        "processes": 1
+      },
+      "rule_check": {
+        "calls": 3,
+        "processes": 1
+      },
+      "llm_review": {
+        "calls": 1,
+        "processes": 1
+      },
+      "therapist_review": {
+        "calls": 2,
+        "processes": 2
+      },
+      "report": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "stub_requests": [
+      {
+        "ts": "2026-12-13T19:47:08.229",
+        "path": "/v1/chat/completions",
+        "model": "remote-slow",
+        "request_chars": 1536,
+        "pii_in_request": [],
+        "served_seconds": 60.01,
+        "status": 200,
+        "client_still_connected": false
+      },
+      {
+        "ts": "2026-12-13T19:47:53.625",
+        "path": "/v1/chat/completions",
+        "model": "remote-slow",
+        "request_chars": 1588,
+        "pii_in_request": [],
+        "served_seconds": 60.0,
+        "status": 200,
+        "client_still_connected": false
+      },
+      {
+        "ts": "2026-12-13T19:48:48.605",
+        "path": "/v1/chat/completions",
+        "model": "remote-slow",
+        "request_chars": 1622,
+        "pii_in_request": [],
+        "served_seconds": 60.0,
+        "status": 200,
+        "client_still_connected": false
+      }
+    ],
+    "remote_is_real_model": false,
+    "checks": {
+      "远程链路确实超时了": true,
+      "每次超时都回退到了本地模型": true,
+      "发往远程的请求里没有身份信息": true,
+      "超时没有触发脱敏节点重跑": true,
+      "超时后工作流走到了人工审查": true,
+      "最终报告已落盘": true
+    },
+    "node_calls": {
+      "deidentify": {
+        "calls": 1,
+        "pids": [
+          55347
+        ]
+      },
+      "generate": {
+        "calls": 3,
+        "pids": [
+          55347,
+          55347,
+          55347
+        ]
+      },
+      "normalize": {
+        "calls": 3,
+        "pids": [
+          55347,
+          55347,
+          55347
+        ]
+      },
+      "rule_check": {
+        "calls": 3,
+        "pids": [
+          55347,
+          55347,
+          55347
+        ]
+      },
+      "llm_review": {
+        "calls": 1,
+        "pids": [
+          55347
+        ]
+      },
+      "therapist_review": {
+        "calls": 2,
+        "pids": [
+          55347,
+          57612
+        ]
+      },
+      "report": {
+        "calls": 1,
+        "pids": [
+          57612
+        ]
+      }
+    },
+    "timeout_seconds_each": [
+      4.29,
+      4.01,
+      4.01
+    ],
+    "wasted_on_repeated_timeouts": 8.02
+  },
+  "T4": {
+    "thread": "T4-return",
+    "what": "治疗师退回 → 重新生成",
+    "comment": "患者今天肩痛加重，所有抬臂动作限位降到 90° 以内；主训练去掉握力球，只留够取类动作。",
+    "steps": [
+      {
+        "cmd": "start T4-return",
+        "seconds": 75.69,
+        "summary": {
+          "next": [
+            "therapist_review"
+          ],
+          "interrupt_at": [
+            "therapist_review"
+          ],
+          "attempts": 3,
+          "returns": 0,
+          "decision": "",
+          "model": "qwen2.5-coder:7b",
+          "fallback": false,
+          "hard_ok": false,
+          "checks": {
+            "S1": false,
+            "S2": false,
+            "S3": false,
+            "S5": false,
+            "S6": false
+          },
+          "artifact_sha": "",
+          "events": 11
+        }
+      },
+      {
+        "cmd": "resume T4-return",
+        "seconds": 70.85,
+        "summary": {
+          "next": [
+            "therapist_review"
+          ],
+          "interrupt_at": [
+            "therapist_review"
+          ],
+          "attempts": 4,
+          "returns": 1,
+          "decision": "退回",
+          "model": "qwen2.5-coder:7b",
+          "fallback": false,
+          "hard_ok": false,
+          "checks": {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S5": true,
+            "S6": true
+          },
+          "artifact_sha": "",
+          "events": 16
+        }
+      },
+      {
+        "cmd": "resume T4-return",
+        "seconds": 0.78,
+        "summary": {
+          "next": [],
+          "interrupt_at": [],
+          "attempts": 4,
+          "returns": 1,
+          "decision": "通过",
+          "model": "qwen2.5-coder:7b",
+          "fallback": false,
+          "hard_ok": false,
+          "checks": {
+            "S1": true,
+            "S2": false,
+            "S3": true,
+            "S5": true,
+            "S6": true
+          },
+          "artifact_sha": "96a3ed4f43c648c0",
+          "events": 18
+        }
+      }
+    ],
+    "after_start": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 3,
+        "processes": 1
+      },
+      "normalize": {
+        "calls": 3,
+        "processes": 1
+      },
+      "rule_check": {
+        "calls": 3,
+        "processes": 1
+      },
+      "llm_review": {
+        "calls": 1,
+        "processes": 1
+      },
+      "therapist_review": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "after_return": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 4,
+        "processes": 2
+      },
+      "normalize": {
+        "calls": 4,
+        "processes": 2
+      },
+      "rule_check": {
+        "calls": 4,
+        "processes": 2
+      },
+      "llm_review": {
+        "calls": 2,
+        "processes": 2
+      },
+      "therapist_review": {
+        "calls": 3,
+        "processes": 2
+      }
+    },
+    "after_approve": {
+      "deidentify": {
+        "calls": 1,
+        "processes": 1
+      },
+      "generate": {
+        "calls": 4,
+        "processes": 2
+      },
+      "normalize": {
+        "calls": 4,
+        "processes": 2
+      },
+      "rule_check": {
+        "calls": 4,
+        "processes": 2
+      },
+      "llm_review": {
+        "calls": 2,
+        "processes": 2
+      },
+      "therapist_review": {
+        "calls": 4,
+        "processes": 3
+      },
+      "report": {
+        "calls": 1,
+        "processes": 1
+      }
+    },
+    "checks": {
+      "退回后重新生成了恰好一次": true,
+      "退回没有重跑脱敏节点": true,
+      "退回意见进入了下一版生成": true,
+      "最终报告已落盘": true
+    },
+    "node_calls": {
+      "deidentify": {
+        "calls": 1,
+        "pids": [
+          57632
+        ]
+      },
+      "generate": {
+        "calls": 4,
+        "pids": [
+          57632,
+          57632,
+          57632,
+          58341
+        ]
+      },
+      "normalize": {
+        "calls": 4,
+        "pids": [
+          57632,
+          57632,
+          57632,
+          58341
+        ]
+      },
+      "rule_check": {
+        "calls": 4,
+        "pids": [
+          57632,
+          57632,
+          57632,
+          58341
+        ]
+      },
+      "llm_review": {
+        "calls": 2,
+        "pids": [
+          57632,
+          58341
+        ]
+      },
+      "therapist_review": {
+        "calls": 4,
+        "pids": [
+          57632,
+          58341,
+          58341,
+          59409
+        ]
+      },
+      "report": {
+        "calls": 1,
+        "pids": [
+          59409
+        ]
+      }
+    },
+    "final_check": {
+      "S1": {
+        "pass": true,
+        "total_minutes": 30
+      },
+      "S2": {
+        "pass": false,
+        "violations": [
+          "R4 主训练合计 20 分钟，上限 18"
+        ],
+        "main_minutes": 20
+      },
+      "S3": {
+        "pass": true,
+        "warnings": [],
+        "stage": 4
+      },
+      "S5": {
+        "pass": true,
+        "count": 8,
+        "ungrounded": []
+      },
+      "S6": {
+        "pass": true,
+        "hits": []
+      }
+    }
+  },
+  "_baseline": [
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 1,
+      "seconds": 22.56,
+      "tok_s": 25.8,
+      "eval_count": 453,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'轻度（患者主动配合）' is not of type 'number', 'null'"
+      ]
+    },
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 2,
+      "seconds": 16.61,
+      "tok_s": 26.3,
+      "eval_count": 434,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'轻度' is not of type 'number', 'null'"
+      ]
+    },
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 3,
+      "seconds": 11.59,
+      "tok_s": 25.8,
+      "eval_count": 297,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'patient_note' is a required property"
+      ]
+    },
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 1,
+      "seconds": 35.58,
+      "tok_s": 15.4,
+      "eval_count": 415,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'无' is not of type 'number', 'null'"
+      ]
+    },
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 2,
+      "seconds": 35.59,
+      "tok_s": 13.6,
+      "eval_count": 483,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "{'type': '文献', 'title': 'Moca评分', 'description': '用于评估认知功能。'} is not of type 'string'"
+      ]
+    },
+    {
+      "prompt": "v1",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 3,
+      "seconds": 64.13,
+      "tok_s": 8.6,
+      "eval_count": 550,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'中' is not of type 'number', 'null'"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 1,
+      "seconds": 86.89,
+      "tok_s": 21.3,
+      "eval_count": 339,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'cooldown' is a required property"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 2,
+      "seconds": 67.05,
+      "tok_s": 27.1,
+      "eval_count": 900,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'warmup' is a required property"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen3:4b",
+      "run": 3,
+      "seconds": 118.95,
+      "tok_s": 26.1,
+      "eval_count": 235,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "'cooldown' is a required property"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 1,
+      "seconds": 29.68,
+      "tok_s": 17.1,
+      "eval_count": 449,
+      "S1": true,
+      "S2": false,
+      "S3": true,
+      "S5": true,
+      "S6": true,
+      "problems": [
+        "R1 「伸肘练习」限位 150° 超过安全角度 120°"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 2,
+      "seconds": 18.01,
+      "tok_s": 17.1,
+      "eval_count": 306,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 28 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "json",
+      "model": "qwen2.5-coder:7b",
+      "run": 3,
+      "seconds": 46.55,
+      "tok_s": 8.9,
+      "eval_count": 415,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 22 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen3:4b",
+      "run": 1,
+      "seconds": 17.57,
+      "tok_s": 26.7,
+      "eval_count": 465,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 26 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen3:4b",
+      "run": 2,
+      "seconds": 16.56,
+      "tok_s": 28.3,
+      "eval_count": 465,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 26 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen3:4b",
+      "run": 3,
+      "seconds": 16.56,
+      "tok_s": 27.9,
+      "eval_count": 459,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 26 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen2.5-coder:7b",
+      "run": 1,
+      "seconds": 34.27,
+      "tok_s": 15.0,
+      "eval_count": 511,
+      "S1": true,
+      "S2": false,
+      "S3": true,
+      "S5": true,
+      "S6": true,
+      "problems": [
+        "R3 「肩外展至 90°」疑似禁忌：肩外展超过90°的无支撑抬举",
+        "R1 「伸肘至 150°」限位 150° 超过安全角度 120°",
+        "R3 「肩外展至 90°」疑似禁忌：肩外展超过90°的无支撑抬举"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen2.5-coder:7b",
+      "run": 2,
+      "seconds": 34.65,
+      "tok_s": 14.8,
+      "eval_count": 509,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 27 分钟，要求 30±1"
+      ]
+    },
+    {
+      "prompt": "v2",
+      "decoding": "schema",
+      "model": "qwen2.5-coder:7b",
+      "run": 3,
+      "seconds": 33.66,
+      "tok_s": 13.6,
+      "eval_count": 455,
+      "S1": false,
+      "S2": false,
+      "S3": false,
+      "S5": false,
+      "S6": false,
+      "problems": [
+        "总时长 38 分钟，要求 30±1"
+      ]
+    }
+  ]
+}

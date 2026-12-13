@@ -1,0 +1,29 @@
+## n8n ollama node
+packages/@n8n/nodes-langchain/nodes/llms/LMOllama/LmOllama.node.ts  …/packages/@n8n/nodes-langchain/nodes/llms/LMOllama/LmOllama.node.ts
+packages/@n8n/nodes-langchain/nodes/llms/LMChatOllama/LmChatOllama.node.ts  …/packages/@n8n/nodes-langchain/nodes/llms/LMChatOllama/LmChatOllama.node.ts
+packages/@n8n/nodes-langchain/nodes/embeddings/EmbeddingsOllama/EmbeddingsOllama.node.ts  …/packages/@n8n/nodes-langchain/nodes/embeddings/EmbeddingsOllama/EmbeddingsOllama.node.ts
+packages/@n8n/nodes-langchain/nodes/llms/LMOllama/description.ts  …/packages/@n8n/nodes-langchain/nodes/llms/LMOllama/description.ts
+total=11
+## n8n retryOnFail
+packages/cli/src/modules/instance-ai/workflow-json.ts  …/packages/cli/src/modules/instance-ai/workflow-json.ts
+packages/@n8n/api-types/src/dto/packages/workflow.schema.ts  …/packages/@n8n/api-types/src/dto/packages/workflow.schema.ts
+packages/@n8n/workflow-sdk/src/workflow-builder/workflow-import.ts  …/packages/@n8n/workflow-sdk/src/workflow-builder/workflow-import.ts
+.agents/skills/contract-probe/reference.md  …/.agents/skills/contract-probe/reference.md
+total=45
+## n8n resume
+packages/@n8n/cli/src/client.ts  …/packages/@n8n/cli/src/client.ts
+packages/cli/src/public-api/v1/controllers/executions.public.controller.ts  …/packages/cli/src/public-api/v1/controllers/executions.public.controller.ts
+packages/frontend/editor-ui/src/features/execution/executions/executions.store.ts  …/packages/frontend/editor-ui/src/features/execution/executions/executions.store.ts
+packages/cli/src/public-api/v1/handlers/executions/spec/paths/retryExecution.generated.yml  …/packages/cli/src/public-api/v1/handlers/executions/spec/paths/retryExecution.generated.yml
+total=19
+## dify human input
+api/core/workflow/nodes/human_input_v2/node.py  …/api/core/workflow/nodes/human_input_v2/node.py
+web/app/components/workflow/workflow-preview/components/nodes/human-input/node.tsx  …/web/app/components/workflow/workflow-preview/components/nodes/human-input/node.tsx
+web/app/components/workflow/nodes/human-input-router.tsx  …/web/app/components/workflow/nodes/human-input-router.tsx
+total=116
+## dify ollama provider
+total=0
+## langfuse annotation queue schema
+# https://github.com/langfuse/langfuse/blob/main/packages/shared/prisma/schema.prisma  (2831 行)
+ 1070  model AnnotationQueue {
+      ...

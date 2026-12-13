@@ -1,0 +1,546 @@
+{
+  "q": "exoskeleton",
+  "total": 1733,
+  "items": [
+    {
+      "full_name": "paulmillr/exoskeleton",
+      "stars": 869,
+      "desc": "Faster and leaner Backbone for your HTML5 apps",
+      "pushed_at": "2021-05-07",
+      "license": "MIT",
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "Sage-PhysicalAI/OpenHomie",
+      "stars": 631,
+      "desc": "Open-sourced code for \"HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit\".",
+      "pushed_at": "2026-09-08",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "naubiomech/OpenExo",
+      "stars": 406,
+      "desc": "Open Source Exoskeleton ",
+      "pushed_at": "2026-12-09",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ihmcrobotics/ihmc-open-robotics-software",
+      "stars": 326,
+      "desc": "Robotics software featuring legged locomotion algorithms and a momentum-based controller core with optimization. Supporting software for world-class robots incl",
+      "pushed_at": "2026-12-11",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "humanoid-robot",
+        "ihmc",
+        "java",
+        "robotics",
+        "walking",
+        "whole-body-control"
+      ]
+    },
+    {
+      "full_name": "ACETeleop/ACETeleop",
+      "stars": 137,
+      "desc": "ACE: A Cross-platform Visual-Exoskeletons for Low-Cost Dexterous Teleoperation",
+      "pushed_at": "2024-10-01",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MengyangGao/hand_exoskeleton",
+      "stars": 129,
+      "desc": "A low-cost 6DoF hand exoskeleton using linkage and tendon mechanism under ESP32.  一个低成本6自由度的手部外骨骼，用连杆驱动四指，用线驱模拟肌腱机制驱动大拇指，主控是ESP32，动力源是七个SC09总线舵机，可以承载大于20N的负载。",
+      "pushed_at": "2026-06-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "molanocortes/takto-one",
+      "stars": 92,
+      "desc": "Open-source hand exoskeleton that reads twelve finger joints with magnetic encoders and drives them through tendons. Full build (TAKTO ONE) or sensing-only (TAK",
+      "pushed_at": "2026-10-21",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "3d-printing",
+        "arduino",
+        "data-glove",
+        "digital-twin",
+        "dynamixel",
+        "embedded"
+      ]
+    },
+    {
+      "full_name": "hhz0328/ros1_exoskeleton_maxon_simulation",
+      "stars": 85,
+      "desc": "在Ubuntu20.04（×86）+ ros1-noetic环境下，实现了外骨骼机器人仿真，运动学正解，实现了外骨骼机器人的关节角度读取并发布、视觉测距、基于D435i的3d点云障碍物识别避障、仿真机器人运动轨迹的自定义规划。",
+      "pushed_at": "2024-08-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "d435i",
+        "exoskeleton",
+        "gazebo",
+        "moveit",
+        "ros-control"
+      ]
+    },
+    {
+      "full_name": "01binary/elysium-max-exoskeleton",
+      "stars": 54,
+      "desc": "Cyberpunk Elysium Max Exoskeleton replica",
+      "pushed_at": "2024-06-23",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Sage-PhysicalAI/Homie",
+      "stars": 51,
+      "desc": "This is an official implementation of \"HOMIE: Humanoid Loco-Manipulation with Isomorphic Exoskeleton Cockpit\",  including rl frameworkl, hardware system, and de",
+      "pushed_at": "2025-03-21",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AirExo/collector",
+      "stars": 50,
+      "desc": "[ICRA 2024] AirExo: Low-Cost Exoskeletons for Learning Whole-Arm Manipulation in the Wild",
+      "pushed_at": "2024-05-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "exoskeleton",
+        "teleoperation"
+      ]
+    },
+    {
+      "full_name": "Helas1999/ExoForce-Exoskeletons-for-Military-Use",
+      "stars": 47,
+      "desc": "ExoForce is an open-source project dedicated to the development and integration of exoskeleton technology for military applications.",
+      "pushed_at": "2025-02-08",
+      "license": "Unlicense",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sylvchev/dataset-ssvep-exoskeleton",
+      "stars": 46,
+      "desc": "SSVEP-based BCI recording of 12 subjects operating an upper limb exoskeleton during a shared control task. The exoskeleton is either controlled with a touchless",
+      "pushed_at": "2020-12-06",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "arm-exoskeleton",
+        "bci",
+        "dataset",
+        "exoskeleton",
+        "ssvep",
+        "stimulation"
+      ]
+    },
+    {
+      "full_name": "muxx/bitgn-ecom1-exoskeleton",
+      "stars": 46,
+      "desc": "AI agent for the BitGN Agent Challenge: E-commerce (ECOM) benchmark. Exoskeleton architecture",
+      "pushed_at": "2026-06-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Yifever20002/ToMiE",
+      "stars": 45,
+      "desc": "(ICCV2025) ToMiE: Towards Explicit Exoskeleton for the Reconstruction of Complicated 3D Human Avatars",
+      "pushed_at": "2026-01-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "3dgs",
+        "avatars"
+      ]
+    },
+    {
+      "full_name": "AirExo/AirExo-2",
+      "stars": 45,
+      "desc": "[CoRL 2025 Oral] AirExo-2: Scaling up Generalizable Robotic Imitation Learning with Low-Cost Exoskeletons",
+      "pushed_at": "2026-04-03",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "data-collection",
+        "exoskeleton",
+        "in-the-wild",
+        "robotics",
+        "teleoperation"
+      ]
+    },
+    {
+      "full_name": "newclarity/ExoWP",
+      "stars": 41,
+      "desc": "An MVC Exoskeleton for WordPress",
+      "pushed_at": "2016-04-13",
+      "license": "NOASSERTION",
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "OpenBionics/Body-Powered-Exoskeleton-Glove",
+      "stars": 40,
+      "desc": "Body-powered, Tendon-Driven, Wearable Exoskeleton Glove for Grasping Capabilities Enhancement",
+      "pushed_at": "2019-11-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "hhz0328/ros1_canopen_maxon_control",
+      "stars": 40,
+      "desc": "在Ubuntu20.04（×86）+ ros1-noetic环境下，使用了ros_control和ros_canopen功能包，完成了can通讯驱动maxon电机，实现了对下肢外骨骼机器人的ppm、pvm、csp三种模式的控制",
+      "pushed_at": "2024-06-03",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "csp",
+        "epos4",
+        "exoskeleton",
+        "maxon",
+        "ppm",
+        "pvm"
+      ]
+    },
+    {
+      "full_name": "davestasiuk/Exoskeleton2",
+      "stars": 39,
+      "desc": "",
+      "pushed_at": "2014-05-08",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "FormidableLabs/notes-react-exoskeleton",
+      "stars": 38,
+      "desc": "Notes using React + Exoskeleton",
+      "pushed_at": "2015-03-18",
+      "license": null,
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "HCI-Lab-Saarland/ExoKit",
+      "stars": 37,
+      "desc": "Code, 3d files and manual for ExoKit (CHI '25). ExoKit is an open-source toolkit rapid prototyping of interactions for arm-based exoskeleton.",
+      "pushed_at": "2025-02-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Nagi-ovo/mjlab-homierl",
+      "stars": 32,
+      "desc": "Fork of mjlab which supports unitree H1/G1 & robotiq_2f85, personal implementation of the locomotion policy training in \"HOMIE: Humanoid Loco-Manipulation with ",
+      "pushed_at": "2026-07-14",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "project-march/march",
+      "stars": 29,
+      "desc": "The main repository of the March exoskeleton 🎛️",
+      "pushed_at": "2020-12-01",
+      "license": null,
+      "archived": true,
+      "topics": [
+        "exoskeleton",
+        "project-march",
+        "robotics",
+        "ros",
+        "ros-nodes"
+      ]
+    },
+    {
+      "full_name": "ziteh/LEAP",
+      "stars": 29,
+      "desc": "Open source powered exoskeleton prototype（開源的原型動力外骨骼）",
+      "pushed_at": "2021-10-18",
+      "license": "MPL-2.0",
+      "archived": true,
+      "topics": [
+        "3d-models",
+        "c",
+        "cpp",
+        "exoskeleton",
+        "mcu",
+        "robotics"
+      ]
+    },
+    {
+      "full_name": "kpaonaut/ExoskeletonForKids",
+      "stars": 27,
+      "desc": "This project generates the motor control commands for exoskeleton.",
+      "pushed_at": "2017-12-28",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "exoskeleton",
+        "gait",
+        "gait-analysis",
+        "matplotlib",
+        "plotting",
+        "spline"
+      ]
+    },
+    {
+      "full_name": "highfidelity-worklist/worklist",
+      "stars": 27,
+      "desc": "Worklist is High Fidelity's exoskeleton for rapid software development",
+      "pushed_at": "2018-10-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "newdexterity/Hybrid-Exoskeleton-Glove",
+      "stars": 27,
+      "desc": "An Open-Source, Hybrid Exoskeleton Glove Equipped with Variable Stiffness Joints, Abduction Capabilities, and a Telescopic Extra Thumb",
+      "pushed_at": "2020-10-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DaebangStn/exo-plore",
+      "stars": 26,
+      "desc": "EXO-PLORE: Exploring Exoskeleton Control Space through Human-Aligned Simulation, ICLR 2026",
+      "pushed_at": "2026-12-05",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "inclusionAI/Universal-Manipulation-Exoskeleton",
+      "stars": 24,
+      "desc": "Universal Manipulation Exoskeleton: Learning Compliant Whole-body Policies with Real-time Torque Feedback",
+      "pushed_at": "2026-07-16",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "compliant-whole-body-manipulation",
+        "exoskeleton",
+        "haptic-torque-feedback"
+      ]
+    },
+    {
+      "full_name": "FabianFalck/de_vito",
+      "stars": 23,
+      "desc": "Kinematic control algorithms and software for 🦾  DE VITO 🦾: A dual-arm, high degree-of-freedom, lightweight, inexpensive, passive upper-limb exoskeleton for rob",
+      "pushed_at": "2019-07-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "abdallahkhairy/GP-Data_Analysis_and_ML",
+      "stars": 23,
+      "desc": "Human locomotion affects our daily living activities. Losing limbs or having neurological disorders with motor deficits could affect the quality of life. Gait a",
+      "pushed_at": "2020-03-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MoranHansir/BWS_Exoskeleton",
+      "stars": 22,
+      "desc": "This is a simulation project for a wearable body weight support exoskeleton by using combined environmen of Matlab and OpenSim.",
+      "pushed_at": "2020-06-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "RuedigerVoigt/exoskeleton",
+      "stars": 22,
+      "desc": "A Python framework to build polite, but tenacious crawlers / scrapers with a MariaDB backend",
+      "pushed_at": "2026-11-01",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "crawler",
+        "crawling-framework",
+        "database",
+        "machine-learning",
+        "mariadb",
+        "network"
+      ]
+    },
+    {
+      "full_name": "DRVEXO-Tech/exoskeleton-embedded-resources",
+      "stars": 20,
+      "desc": "驭介智能科教外骨骼嵌入式资料：用户手册、例程代码、开发软件、原理图和芯片手册",
+      "pushed_at": "2026-10-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MariaLazzaroni/HumanExoskeleton-model",
+      "stars": 19,
+      "desc": "SDF and URDF models for simulation of the human and the exoskeleton in Gazebo",
+      "pushed_at": "2017-12-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "didix21/opensim_exoskeleton",
+      "stars": 17,
+      "desc": "",
+      "pushed_at": "2017-11-03",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "q2380626203/exoskeleton-control-system3",
+      "stars": 17,
+      "desc": "ESP32外骨骼控制系统 - 基于宇树电机的外骨骼控制项目",
+      "pushed_at": "2026-03-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Democratizing-Dexterous/libgex",
+      "stars": 17,
+      "desc": "Python library to control GX11(Dexterous Hand) and EX12(Exoskeleton Glove)",
+      "pushed_at": "2025-08-30",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "joereynolds/exoskeleton.vim",
+      "stars": 17,
+      "desc": "Skeleton vim improved",
+      "pushed_at": "2019-09-18",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "NuCapybara/x2_human_mujoco",
+      "stars": 17,
+      "desc": "This project aims for lower limb exoskeleton/human interaction. Under progress ;p",
+      "pushed_at": "2024-08-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "GuillermoHra/ALICE-OpenSource-Robotic-Exoskeleton",
+      "stars": 16,
+      "desc": "",
+      "pushed_at": "2018-05-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PrithivirajManiram/Robotic-EXoskeleton-for-Arm-Rehabilitation-REXAR-",
+      "stars": 16,
+      "desc": "Rehabilitation of people afflicted with elbow joint ailments is quite challenging. Studies reveal that rehabilitation through robotic devices exhibits promising",
+      "pushed_at": "2021-11-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Muhammad-Arsalan03/Adaptive-Control-of-Lower-limb-exoskeleton-Robot",
+      "stars": 16,
+      "desc": "Developed an adaptive (Robust and passivity based ) controller for the lower limb exoskeleton device/ walk assist device to provide rehabilitation to the stroke",
+      "pushed_at": "2022-07-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Huawei-ClevelandStateUniv/Virtual-Cycling-Simulator",
+      "stars": 16,
+      "desc": "A project that create virtual cycling simulator ",
+      "pushed_at": "2019-01-24",
+      "license": "EPL-1.0",
+      "archived": false,
+      "topics": [
+        "cycling",
+        "exoskeleton",
+        "motion-analysis",
+        "optimization",
+        "pydy",
+        "sympy"
+      ]
+    },
+    {
+      "full_name": "peterhanily/maccrab",
+      "stars": 16,
+      "desc": "🦀 MacCrab — Exoskeleton for your Mac. Local-first macOS threat detection engine that monitors AI coding tools, detects malware, and protects your system.",
+      "pushed_at": "2026-11-24",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "edr",
+        "endpoint",
+        "macos",
+        "security"
+      ]
+    },
+    {
+      "full_name": "Automattic/exoskeleton",
+      "stars": 15,
+      "desc": "Simple request metering for the WordPress REST API",
+      "pushed_at": "2018-03-16",
+      "license": "GPL-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "eliotk/OpenExo",
+      "stars": 15,
+      "desc": "An open source assistive lower limb exoskeleton",
+      "pushed_at": "2012-08-02",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "liella0hu/CyBergearExoskeleton",
+      "stars": 15,
+      "desc": "CyBergearExoskeleton",
+      "pushed_at": "2025-06-22",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "chimnonvuive/ExoModel",
+      "stars": 15,
+      "desc": "Lower Limb Exoskeleton Robot for Rehabilitation",
+      "pushed_at": "2022-06-03",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

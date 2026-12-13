@@ -1,0 +1,406 @@
+{
+  "q": "topic:ui-components",
+  "total": 7719,
+  "items": [
+    {
+      "full_name": "DavidHDev/react-bits",
+      "stars": 54157,
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "ionic-team/ionic-framework",
+      "stars": 52805,
+      "desc": "A powerful cross-platform UI toolkit for building native-quality iOS, Android, and Progressive Web Apps with HTML, CSS, and JavaScript.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Semantic-Org/Semantic-UI",
+      "stars": 50981,
+      "desc": "Semantic is a UI component framework based around useful principles from natural language.",
+      "pushed_at": "2024-11-27",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "gradio-app/gradio",
+      "stars": 44297,
+      "desc": "Build and share delightful machine learning apps, all in Python. 🌟 Star to support our work!",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "vuetifyjs/vuetify",
+      "stars": 41064,
+      "desc": "🐉 Vue Component Framework",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/chakra-ui",
+      "stars": 40796,
+      "desc": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "lucide-icons/lucide",
+      "stars": 26458,
+      "desc": "Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for ",
+      "pushed_at": "2026-12-12",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "react-native-elements/react-native-elements",
+      "stars": 25875,
+      "desc": "Cross-Platform React Native UI Toolkit",
+      "pushed_at": "2026-05-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "GeekyAnts/NativeBase",
+      "stars": 20363,
+      "desc": "Mobile-first, accessible components for React Native & Web to build consistent UI across Android, iOS and Web.",
+      "pushed_at": "2026-01-31",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/primitives",
+      "stars": 19782,
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @wo",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "tusen-ai/naive-ui",
+      "stars": 18644,
+      "desc": "A Vue 3 Component Library. Fairly Complete. Theme Customizable. Uses TypeScript. Fast.",
+      "pushed_at": "2026-11-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "adobe/react-spectrum",
+      "stars": 16134,
+      "desc": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "marko-js/marko",
+      "stars": 14486,
+      "desc": "A declarative, HTML-based language that makes building web apps fun",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Tencent/QMUI_Android",
+      "stars": 14472,
+      "desc": "提高 Android UI 开发效率的 UI 库",
+      "pushed_at": "2024-11-05",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "tamagui/tamagui",
+      "stars": 14339,
+      "desc": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "assistant-ui/assistant-ui",
+      "stars": 13628,
+      "desc": "Typescript/React Library for AI Chat 💬🚀",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mdbootstrap/TW-Elements",
+      "stars": 13196,
+      "desc": "𝙃𝙪𝙜𝙚 collection of Tailwind MIT licensed (free) components, sections and templates 😎",
+      "pushed_at": "2026-03-27",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "primer/css",
+      "stars": 13068,
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "segmentio/evergreen",
+      "stars": 12428,
+      "desc": "🌲 Evergreen React UI Framework by Segment",
+      "pushed_at": "2026-06-25",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "tambo-ai/tambo",
+      "stars": 11231,
+      "desc": "Generative UI SDK for React",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "epicmaxco/vuestic-admin",
+      "stars": 10957,
+      "desc": "Vuestic Admin is an open-source, ready-to-use admin template suite designed for rapid development, easy maintenance, and high accessibility.",
+      "pushed_at": "2026-02-26",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "MudBlazor/MudBlazor",
+      "stars": 10686,
+      "desc": "Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping JavaScript to a bare minimum.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "wix/react-native-calendars",
+      "stars": 10332,
+      "desc": "React Native Calendar Components 🗓️ 📆 ",
+      "pushed_at": "2026-12-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "themesberg/flowbite",
+      "stars": 9415,
+      "desc": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "NG-ZORRO/ng-zorro-antd",
+      "stars": 9204,
+      "desc": "Angular UI Component Library based on Ant Design",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/themes",
+      "stars": 8925,
+      "desc": "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.",
+      "pushed_at": "2026-04-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mertJF/tailblocks",
+      "stars": 8872,
+      "desc": "Ready-to-use Tailwind CSS blocks.",
+      "pushed_at": "2023-01-31",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "IBAnimatable/IBAnimatable",
+      "stars": 8641,
+      "desc": "Design and prototype customized UI, interaction, navigation, transition and animation for App Store ready Apps in Interface Builder with IBA",
+      "pushed_at": "2023-02-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "primefaces/primereact",
+      "stars": 8310,
+      "desc": "The Most Complete React UI Component Library",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "MengTo/threeui",
+      "stars": 7730,
+      "desc": "Open-source ThreeUI Community catalog with live interactive components and complete Community source.",
+      "pushed_at": "2026-11-17",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "SwiftKickMobile/SwiftMessages",
+      "stars": 7549,
+      "desc": "A very flexible message bar for UIKit and SwiftUI.",
+      "pushed_at": "2026-01-26",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Tencent/QMUI_iOS",
+      "stars": 7194,
+      "desc": "QMUI iOS——致力于提高项目 UI 开发效率的解决方案",
+      "pushed_at": "2026-11-30",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "jverdi/JVFloatLabeledTextField",
+      "stars": 7126,
+      "desc": "UITextField subclass with floating labels - inspired by Matt D. Smith's design: http://dribbble.com/shots/1254439--GIF-Mobile-Form-Interacti",
+      "pushed_at": "2023-04-17",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "21st-dev/magic-mcp",
+      "stars": 6993,
+      "desc": "It's like v0, but in your Cursor / Claude Code / Windsurf: search 10,000+ React/Tailwind components, generate new UI with AI, and publish yo",
+      "pushed_at": "2026-12-09",
+      "license": "ISC",
+      "archived": false
+    },
+    {
+      "full_name": "golden-layout/golden-layout",
+      "stars": 6725,
+      "desc": "A multi window layout manager for webapps",
+      "pushed_at": "2026-09-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ChartsCSS/charts.css",
+      "stars": 6585,
+      "desc": "Open source CSS framework for data visualization.",
+      "pushed_at": "2026-04-04",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "htmlstreamofficial/preline",
+      "stars": 6563,
+      "desc": "Preline UI is an open-source set of prebuilt UI components based on the utility-first Tailwind CSS framework.",
+      "pushed_at": "2026-11-11",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "bilalgursen/liquid-glass",
+      "stars": 6488,
+      "desc": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "knadh/oat",
+      "stars": 5733,
+      "desc": "Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz.",
+      "pushed_at": "2026-11-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "jpush/aurora-imui",
+      "stars": 5681,
+      "desc": "General IM UI components. Android/iOS/RectNative ready.  通用 IM 聊天 UI 组件，已经同时支持 Android/iOS/RN。",
+      "pushed_at": "2022-12-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "serafimcloud/21st",
+      "stars": 5664,
+      "desc": "npm for design engineers: largest marketplace of shadcn/ui-based React Tailwind components, blocks and hooks",
+      "pushed_at": "2025-05-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "gluestack/gluestack-ui",
+      "stars": 5388,
+      "desc": "React & React Native Components & Patterns (copy-paste components & patterns crafted with Tailwind CSS (NativeWind))",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/zag",
+      "stars": 5312,
+      "desc": "Build your design system in React, Solid, Vue, Svelte or Vanilla. Powered by finite state machines",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "guokaigdg/animal-island-ui",
+      "stars": 5278,
+      "desc": "A Kawaii React UI component library | Vibe-coding friendly 一个可爱的 React UI 组件库 | vibecoding 友好",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/inspira-ui",
+      "stars": 5137,
+      "desc": "Build beautiful website using Vue & Nuxt.",
+      "pushed_at": "2026-11-27",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "xuexiangjys/XUI",
+      "stars": 5073,
+      "desc": "💍A simple and elegant Android native UI framework, free your hands! (一个简洁而优雅的Android原生UI框架，解放你的双手！)",
+      "pushed_at": "2025-04-23",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "appbaseio/reactivesearch",
+      "stars": 4922,
+      "desc": "Search UI components for React and Vue",
+      "pushed_at": "2026-12-05",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "ant-design/pro-components",
+      "stars": 4869,
+      "desc": "🏆 Use Ant Design like a Pro!",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "searchkit/searchkit",
+      "stars": 4867,
+      "desc": "React + Vue Search UI for Elasticsearch & Opensearch. Compatible with Algolia's Instantsearch and Autocomplete components.",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    }
+  ]
+}

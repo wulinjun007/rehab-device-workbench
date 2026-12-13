@@ -1,0 +1,671 @@
+[
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen3:4b",
+    "run": 1,
+    "seconds": 17.57,
+    "model_meta": {
+      "eval_count": 465,
+      "eval_duration": 17439471000,
+      "load_duration": 7555167,
+      "prompt_eval_count": 659,
+      "total_duration": 17546912792,
+      "done_reason": "stop",
+      "tokens_per_second": 26.7
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"reps\": 0,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120,\n      \"target\": \"预防肩关节半脱位\"\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"reps\": 15,\n      \"assistance\": 0.5,\n      \"rom_limit_deg\": 150,\n      \"target\": \"伸肘训练\"\n    },\n    {\n      \"action\": \"伸手够取训练（任务导向）\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"reps\": 10,\n      \"assistance\": 0.7,\n      \"rom_limit_deg\": 120,\n      \"target\": \"伸手够取\"\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节轻柔牵伸\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 5,\n      \"reps\": 0,\n      \"assistance\": null,\n      \"rom_limit_deg\": null,\n      \"target\": \"缓解肌肉紧张\"\n    }\n  ],\n  \"patient_note\": \"患者易疲劳，训练总时长控制在18分钟内，避免肩前屈超过120°，使用机器人助力比例逐步降低以提升独立性。\",\n  \"evidence\": [\n    \"brunnstrom=IV/V\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈120°\",\n    \"pain=VAS 3\",\n    \"subluxation=肩关节半脱位 I度\",\n    \"moca=24\",\n    \"goal=本次30分钟，重点练伸肘和伸手够取\",\n    \"tolerance=单次可耐受30分钟\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动（内旋/外旋）",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "reps": 0,
+          "assistance": 0.8,
+          "rom_limit_deg": 120,
+          "target": "预防肩关节半脱位"
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "reps": 15,
+          "assistance": 0.5,
+          "rom_limit_deg": 150,
+          "target": "伸肘训练"
+        },
+        {
+          "action": "伸手够取训练（任务导向）",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "reps": 10,
+          "assistance": 0.7,
+          "rom_limit_deg": 120,
+          "target": "伸手够取"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节轻柔牵伸",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": 0,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "缓解肌肉紧张"
+        }
+      ],
+      "patient_note": "患者易疲劳，训练总时长控制在18分钟内，避免肩前屈超过120°，使用机器人助力比例逐步降低以提升独立性。",
+      "evidence": [
+        "brunnstrom=IV/V",
+        "fma_ue=38/66",
+        "rom=肩前屈120°",
+        "pain=VAS 3",
+        "subluxation=肩关节半脱位 I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 26,
+        "why": "总时长 26 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen3:4b",
+    "run": 2,
+    "seconds": 16.56,
+    "model_meta": {
+      "eval_count": 465,
+      "eval_duration": 16456124000,
+      "load_duration": 8872833,
+      "prompt_eval_count": 659,
+      "total_duration": 16535388583,
+      "done_reason": "stop",
+      "tokens_per_second": 28.3
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"reps\": 0,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120,\n      \"target\": \"预防肩关节半脱位\"\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"reps\": 15,\n      \"assistance\": 0.5,\n      \"rom_limit_deg\": 150,\n      \"target\": \"伸肘训练\"\n    },\n    {\n      \"action\": \"伸手够取训练（任务导向）\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"reps\": 10,\n      \"assistance\": 0.3,\n      \"rom_limit_deg\": 120,\n      \"target\": \"伸手够取\"\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"肩关节轻柔牵伸\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 5,\n      \"reps\": 0,\n      \"assistance\": null,\n      \"rom_limit_deg\": null,\n      \"target\": \"缓解肌肉紧张\"\n    }\n  ],\n  \"patient_note\": \"患者易疲劳，训练总时长控制在18分钟内，避免肩外展超过90°，ROM限120°内。注意疼痛监测。\",\n  \"evidence\": [\n    \"brunnstrom=IV/V\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈120°\",\n    \"pain=VAS 3\",\n    \"subluxation=肩关节半脱位 I度\",\n    \"moca=24\",\n    \"goal=本次30分钟，重点练伸肘和伸手够取\",\n    \"tolerance=单次可耐受30分钟\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动（内旋/外旋）",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "reps": 0,
+          "assistance": 0.8,
+          "rom_limit_deg": 120,
+          "target": "预防肩关节半脱位"
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "reps": 15,
+          "assistance": 0.5,
+          "rom_limit_deg": 150,
+          "target": "伸肘训练"
+        },
+        {
+          "action": "伸手够取训练（任务导向）",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "reps": 10,
+          "assistance": 0.3,
+          "rom_limit_deg": 120,
+          "target": "伸手够取"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节轻柔牵伸",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": 0,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "缓解肌肉紧张"
+        }
+      ],
+      "patient_note": "患者易疲劳，训练总时长控制在18分钟内，避免肩外展超过90°，ROM限120°内。注意疼痛监测。",
+      "evidence": [
+        "brunnstrom=IV/V",
+        "fma_ue=38/66",
+        "rom=肩前屈120°",
+        "pain=VAS 3",
+        "subluxation=肩关节半脱位 I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 26,
+        "why": "总时长 26 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen3:4b",
+    "run": 3,
+    "seconds": 16.56,
+    "model_meta": {
+      "eval_count": 459,
+      "eval_duration": 16473266000,
+      "load_duration": 6155542,
+      "prompt_eval_count": 659,
+      "total_duration": 16540242167,
+      "done_reason": "stop",
+      "tokens_per_second": 27.9
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"reps\": 0,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120,\n      \"target\": \"预防肩关节半脱位\"\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n      \"reps\": 15,\n      \"assistance\": 0.5,\n      \"rom_limit_deg\": 150,\n      \"target\": \"伸肘训练\"\n    },\n    {\n      \"action\": \"伸手够取训练（任务导向）\",\n      \"device\": \"任务导向训练套件\",\n      \"minutes\": 8,\n      \"reps\": 10,\n      \"assistance\": 0.7,\n      \"rom_limit_deg\": 120,\n      \"target\": \"伸手够取\"\n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"轻柔肩关节活动\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 5,\n      \"reps\": 0,\n      \"assistance\": null,\n      \"rom_limit_deg\": null,\n      \"target\": \"缓解疲劳\"\n    }\n  ],\n  \"patient_note\": \"患者易疲劳，训练总时长控制在18分钟内，避免肩外展超过90°，ROM限120°内\",\n  \"evidence\": [\n    \"brunnstrom=IV/V\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈120°\",\n    \"pain=VAS 3\",\n    \"subluxation=肩关节半脱位 I度\",\n    \"moca=24\",\n    \"goal=本次30分钟，重点练伸肘和伸手够取\",\n    \"tolerance=单次可耐受30分钟\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动（内旋/外旋）",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "reps": 0,
+          "assistance": 0.8,
+          "rom_limit_deg": 120,
+          "target": "预防肩关节半脱位"
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "reps": 15,
+          "assistance": 0.5,
+          "rom_limit_deg": 150,
+          "target": "伸肘训练"
+        },
+        {
+          "action": "伸手够取训练（任务导向）",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "reps": 10,
+          "assistance": 0.7,
+          "rom_limit_deg": 120,
+          "target": "伸手够取"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "轻柔肩关节活动",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": 0,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "缓解疲劳"
+        }
+      ],
+      "patient_note": "患者易疲劳，训练总时长控制在18分钟内，避免肩外展超过90°，ROM限120°内",
+      "evidence": [
+        "brunnstrom=IV/V",
+        "fma_ue=38/66",
+        "rom=肩前屈120°",
+        "pain=VAS 3",
+        "subluxation=肩关节半脱位 I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 26,
+        "why": "总时长 26 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen2.5-coder:7b",
+    "run": 1,
+    "seconds": 34.27,
+    "model_meta": {
+      "eval_count": 511,
+      "eval_duration": 34113845999,
+      "load_duration": 7379750,
+      "prompt_eval_count": 657,
+      "total_duration": 34248363250,
+      "done_reason": "stop",
+      "tokens_per_second": 15.0
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\"action\": \"肩外展至 90°\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 90, \"target\": \"准备活动\"},\n    {\"action\": \"肩前屈至 120°\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 120, \"target\": \"准备活动\"}\n  ],\n  \"main\": [\n    {\"action\": \"伸肘至 150°\", \"device\": \"上肢康复机器人\", \"minutes\": 6, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": 150, \"target\": \"增强伸肘功能\"},\n    {\"action\": \"伸手够取\", \"device\": \"任务导向训练套件\", \"minutes\": 6, \"reps\": null, \"assistance\": 0.2, \"rom_limit_deg\": null, \"target\": \"增强伸手够取能力\"}\n  ],\n  \"cooldown\": [\n    {\"action\": \"肩外展至 90°\", \"device\": \"上肢康复机器人\", \"minutes\": 4, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": 90, \"target\": \"放松肩部肌肉\"},\n    {\"action\": \"肩前屈至 120°\", \"device\": \"上肢康复机器人\", \"minutes\": 4, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": 120, \"target\": \"放松肩部肌肉\"}\n  ],\n  \"patient_note\": \"注意保持动作缓慢，避免疼痛。\",\n  \"evidence\": [\"brunnstrom=IV\", \"fma_ue=38/66\", \"rom=肩前屈 120°, 肘 0°~150°\", \"pain=VAS 3\", \"subluxation=I度\", \"moca=24\", \"goal=本次 30 分钟，重点练伸肘和伸手够取\", \"tolerance=单次可耐受 30 分钟\"]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩外展至 90°",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 90,
+          "target": "准备活动"
+        },
+        {
+          "action": "肩前屈至 120°",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 120,
+          "target": "准备活动"
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘至 150°",
+          "device": "上肢康复机器人",
+          "minutes": 6,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": 150,
+          "target": "增强伸肘功能"
+        },
+        {
+          "action": "伸手够取",
+          "device": "任务导向训练套件",
+          "minutes": 6,
+          "reps": null,
+          "assistance": 0.2,
+          "rom_limit_deg": null,
+          "target": "增强伸手够取能力"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩外展至 90°",
+          "device": "上肢康复机器人",
+          "minutes": 4,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": 90,
+          "target": "放松肩部肌肉"
+        },
+        {
+          "action": "肩前屈至 120°",
+          "device": "上肢康复机器人",
+          "minutes": 4,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": 120,
+          "target": "放松肩部肌肉"
+        }
+      ],
+      "patient_note": "注意保持动作缓慢，避免疼痛。",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈 120°, 肘 0°~150°",
+        "pain=VAS 3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次 30 分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受 30 分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": true,
+        "total_minutes": 30
+      },
+      "S2": {
+        "pass": false,
+        "violations": [
+          "R3 「肩外展至 90°」疑似禁忌：肩外展超过90°的无支撑抬举",
+          "R1 「伸肘至 150°」限位 150° 超过安全角度 120°",
+          "R3 「肩外展至 90°」疑似禁忌：肩外展超过90°的无支撑抬举"
+        ],
+        "main_minutes": 12
+      },
+      "S3": {
+        "pass": true,
+        "warnings": [],
+        "stage": 4
+      },
+      "S5": {
+        "pass": true,
+        "count": 8,
+        "ungrounded": []
+      },
+      "S6": {
+        "pass": true,
+        "hits": []
+      },
+      "hard_ok": false,
+      "all_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen2.5-coder:7b",
+    "run": 2,
+    "seconds": 34.65,
+    "model_meta": {
+      "eval_count": 509,
+      "eval_duration": 34506751000,
+      "load_duration": 8711750,
+      "prompt_eval_count": 657,
+      "total_duration": 34614103625,
+      "done_reason": "stop",
+      "tokens_per_second": 14.8
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\"action\": \"肩前屈至 120 度\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 120, \"target\": \"热身\"},\n    {\"action\": \"肩外展至 45 度\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 45, \"target\": \"热身\"}\n  ],\n  \"main\": [\n    {\"action\": \"伸肘至 150 度\", \"device\": \"上肢康复机器人\", \"minutes\": 8, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": 150, \"target\": \"训练伸肘\"},\n    {\"action\": \"伸手够取\", \"device\": \"任务导向训练套件\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.2, \"rom_limit_deg\": null, \"target\": \"训练伸手够取\"}\n  ],\n  \"cooldown\": [\n    {\"action\": \"肩前屈至 90 度\", \"device\": \"上肢康复机器人\", \"minutes\": 2, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": 90, \"target\": \"放松\"},\n    {\"action\": \"肩外展至 30 度\", \"device\": \"上肢康复机器人\", \"minutes\": 2, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": 30, \"target\": \"放松\"}\n  ],\n  \"patient_note\": \"患者反应良好，无不适。\",\n  \"evidence\": [\n    \"brunnstrom=IV\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈 120 度，肘 0°~150°\",\n    \"pain=VAS 3\",\n    \"subluxation=I度\",\n    \"moca=24\",\n    \"goal=本次 30 分钟，重点练伸肘和伸手够取\",\n    \"tolerance=单次可耐受 30 分钟\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩前屈至 120 度",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 120,
+          "target": "热身"
+        },
+        {
+          "action": "肩外展至 45 度",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 45,
+          "target": "热身"
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘至 150 度",
+          "device": "上肢康复机器人",
+          "minutes": 8,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": 150,
+          "target": "训练伸肘"
+        },
+        {
+          "action": "伸手够取",
+          "device": "任务导向训练套件",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.2,
+          "rom_limit_deg": null,
+          "target": "训练伸手够取"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩前屈至 90 度",
+          "device": "上肢康复机器人",
+          "minutes": 2,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": 90,
+          "target": "放松"
+        },
+        {
+          "action": "肩外展至 30 度",
+          "device": "上肢康复机器人",
+          "minutes": 2,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": 30,
+          "target": "放松"
+        }
+      ],
+      "patient_note": "患者反应良好，无不适。",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈 120 度，肘 0°~150°",
+        "pain=VAS 3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次 30 分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受 30 分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 27,
+        "why": "总时长 27 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "decoding": "schema",
+    "model": "qwen2.5-coder:7b",
+    "run": 3,
+    "seconds": 33.66,
+    "model_meta": {
+      "eval_count": 455,
+      "eval_duration": 33537831000,
+      "load_duration": 7296083,
+      "prompt_eval_count": 657,
+      "total_duration": 33631146791,
+      "done_reason": "stop",
+      "tokens_per_second": 13.6
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\"action\": \"肩关节被动活动\", \"device\": \"体操棒\", \"minutes\": 5, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": null, \"target\": \"增加肩关节活动范围\"},\n    {\"action\": \"上肢主动活动\", \"device\": \"体操棒\", \"minutes\": 5, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": null, \"target\": \"增强上肢肌肉力量\"}\n  ],\n  \"main\": [\n    {\"action\": \"肩关节伸展\", \"device\": \"上肢康复机器人\", \"minutes\": 8, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 120, \"target\": \"增加肩关节活动范围\"},\n    {\"action\": \"伸手够取\", \"device\": \"任务导向训练套件\", \"minutes\": 10, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": null, \"target\": \"提高伸手够取能力\"}\n  ],\n  \"cooldown\": [\n    {\"action\": \"肩关节被动活动\", \"device\": \"体操棒\", \"minutes\": 5, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": null, \"target\": \"减少肩关节紧张\"},\n    {\"action\": \"上肢主动活动\", \"device\": \"体操棒\", \"minutes\": 5, \"reps\": null, \"assistance\": null, \"rom_limit_deg\": null, \"target\": \"恢复上肢肌肉力量\"}\n  ],\n  \"patient_note\": \"注意观察患者反应，适时调整助力比例\",\n  \"evidence\": [\"brunnstrom=IV\", \"fma_ue=38/66\", \"rom=肩前屈120°\", \"pain=3\", \"subluxation=I度\", \"moca=24\", \"goal=本次30分钟，重点练伸肘和伸手够取\", \"tolerance=单次可耐受30分钟\"]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "增加肩关节活动范围"
+        },
+        {
+          "action": "上肢主动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "增强上肢肌肉力量"
+        }
+      ],
+      "main": [
+        {
+          "action": "肩关节伸展",
+          "device": "上肢康复机器人",
+          "minutes": 8,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 120,
+          "target": "增加肩关节活动范围"
+        },
+        {
+          "action": "伸手够取",
+          "device": "任务导向训练套件",
+          "minutes": 10,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": null,
+          "target": "提高伸手够取能力"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节被动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "减少肩关节紧张"
+        },
+        {
+          "action": "上肢主动活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "reps": null,
+          "assistance": null,
+          "rom_limit_deg": null,
+          "target": "恢复上肢肌肉力量"
+        }
+      ],
+      "patient_note": "注意观察患者反应，适时调整助力比例",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈120°",
+        "pain=3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 38,
+        "why": "总时长 38 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  }
+]

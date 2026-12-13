@@ -1,0 +1,731 @@
+{
+  "q": "human interface guidelines in:name,description,readme",
+  "total": 67461,
+  "items": [
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 345772,
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ]
+    },
+    {
+      "full_name": "vinta/awesome-python",
+      "stars": 339807,
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ]
+    },
+    {
+      "full_name": "affaan-m/ECC",
+      "stars": 322095,
+      "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor ",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "anthropic",
+        "claude",
+        "claude-code",
+        "developer-tools",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "microsoft/markitdown",
+      "stars": 201334,
+      "desc": "Python tool for converting files and office documents to Markdown.",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "markdown",
+        "microsoft-office",
+        "openai"
+      ]
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "stars": 199315,
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "stars": 174641,
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163136,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ]
+    },
+    {
+      "full_name": "earendil-works/pi",
+      "stars": 126948,
+      "desc": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "addyosmani/agent-skills",
+      "stars": 124450,
+      "desc": "Production-grade engineering skills for AI coding agents.",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "skills"
+      ]
+    },
+    {
+      "full_name": "jaywcjlove/awesome-mac",
+      "stars": 120869,
+      "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "goldbergyoni/nodebestpractices",
+      "stars": 105808,
+      "desc": "✅ The Node.js best practices list (July 2026)",
+      "pushed_at": "2026-06-15",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "best-practices",
+        "es6",
+        "eslint",
+        "express",
+        "expressjs",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "stars": 99120,
+      "desc": "A collection of MCP servers.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "mcp"
+      ]
+    },
+    {
+      "full_name": "ryanmcdermott/clean-code-javascript",
+      "stars": 94669,
+      "desc": "Clean Code concepts adapted for JavaScript",
+      "pushed_at": "2024-07-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "best-practices",
+        "clean-architecture",
+        "clean-code",
+        "composition",
+        "inheritance",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "cheaper-inference/OmniRoute",
+      "stars": 93795,
+      "desc": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "a2a",
+        "ai-agents",
+        "ai-gateway",
+        "anthropic",
+        "claude",
+        "claude-code"
+      ]
+    },
+    {
+      "full_name": "MunGell/awesome-for-beginners",
+      "stars": 92389,
+      "desc": "A list of awesome beginners-friendly projects.",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "beginner-project",
+        "beginners-friendly",
+        "list"
+      ]
+    },
+    {
+      "full_name": "bregman-arie/devops-exercises",
+      "stars": 87155,
+      "desc": "Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic, Network, Virtualizat",
+      "pushed_at": "2025-12-27",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ansible",
+        "aws",
+        "azure",
+        "coding",
+        "containers",
+        "devops"
+      ]
+    },
+    {
+      "full_name": "mlabonne/llm-course",
+      "stars": 85688,
+      "desc": "Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.",
+      "pushed_at": "2026-02-05",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "course",
+        "large-language-models",
+        "llm",
+        "machine-learning",
+        "roadmap"
+      ]
+    },
+    {
+      "full_name": "Developer-Y/cs-video-courses",
+      "stars": 85167,
+      "desc": "List of Computer Science courses with video lectures.",
+      "pushed_at": "2026-12-10",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "algorithms",
+        "bioinformatics",
+        "computational-biology",
+        "computational-physics",
+        "computer-architecture",
+        "computer-science"
+      ]
+    },
+    {
+      "full_name": "sdmg15/Best-websites-a-programmer-should-visit",
+      "stars": 76097,
+      "desc": ":link: Some useful websites for programmers.",
+      "pushed_at": "2025-09-16",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "books",
+        "cs",
+        "hacktoberfest",
+        "links",
+        "programmer",
+        "sites"
+      ]
+    },
+    {
+      "full_name": "fffaraz/awesome-cpp",
+      "stars": 74906,
+      "desc": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus",
+        "cpp",
+        "cpp-library"
+      ]
+    },
+    {
+      "full_name": "vuejs/awesome-vue",
+      "stars": 73433,
+      "desc": "🎉 A curated list of awesome things related to Vue.js",
+      "pushed_at": "2026-11-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sindresorhus/awesome-nodejs",
+      "stars": 67807,
+      "desc": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "javascript",
+        "list",
+        "node",
+        "nodejs"
+      ]
+    },
+    {
+      "full_name": "bradtraversy/design-resources-for-developers",
+      "stars": 67573,
+      "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "microsoft/autogen",
+      "stars": 61997,
+      "desc": "A programming framework for agentic AI",
+      "pushed_at": "2026-11-12",
+      "license": "CC-BY-4.0",
+      "archived": true,
+      "topics": [
+        "agentic",
+        "agentic-agi",
+        "agents",
+        "ai",
+        "autogen",
+        "autogen-ecosystem"
+      ]
+    },
+    {
+      "full_name": "rust-unofficial/awesome-rust",
+      "stars": 61354,
+      "desc": "A curated list of Rust code and resources.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "rust"
+      ]
+    },
+    {
+      "full_name": "K-Dense-AI/scientific-agent-skills",
+      "stars": 60423,
+      "desc": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 1",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-scientist",
+        "bioinformatics",
+        "chemoinformatics",
+        "claude",
+        "claude-skills"
+      ]
+    },
+    {
+      "full_name": "hesreallyhim/awesome-claude-code",
+      "stars": 59950,
+      "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-code",
+        "agentic-coding",
+        "ai-workflow-optimization",
+        "ai-workflows",
+        "anthropic"
+      ]
+    },
+    {
+      "full_name": "vsouza/awesome-ios",
+      "stars": 54291,
+      "desc": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects ",
+      "pushed_at": "2026-08-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "apple-swift",
+        "arkit",
+        "awesome",
+        "ios",
+        "ios-animation",
+        "ios-libraries"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/awesome-openclaw-skills",
+      "stars": 54232,
+      "desc": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "awesome",
+        "awesome-list",
+        "awesome-lists",
+        "clawd",
+        "clawdbot"
+      ]
+    },
+    {
+      "full_name": "lllyasviel/Fooocus",
+      "stars": 54102,
+      "desc": "Focus on prompting and generating",
+      "pushed_at": "2025-12-01",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "elder-plinius/CL4R1T4S",
+      "stars": 54069,
+      "desc": "LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐",
+      "pushed_at": "2026-11-09",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "chatgpt",
+        "gemini",
+        "google",
+        "grok"
+      ]
+    },
+    {
+      "full_name": "charlax/professional-programming",
+      "stars": 51734,
+      "desc": "A collection of learning resources for curious software engineers",
+      "pushed_at": "2026-11-25",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "architecture",
+        "computer-science",
+        "concepts",
+        "documentation",
+        "engineer",
+        "learning"
+      ]
+    },
+    {
+      "full_name": "DefinitelyTyped/DefinitelyTyped",
+      "stars": 51528,
+      "desc": "The repository for high quality TypeScript type definitions.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "definition",
+        "dts",
+        "hacktoberfest",
+        "types",
+        "typescript",
+        "typescript-definitions"
+      ]
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "stars": 51421,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows"
+      ]
+    },
+    {
+      "full_name": "DovAmir/awesome-design-patterns",
+      "stars": 50098,
+      "desc": "A curated list of software and architecture related design patterns.",
+      "pushed_at": "2024-10-25",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "architecture",
+        "awesome",
+        "awesome-list",
+        "cloud-computing",
+        "design-patterns",
+        "gof-patterns"
+      ]
+    },
+    {
+      "full_name": "akullpp/awesome-java",
+      "stars": 49765,
+      "desc": "A curated list of awesome frameworks, libraries and software for the Java programming language.",
+      "pushed_at": "2026-09-23",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "nilbuild/design-patterns-for-humans",
+      "stars": 48996,
+      "desc": "An ultra-simplified explanation to design patterns",
+      "pushed_at": "2024-12-02",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "architecture",
+        "computer-science",
+        "design-patterns",
+        "engineering",
+        "principles",
+        "software-engineering"
+      ]
+    },
+    {
+      "full_name": "SimplifyJobs/Summer2027-Internships",
+      "stars": 48618,
+      "desc": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "data-science",
+        "fall-2026",
+        "github",
+        "internship",
+        "internships",
+        "interview-preparation"
+      ]
+    },
+    {
+      "full_name": "karanpratapsingh/system-design",
+      "stars": 47375,
+      "desc": "Learn how to design systems at scale and prepare for system design interviews",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "architecture",
+        "distributed-systems",
+        "engineering",
+        "interview",
+        "interview-preparation",
+        "microservices"
+      ]
+    },
+    {
+      "full_name": "langchain-ai/langgraph",
+      "stars": 46261,
+      "desc": "Build resilient agents.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agents",
+        "chatgpt",
+        "deepagents",
+        "enterprise"
+      ]
+    },
+    {
+      "full_name": "lightpanda-io/browser",
+      "stars": 43157,
+      "desc": "Lightpanda: the headless browser designed for AI and automation",
+      "pushed_at": "2026-12-13",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "browser",
+        "browser-automation",
+        "cdp",
+        "headless",
+        "lightpanda",
+        "playwright"
+      ]
+    },
+    {
+      "full_name": "patchy631/ai-engineering-hub",
+      "stars": 42377,
+      "desc": "In-depth tutorials on LLMs, RAGs and real-world AI agent applications.",
+      "pushed_at": "2026-11-01",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "llms",
+        "machine-learning",
+        "mcp",
+        "rag"
+      ]
+    },
+    {
+      "full_name": "floodsung/Deep-Learning-Papers-Reading-Roadmap",
+      "stars": 39598,
+      "desc": "Deep Learning papers reading roadmap for anyone who are eager to learn this amazing tech!",
+      "pushed_at": "2022-11-27",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "deep-learning"
+      ]
+    },
+    {
+      "full_name": "Tencent/WeKnora",
+      "stars": 39416,
+      "desc": "Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent",
+        "agentic",
+        "ai",
+        "chatbot",
+        "dsh-plugin",
+        "embeddings"
+      ]
+    },
+    {
+      "full_name": "VoltAgent/claude-code-skills",
+      "stars": 38050,
+      "desc": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "awesome-list",
+        "claude-code",
+        "claude-code-skills",
+        "claude-skills"
+      ]
+    },
+    {
+      "full_name": "open-guides/og-aws",
+      "stars": 36451,
+      "desc": "📙 Amazon Web Services — a practical guide",
+      "pushed_at": "2024-08-16",
+      "license": "CC-BY-4.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sorrycc/awesome-javascript",
+      "stars": 35032,
+      "desc": "🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.",
+      "pushed_at": "2026-12-03",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "chenfei-wu/TaskMatrix",
+      "stars": 33858,
+      "desc": "",
+      "pushed_at": "2024-01-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "OAI/OpenAPI-Specification",
+      "stars": 31356,
+      "desc": "The OpenAPI Specification Repository",
+      "pushed_at": "2026-12-10",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "apis",
+        "oas",
+        "openapi",
+        "openapi-specification",
+        "rest",
+        "webapi"
+      ]
+    },
+    {
+      "full_name": "e2b-dev/awesome-ai-agents",
+      "stars": 31314,
+      "desc": "A list of AI autonomous agents",
+      "pushed_at": "2026-12-05",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent",
+        "ai",
+        "artificial-intelligence",
+        "autogpt",
+        "autonomous-agents",
+        "awesome"
+      ]
+    }
+  ]
+}

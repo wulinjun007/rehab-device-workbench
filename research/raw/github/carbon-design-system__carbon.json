@@ -1,0 +1,32 @@
+{
+  "full_name": "carbon-design-system/carbon",
+  "html_url": "https://github.com/carbon-design-system/carbon",
+  "description": "A design system built by IBM",
+  "stargazers_count": 9691,
+  "forks_count": 2333,
+  "open_issues_count": 1170,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2017-03-13T14:23:59Z",
+  "pushed_at": "2026-12-12T14:13:44Z",
+  "default_branch": "main",
+  "homepage": "https://www.carbondesignsystem.com",
+  "license": "Apache-2.0",
+  "topics": [
+    "design-system",
+    "hacktoberfest",
+    "javascript",
+    "react",
+    "scss"
+  ],
+  "query": "carbon-design-system/carbon",
+  "latest_release": {
+    "tag": "v11.122.1",
+    "published_at": "2026-12-03T22:37:49Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/carbon-design-system/carbon/blob/main/README.md",
+    "blob_sha": "f8db2b80a8e14257ce61715822b141d81049f3ad"
+  }
+}

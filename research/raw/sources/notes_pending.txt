@@ -1,0 +1,78 @@
+## n8n LICENSE.md
+# https://github.com/n8n-io/n8n/blob/master/LICENSE.md  (88 行)
+    1  # License
+    2  
+    3  Portions of this software are licensed as follows:
+    4  
+    5  - Content of branches other than the main branch (i.e. "master") are not licensed.
+    6  - Source code files that contain ".ee." in their filename or ".ee" in their dirname are NOT licensed under
+    7    the Sustainable Use License.
+    8    To use source code files that contain ".ee." in their filename or ".ee" in their dirname you must hold a
+    9  	valid n8n Enterprise License specifically allowing you access to such source code files and as defined
+## n8n retryOnFail
+ERR gh: Not Found (HTTP 404)
+## n8n ollama node
+total=0
+## n8n sqlite
+packages/cli/src/commands/start.ts  …/packages/cli/src/commands/start.ts
+packages/cli/src/modules/instance-reporting.ee/LOCAL_VERIFICATION.md  …/packages/cli/src/modules/instance-reporting.ee/LOCAL_VERIFICATION.md
+total=2
+## n8n error workflow
+total=0
+## dify LICENSE
+# https://github.com/langgenius/dify/blob/main/LICENSE  (22 行)
+    1  # Open Source License
+    2  
+    3  Dify is licensed under a modified version of the Apache License 2.0, with the following additional conditions:
+    4  
+    5  1. Dify may be utilized commercially, including as a backend service for other applications or as an application development platform for enterprises. Should the conditions below be met, a commercial 
+    6  
+    7  a. Multi-tenant service: Unless explicitly authorized by Dify in writing, you may not use the Dify source code to operate a multi-tenant environment.
+    8      - Tenant Definition: Within the context of Dify, one tenant corresponds to one workspace. The workspace provides a separated area for each tenant's data and configurations.
+## dify local providers
+
+## dify human input
+ERR gh: API rate limit exceeded for user ID 76025403. If you reach out to GitHub Support for help, please include the request ID 1202:15C49A:1AC5CFA:1C9F80C:6B1E8BE4 and timestamp 2026-12-13 12:13:24 UTC.
+## langfuse LICENSE
+# https://github.com/langfuse/langfuse/blob/main/LICENSE  (25 行)
+    1  Copyright (c) 2023-2026 ClickHouse, Inc.
+    2  
+    3  Portions of this software are licensed as follows:
+    4  
+    5  - All content that resides under the "ee/", "web/src/ee/", "worker/src/ee/", and/or "packages/shared/src/server/ee/" directories of this repository, if these directories exist, is licensed under the l
+    6  - All third party components incorporated into the Langfuse Software are licensed under the original license provided by the owner of the applicable component.
+## langfuse annotation queue
+packages/shared/scripts/seeder/scenarios/annotation-queue.ts  …/packages/shared/scripts/seeder/scenarios/annotation-queue.ts
+packages/shared/scripts/seeder/seed-postgres.ts  …/packages/shared/scripts/seeder/seed-postgres.ts
+packages/shared/prisma/schema.prisma  …/packages/shared/prisma/schema.prisma
+total=11
+## promptfoo ollama
+# https://github.com/promptfoo/promptfoo/blob/main/README.md  (98 行)
+   54  - **Compare models** side-by-side (OpenAI, Anthropic, Azure, Bedrock, Ollama, and [more](https://www.promptfoo.dev/docs/providers/))
+      ...
+   69  <img src="https://www.promptfoo.dev/img/redteam-vulnerability-report-hero@2x.png" alt="gen ai red team" width="700">
+      ...
+   77  - **Data-driven**: Make decisions based on metrics, not gut feel
+      ...
+## dbos recover
+# https://github.com/dbos-inc/dbos-transact-py/blob/main/README.md  (299 行)
+   19  DBOS provides lightweight durable workflows built on top of Postgres.
+      ...
+   22  To get started, follow the [quickstart](https://docs.dbos.dev/quickstart) to install this open-source library and connect it to a Postgres database.
+      ...
+   29  For example, you might be building a payments service that must reliably process transactions even if servers crash mid-operation, or a long-running data pipeline that needs to resume seamlessly from checkpoints rather t
+      ...
+   32  DBOS makes it simpler: annotate your code to checkpoint it in Postgres and automatically recover from any failure.
+      ...
+   41  DBOS workflows make your program **durable** by checkpointing its state in Postgres.
+      ...
+   49  @DBOS.step()
+      ...
+   53  @DBOS.step()
+      ...
+   57  @DBOS.workflow()
+      ...
+## dbos tables
+dbos/_migration.py  …/dbos/_migration.py
+dbos/_schemas/system_database.py  …/dbos/_schemas/system_database.py
+total=2

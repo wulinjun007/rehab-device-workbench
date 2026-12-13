@@ -1,0 +1,26 @@
+{
+  "full_name": "opencap-org/opencap-core",
+  "html_url": "https://github.com/opencap-org/opencap-core",
+  "description": "Main OpenCap processing pipeline",
+  "stargazers_count": 398,
+  "forks_count": 264,
+  "open_issues_count": 54,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2022-10-04T18:44:36Z",
+  "pushed_at": "2026-12-08T19:39:41Z",
+  "default_branch": "main",
+  "homepage": null,
+  "license": "Apache-2.0",
+  "topics": [],
+  "query": "stanfordnmbl/opencap-core",
+  "latest_release": {
+    "tag": "v1.0.0",
+    "published_at": "2022-12-09T20:49:42Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/opencap-org/opencap-core/blob/main/README.md",
+    "blob_sha": "4b07c88b0a9e365719912098fd1e85f7046158b0"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "q": "serious games health",
+  "total": 13,
+  "items": [
+    {
+      "full_name": "danderfer/Comp_Sci_Sem_2",
+      "stars": 236,
+      "desc": "According to all known laws of aviation, there is no way that a bee should be able to fly. Its wings are too small to get its fat little body off the ground. Th",
+      "pushed_at": "2023-04-03",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yqmark/agreement",
+      "stars": 29,
+      "desc": "Privacy Policy introduction We understand the importance of personal information to you and will do our utmost to protect your personal information. We are comm",
+      "pushed_at": "2019-10-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "kleberandrade/serious-games-for-health",
+      "stars": 6,
+      "desc": "Serious games for health",
+      "pushed_at": "2026-11-17",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "csharp",
+        "health-education",
+        "research",
+        "serious-games",
+        "unity"
+      ]
+    },
+    {
+      "full_name": "andydaly/HeartHealthKinect",
+      "stars": 3,
+      "desc": "Home-based rehabilitation system using motion capture with Serious Games",
+      "pushed_at": "2015-05-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JoanaSthefanny/serious-games-ai-iot-screening",
+      "stars": 1,
+      "desc": "Semi-automated screening pipeline for systematic mapping studies on serious games, artificial intelligence, IoT, and health.",
+      "pushed_at": "2026-10-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "theDe-bugger/Wolf-Hacks",
+      "stars": 1,
+      "desc": "Wolf Hacks Hackathon Submission: Isolation can lead to serious issues, as the world saw in 2020, but don’t fear! With Discover Howler, astronauts can enjoy inte",
+      "pushed_at": "2021-09-28",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "briveramelo/SeriousHealth",
+      "stars": 0,
+      "desc": "Team Games for Health Serious Games rapid prototype at the University of Utah",
+      "pushed_at": "2016-10-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "samara-c/Rat_Food",
+      "stars": 0,
+      "desc": "Serious game desenvolvido como parte da disciplina Jogos Digitais (Mackenzie, 2021)",
+      "pushed_at": "2021-05-28",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "games",
+        "health",
+        "pygame"
+      ]
+    },
+    {
+      "full_name": "RezaGonabadi77/quiz-snake-mental-health",
+      "stars": 0,
+      "desc": "combining quiz and snake games for mental health serious game.",
+      "pushed_at": "2023-12-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Eduardonutric/Eduardonutric",
+      "stars": 0,
+      "desc": "Neuroscience researcher and health technology developer focused on aging, exercise, epilepsy, Alzheimer's disease, digital health, AI and serious games.",
+      "pushed_at": "2026-09-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aldairfrancaneto/Health-Education-Studio",
+      "stars": 0,
+      "desc": "Este espaço reúne os serious games e recursos educacionais digitais que venho desenvolvendo para apoiar o ensino e a aprendizagem nas Ciências da Saúde.  ",
+      "pushed_at": "2026-12-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Fiza-Syd/CardioHealth",
+      "stars": 0,
+      "desc": "The proposed project idea is concerned with the utilization of Serious Games in terms of home-based patient rehabilitation. The main goal here is to attempt to ",
+      "pushed_at": "2024-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "faridulislam/Five-Good-Reasons-Why-A-Fitness-Tracker-Will-Increase-Your-Overall-Fitness-",
+      "stars": 0,
+      "desc": "Reason 1: You Are Able To Track Your Fitness Performance Per Day!   The principal reason that a fitness tracker will improve your fitness is that you can follow",
+      "pushed_at": "2020-04-22",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

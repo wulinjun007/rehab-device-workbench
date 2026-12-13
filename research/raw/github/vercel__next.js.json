@@ -1,0 +1,39 @@
+{
+  "full_name": "vercel/next.js",
+  "html_url": "https://github.com/vercel/next.js",
+  "description": "The React Framework",
+  "stargazers_count": 144012,
+  "forks_count": 32556,
+  "open_issues_count": 4229,
+  "language": "JavaScript",
+  "archived": false,
+  "created_at": "2016-10-05T23:32:51Z",
+  "pushed_at": "2026-12-13T10:03:35Z",
+  "default_branch": "canary",
+  "homepage": "https://nextjs.org",
+  "license": "MIT",
+  "topics": [
+    "blog",
+    "browser",
+    "compiler",
+    "components",
+    "hybrid",
+    "nextjs",
+    "node",
+    "react",
+    "server-rendering",
+    "ssg",
+    "static",
+    "static-site-generator"
+  ],
+  "query": "vercel/next.js",
+  "latest_release": {
+    "tag": "v16.5.1",
+    "published_at": "2026-12-10T14:06:53Z"
+  },
+  "readme": {
+    "path": "readme.md",
+    "html_url": "https://github.com/vercel/next.js/blob/canary/readme.md",
+    "blob_sha": "5784281f81edbceb46d272ce48186e4eec9914f2"
+  }
+}

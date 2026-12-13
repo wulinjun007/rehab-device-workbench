@@ -1,0 +1,39 @@
+{
+  "full_name": "FlowiseAI/Flowise",
+  "html_url": "https://github.com/FlowiseAI/Flowise",
+  "description": "Build AI Agents, Visually",
+  "stargazers_count": 55614,
+  "forks_count": 25082,
+  "open_issues_count": 1029,
+  "language": "TypeScript",
+  "archived": true,
+  "created_at": "2023-03-31T12:23:09Z",
+  "pushed_at": "2026-08-13T12:38:19Z",
+  "default_branch": "main",
+  "homepage": "https://flowiseai.com",
+  "license": "NOASSERTION",
+  "topics": [
+    "agentic-ai",
+    "agentic-workflow",
+    "agents",
+    "artificial-intelligence",
+    "chatbot",
+    "chatgpt",
+    "javascript",
+    "langchain",
+    "large-language-models",
+    "low-code",
+    "multiagent-systems",
+    "no-code"
+  ],
+  "query": "FlowiseAI/Flowise",
+  "latest_release": {
+    "tag": "flowise@3.1.4",
+    "published_at": "2026-07-29T15:51:25Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/FlowiseAI/Flowise/blob/main/README.md",
+    "blob_sha": "7bda289a24d77ae605a40b91dad7b2ac98a6e636"
+  }
+}

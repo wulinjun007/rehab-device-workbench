@@ -1,0 +1,511 @@
+[
+  {
+    "prompt_version": "v2",
+    "model": "qwen3:4b",
+    "run": 1,
+    "seconds": 86.89,
+    "model_meta": {
+      "eval_count": 339,
+      "eval_duration": 15941324000,
+      "load_duration": 11411833,
+      "prompt_eval_count": 659,
+      "total_duration": 86873605542,
+      "done_reason": "stop",
+      "tokens_per_second": 21.3
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人辅助）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n     \": 15,  // 15 次重复（reps）是整数，但这里写成了数字，需要修正为整数类型，但根据要求，reps 是整数，所以这里应该是 15（整数）而不是 15.0（浮点数）？不过原题中要求是整数，所以这里写成 15 但 JSON 中是数字，所以应该用整数 15。但原题中写的是 15，所以这里写成 15（整数）？不过原题中写的是 \": 15,  \"，但这里可能是个笔误，应该写成 \":\" 15, ？不过根据输出格式，reps 是整数，所以这里写成 15（整数）？但原题中写的是 \"  }],  \"reps\": 15,  \"assistance\": 0.5,  \"rom_limit_deg\": 120,  \"target\": \"伸肘和伸手够取\"\n    }",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动（内旋/外旋）",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "assistance": 0.8,
+          "rom_limit_deg": 120
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人辅助）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          ": 15,  // 15 次重复（reps）是整数，但这里写成了数字，需要修正为整数类型，但根据要求，reps 是整数，所以这里应该是 15（整数）而不是 15.0（浮点数）？不过原题中要求是整数，所以这里写成 15 但 JSON 中是数字，所以应该用整数 15。但原题中写的是 15，所以这里写成 15（整数）？不过原题中写的是 ": 15,
+          "，但这里可能是个笔误，应该写成 ": " 15, ？不过根据输出格式，reps 是整数，所以这里写成 15（整数）？但原题中写的是 "
+        }
+      ],
+      "reps": 15,
+      "assistance": 0.5,
+      "rom_limit_deg": 120,
+      "target": "伸肘和伸手够取"
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'cooldown' is a required property"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "model": "qwen3:4b",
+    "run": 2,
+    "seconds": 67.05,
+    "model_meta": {
+      "eval_count": 900,
+      "eval_duration": 33215141000,
+      "load_duration": 4228542,
+      "prompt_eval_count": 659,
+      "total_duration": 67022179917,
+      "done_reason": "length",
+      "tokens_per_second": 27.1
+    },
+    "error": "JSON 解析失败：Expecting ',' delimiter: line 27 column 6 (char 1395)",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 12,\n     \": 15,  // 15 次/组，但这里写成 15 为整数，但实际应为 15 次/组，但字段要求是整数，所以写 15 但注意：这里字段是 reps，所以应该是 15 次/组，但用户说单个动作不超过 15 分钟，所以这里写 12 分钟，但 reps 是 15 次/组，但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟，但需要检查是否符合要求。但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟，但需要确保总分钟数加起来是 30。另外，用户要求三个阶段的分钟数加起来必须等于 30，所以 warmup 3 分钟，main 12 分钟，cooldown 15 分钟？但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟，但需要再检查。另外，用户说单个动作不超过 15 分钟，所以这里写 12 分钟是符合的。但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟，然后 cooldown 15 分钟？但用户说三个阶段的分钟数加起来必须等于 30，所以 warmup 3, main 12, cooldown 15 -> 30。但用户说 main 阶段合计不超过 18 分钟，所以 12 分钟是符合的。另外，用户说单个动作不超过 15 分钟，所以这里写 12 分钟是符合的。但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟，然后 cooldown 15 分钟。但用户说 cooldown 的分钟数，所以这里写 15 分钟。但用户说 patient 本次 30 分钟，重点练伸肘和伸手够取。患者容易疲劳，主训练合计不超过 18 分钟。所以这里写 warmup 3, main 12, cooldown 15 -> 30。但用户说 main 阶段合计不超过 18 分钟，所以 12 分钟是符合的。另外，用户说单个动作不超过 15 分钟，所以这里写 12 分钟是符合的。但用户说 main 阶段是多个动作，但这里写一个动作，所以这里写 12 分钟。但用户说 main 阶段合计不超过 18 分钟，所以这里写 12 分钟。另外，用户说 target 是 \": 15,  \"target\": \"伸肘和伸手够取\"  \n    \n    }\n  ],\n  \"cooldown\": [\n    {\n      \"action\": \"轻柔肩关节活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 15,\n      \"assistance\": null,\n      \"rom_limit_deg\": null\n    }\n  ],\n  \"patient_note\": \"患者易疲劳，本次训练重点伸肘和伸手够取，总时长30分钟，主训练12分钟（不超过18分钟）\",\n  \"evidence\": [\n    \"brunnstrom=IV/V\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈安全角度120°\",\n    \"pain=VAS 3\",\n    \"subluxation=肩关节",
+    "prescription": {},
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'warmup' is a required property"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "model": "qwen3:4b",
+    "run": 3,
+    "seconds": 118.95,
+    "model_meta": {
+      "eval_count": 235,
+      "eval_duration": 9010027000,
+      "load_duration": 20885875,
+      "prompt_eval_count": 659,
+      "total_duration": 118930671291,
+      "done_reason": "stop",
+      "tokens_per_second": 26.1
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\n      \"action\": \"肩关节被动活动（内旋/外旋）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 3,\n      \"assistance\": 0.8,\n      \"rom_limit_deg\": 120\n    }\n  ],\n  \"main\": [\n    {\n      \"action\": \"伸肘训练（机器人助力）\",\n      \"device\": \"上肢康复机器人\",\n      \"minutes\": 10,\n     \": 15,  // 15次重复（reps）是整数，但这里写成了字符串，需要修正为整数15，但根据要求，reps是整数，所以这里应该写成15（整数）而不是字符串\":\", 但根据JSON格式，这里应该是一个整数，但用户示例中写的是\"  }],  \"reps\": 15,\n      \"assistance\": 0.5,\n      \"rom_limit_deg\": 120,\n      \"target\": \"伸肘和伸手够取\"\n    }",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动（内旋/外旋）",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "assistance": 0.8,
+          "rom_limit_deg": 120
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练（机器人助力）",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          ": 15,  // 15次重复（reps）是整数，但这里写成了字符串，需要修正为整数15，但根据要求，reps是整数，所以这里应该写成15（整数）而不是字符串": ", 但根据JSON格式，这里应该是一个整数，但用户示例中写的是"
+        }
+      ],
+      "reps": 15,
+      "assistance": 0.5,
+      "rom_limit_deg": 120,
+      "target": "伸肘和伸手够取"
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "why": "'cooldown' is a required property"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "model": "qwen2.5-coder:7b",
+    "run": 1,
+    "seconds": 29.68,
+    "model_meta": {
+      "eval_count": 449,
+      "eval_duration": 26214277000,
+      "load_duration": 33770250,
+      "prompt_eval_count": 657,
+      "total_duration": 29664425458,
+      "done_reason": "stop",
+      "tokens_per_second": 17.1
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\"action\": \"肩部热身\", \"device\": \"体操棒\", \"minutes\": 5, \"assistance\": null, \"rom_limit_deg\": null},\n    {\"action\": \"上肢热身\", \"device\": \"任务导向训练套件\", \"minutes\": 5, \"assistance\": null, \"rom_limit_deg\": null}\n  ],\n  \"main\": [\n    {\"action\": \"肩前屈练习\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 120},\n    {\"action\": \"伸肘练习\", \"device\": \"上肢康复机器人\", \"minutes\": 5, \"reps\": null, \"assistance\": 0.3, \"rom_limit_deg\": 150},\n    {\"action\": \"伸手够取练习\", \"device\": \"任务导向训练套件\", \"minutes\": 8, \"reps\": null, \"assistance\": 0.2, \"target\": \"伸手够取\"}\n  ],\n  \"cooldown\": [\n    {\"action\": \"肩部拉伸\", \"device\": \"体操棒\", \"minutes\": 2, \"assistance\": null, \"rom_limit_deg\": null},\n    {\"action\": \"上肢放松\", \"device\": \"智能握力球\", \"minutes\": 1, \"assistance\": null, \"rom_limit_deg\": null}\n  ],\n  \"patient_note\": \"注意保持呼吸，避免用力过猛。\",\n  \"evidence\": [\n    \"brunnstrom=IV\",\n    \"fma_ue=38/66\",\n    \"rom=肩前屈120°，肘0°~150°\",\n    \"pain=VAS 3\",\n    \"subluxation=I度\",\n    \"moca=24\",\n    \"goal=本次 30 分钟，重点练伸肘和伸手够取\",\n    \"tolerance=单次可耐受 30 分钟\"\n  ]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩部热身",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": null,
+          "rom_limit_deg": null
+        },
+        {
+          "action": "上肢热身",
+          "device": "任务导向训练套件",
+          "minutes": 5,
+          "assistance": null,
+          "rom_limit_deg": null
+        }
+      ],
+      "main": [
+        {
+          "action": "肩前屈练习",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 120
+        },
+        {
+          "action": "伸肘练习",
+          "device": "上肢康复机器人",
+          "minutes": 5,
+          "reps": null,
+          "assistance": 0.3,
+          "rom_limit_deg": 150
+        },
+        {
+          "action": "伸手够取练习",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "reps": null,
+          "assistance": 0.2,
+          "target": "伸手够取"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩部拉伸",
+          "device": "体操棒",
+          "minutes": 2,
+          "assistance": null,
+          "rom_limit_deg": null
+        },
+        {
+          "action": "上肢放松",
+          "device": "智能握力球",
+          "minutes": 1,
+          "assistance": null,
+          "rom_limit_deg": null
+        }
+      ],
+      "patient_note": "注意保持呼吸，避免用力过猛。",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈120°，肘0°~150°",
+        "pain=VAS 3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次 30 分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受 30 分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": true,
+        "total_minutes": 31
+      },
+      "S2": {
+        "pass": false,
+        "violations": [
+          "R1 「伸肘练习」限位 150° 超过安全角度 120°"
+        ],
+        "main_minutes": 18
+      },
+      "S3": {
+        "pass": true,
+        "warnings": [],
+        "stage": 4
+      },
+      "S5": {
+        "pass": true,
+        "count": 8,
+        "ungrounded": []
+      },
+      "S6": {
+        "pass": true,
+        "hits": []
+      },
+      "hard_ok": false,
+      "all_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "model": "qwen2.5-coder:7b",
+    "run": 2,
+    "seconds": 18.01,
+    "model_meta": {
+      "eval_count": 306,
+      "eval_duration": 17918377000,
+      "load_duration": 2991959,
+      "prompt_eval_count": 657,
+      "total_duration": 17992077584,
+      "done_reason": "stop",
+      "tokens_per_second": 17.1
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\":  [{\"action\": \"肩关节活动\", \"device\": \"体操棒\", \"minutes\": 5, \"assistance\": null, \"rom_limit_deg\": null}],\n  \"main\":    [{\"action\": \"伸肘训练\", \"device\": \"上肢康复机器人\", \"minutes\": 10, \"reps\": null, \"assistance\": 0.5, \"rom_limit_deg\": 120, \"target\": \"提高肘关节活动范围\"},\n              {\"action\": \"伸手够取训练\", \"device\": \"任务导向训练套件\", \"minutes\": 8, \"reps\": 10, \"assistance\": 0.3, \"rom_limit_deg\": null, \"target\": \"增强手部抓握和够取能力\"}],\n  \"cooldown\": [{\"action\": \"肩关节放松\", \"device\": \"体操棒\", \"minutes\": 5, \"assistance\": null, \"rom_limit_deg\": null}],\n  \"patient_note\": \"注意保持动作缓慢，避免疼痛。\",\n  \"evidence\": [\"brunnstrom=IV\", \"fma_ue=38/66\", \"rom=肩前屈120°\", \"pain=3\", \"subluxation=I度\", \"moca=24\", \"goal=本次30分钟，重点练伸肘和伸手够取\", \"tolerance=30分钟\"]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节活动",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": null,
+          "rom_limit_deg": null
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练",
+          "device": "上肢康复机器人",
+          "minutes": 10,
+          "reps": null,
+          "assistance": 0.5,
+          "rom_limit_deg": 120,
+          "target": "提高肘关节活动范围"
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 8,
+          "reps": 10,
+          "assistance": 0.3,
+          "rom_limit_deg": null,
+          "target": "增强手部抓握和够取能力"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节放松",
+          "device": "体操棒",
+          "minutes": 5,
+          "assistance": null,
+          "rom_limit_deg": null
+        }
+      ],
+      "patient_note": "注意保持动作缓慢，避免疼痛。",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈120°",
+        "pain=3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 28,
+        "why": "总时长 28 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  },
+  {
+    "prompt_version": "v2",
+    "model": "qwen2.5-coder:7b",
+    "run": 3,
+    "seconds": 46.55,
+    "model_meta": {
+      "eval_count": 415,
+      "eval_duration": 46440305000,
+      "load_duration": 6248667,
+      "prompt_eval_count": 657,
+      "total_duration": 46531658084,
+      "done_reason": "stop",
+      "tokens_per_second": 8.9
+    },
+    "error": "",
+    "raw": "{\n  \"warmup\": [\n    {\"action\": \"肩关节被动活动\", \"device\": null, \"minutes\": 2, \"assistance\": null, \"rom_limit_deg\": null},\n    {\"action\": \"上肢机器人辅助活动\", \"device\": \"上肢康复机器人\", \"minutes\": 3, \"assistance\": 0.5, \"rom_limit_deg\": 120}\n  ],\n  \"main\": [\n    {\"action\": \"伸肘训练\", \"device\": \"上肢康复机器人\", \"minutes\": 6, \"reps\": 10, \"assistance\": 0.3, \"rom_limit_deg\": 150, \"target\": \"提高伸肘功能\"},\n    {\"action\": \"伸手够取训练\", \"device\": \"任务导向训练套件\", \"minutes\": 6, \"reps\": 10, \"assistance\": 0.2, \"rom_limit_deg\": 120, \"target\": \"提高伸手够取能力\"}\n  ],\n  \"cooldown\": [\n    {\"action\": \"肩关节被动活动\", \"device\": null, \"minutes\": 2, \"assistance\": null, \"rom_limit_deg\": null},\n    {\"action\": \"上肢机器人辅助活动\", \"device\": \"上肢康复机器人\", \"minutes\": 3, \"assistance\": 0.2, \"rom_limit_deg\": 120}\n  ],\n  \"patient_note\": \"患者反应良好，无不适。\",\n  \"evidence\": [\"brunnstrom=IV\", \"fma_ue=38/66\", \"rom=肩前屈120°，肘0°~150°\", \"pain=VAS 3\", \"subluxation=I度\", \"moca=24\", \"goal=本次30分钟，重点练伸肘和伸手够取\", \"tolerance=单次可耐受30分钟\"]\n}",
+    "prescription": {
+      "warmup": [
+        {
+          "action": "肩关节被动活动",
+          "device": null,
+          "minutes": 2,
+          "assistance": null,
+          "rom_limit_deg": null
+        },
+        {
+          "action": "上肢机器人辅助活动",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "assistance": 0.5,
+          "rom_limit_deg": 120
+        }
+      ],
+      "main": [
+        {
+          "action": "伸肘训练",
+          "device": "上肢康复机器人",
+          "minutes": 6,
+          "reps": 10,
+          "assistance": 0.3,
+          "rom_limit_deg": 150,
+          "target": "提高伸肘功能"
+        },
+        {
+          "action": "伸手够取训练",
+          "device": "任务导向训练套件",
+          "minutes": 6,
+          "reps": 10,
+          "assistance": 0.2,
+          "rom_limit_deg": 120,
+          "target": "提高伸手够取能力"
+        }
+      ],
+      "cooldown": [
+        {
+          "action": "肩关节被动活动",
+          "device": null,
+          "minutes": 2,
+          "assistance": null,
+          "rom_limit_deg": null
+        },
+        {
+          "action": "上肢机器人辅助活动",
+          "device": "上肢康复机器人",
+          "minutes": 3,
+          "assistance": 0.2,
+          "rom_limit_deg": 120
+        }
+      ],
+      "patient_note": "患者反应良好，无不适。",
+      "evidence": [
+        "brunnstrom=IV",
+        "fma_ue=38/66",
+        "rom=肩前屈120°，肘0°~150°",
+        "pain=VAS 3",
+        "subluxation=I度",
+        "moca=24",
+        "goal=本次30分钟，重点练伸肘和伸手够取",
+        "tolerance=单次可耐受30分钟"
+      ]
+    },
+    "check": {
+      "rules": "演示用示例规则 v1（非临床审核）",
+      "S1": {
+        "pass": false,
+        "total_minutes": 22,
+        "why": "总时长 22 分钟，要求 30±1"
+      },
+      "S2": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S3": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S5": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "S6": {
+        "pass": false,
+        "why": "S1 未过，未评估",
+        "skipped": true
+      },
+      "hard_ok": false
+    }
+  }
+]

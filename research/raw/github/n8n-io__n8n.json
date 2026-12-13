@@ -1,0 +1,39 @@
+{
+  "full_name": "n8n-io/n8n",
+  "html_url": "https://github.com/n8n-io/n8n",
+  "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+  "stargazers_count": 214012,
+  "forks_count": 61842,
+  "open_issues_count": 1194,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2019-06-22T09:24:21Z",
+  "pushed_at": "2026-12-13T10:01:44Z",
+  "default_branch": "master",
+  "homepage": "https://n8n.io",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "apis",
+    "automation",
+    "cli",
+    "data-flow",
+    "development",
+    "integration-framework",
+    "integrations",
+    "ipaas",
+    "low-code",
+    "low-code-platform",
+    "mcp"
+  ],
+  "query": "n8n-io/n8n",
+  "latest_release": {
+    "tag": "n8n@3.5.6",
+    "published_at": "2026-12-10T08:42:07Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/n8n-io/n8n/blob/master/README.md",
+    "blob_sha": "2d2053d58750e70ca43f946ab75a6ec5d532f87c"
+  }
+}

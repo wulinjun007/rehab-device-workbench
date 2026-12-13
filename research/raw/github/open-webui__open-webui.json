@@ -1,0 +1,39 @@
+{
+  "full_name": "open-webui/open-webui",
+  "html_url": "https://github.com/open-webui/open-webui",
+  "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+  "stargazers_count": 160945,
+  "forks_count": 23329,
+  "open_issues_count": 244,
+  "language": "Svelte",
+  "archived": false,
+  "created_at": "2023-10-06T22:08:27Z",
+  "pushed_at": "2026-12-13T10:12:06Z",
+  "default_branch": "main",
+  "homepage": "https://openwebui.com",
+  "license": "NOASSERTION",
+  "topics": [
+    "ai",
+    "llm",
+    "llm-ui",
+    "llm-webui",
+    "llms",
+    "mcp",
+    "ollama",
+    "ollama-webui",
+    "open-webui",
+    "openai",
+    "openapi",
+    "rag"
+  ],
+  "query": "open-webui/open-webui",
+  "latest_release": {
+    "tag": "v0.14.0",
+    "published_at": "2026-12-07T23:23:39Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/open-webui/open-webui/blob/main/README.md",
+    "blob_sha": "f2262f90c1de38190e3399919f162d53527a576a"
+  }
+}

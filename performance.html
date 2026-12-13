@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>性能分析</title>
+<meta name="description" content="这个站的真实运行数据：限速条件下的绘制时间、请求数、DOM 节点，样式表内联的对照实验，以及从第一性原理算出的五项能力的下限。">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="assets/styles.css?v=b7bb4c42">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 32 32&quot;&gt;&lt;rect width=&quot;32&quot; height=&quot;32&quot; rx=&quot;8&quot; fill=&quot;%231d1d1f&quot;/&gt;&lt;path d=&quot;M8 20l5-8 4 6 3-4 4 6&quot; fill=&quot;none&quot; stroke=&quot;%23fff&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/svg&gt;">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<nav class="nav" aria-label="站内导航"><div class="wrap nav__in"><a class="nav__brand" href="index.html">康复器械 × AI 工作流</a><a class="link" href="index.html">首页</a><a class="link" href="workflows.html">20 个工作流</a><a class="link" href="trials.html">实测记录</a><a class="link" href="strategy.html">需求与分层</a><a class="link" href="risks.html">风险与思维模型</a><a class="link" href="performance.html" aria-current="page">性能分析</a><a class="link" href="design.html">设计依据</a></div></nav>
+<main id="main">
+
+<header class="hero"><div class="wrap">
+<h1 style="font-size:clamp(36px,5.4vw,64px)">性能分析</h1>
+<p class="lead">题目是：不加资源，把这个系统的某项能力提升 100 倍。先量，再算每一项的物理下限，最后看哪一项真的有 100 倍的空间。页面代码没有改，实验只在一个副本上做。</p>
+<p class="hero__meta"><span>测量于 2026-12-13</span><span>1.6 Mbps 下行，150 ms 往返，每秒 150 个新连接</span><span>4 倍降速</span></p>
+</div></header>
+
+<section class="section"><div class="wrap">
+<h2>先量：现在是什么水平</h2>
+<p class="lead" style="margin-bottom:24px">本机 Chrome 无头模式，从本地静态服务载入，每个数字都来自浏览器的计时接口。</p>
+<div class="tbl-wrap"><table class="tbl tbl--compact"><thead><tr><th>页面</th><th class="num">HTML</th><th class="num">请求数</th><th class="num">DOM 节点</th><th class="num">首字节</th><th class="num">首次内容绘制</th><th class="num">最大内容绘制</th><th class="num">布局偏移</th><th class="num">长任务（毫秒）</th></tr></thead><tbody><tr><td>首页</td><td class='num'>26 KB</td><td class='num'>4</td><td class='num'>306</td><td class='num'>151 ms</td><td class='num'>804 ms</td><td class='num'>804 ms</td><td class='num'>0</td><td class='num'>52</td></tr><tr><td>20 个工作流</td><td class='num'>106 KB</td><td class='num'>3</td><td class='num'>2,333</td><td class='num'>151 ms</td><td class='num'>732 ms</td><td class='num'>732 ms</td><td class='num'>0</td><td class='num'>无</td></tr><tr><td>实测记录</td><td class='num'>32 KB</td><td class='num'>3</td><td class='num'>810</td><td class='num'>151 ms</td><td class='num'>636 ms</td><td class='num'>636 ms</td><td class='num'>0</td><td class='num'>无</td></tr><tr><td>需求与分层</td><td class='num'>15 KB</td><td class='num'>3</td><td class='num'>241</td><td class='num'>153 ms</td><td class='num'>656 ms</td><td class='num'>656 ms</td><td class='num'>0</td><td class='num'>无</td></tr><tr><td>风险与思维模型</td><td class='num'>18 KB</td><td class='num'>3</td><td class='num'>394</td><td class='num'>151 ms</td><td class='num'>660 ms</td><td class='num'>660 ms</td><td class='num'>0</td><td class='num'>无</td></tr></tbody></table></div>
+<p class="small muted" style="margin-top:16px;max-width:70ch">读法：首字节那一列的 150 毫秒是模拟出来的网络往返。最大内容绘制和首次内容绘制一样，因为页面上最大的元素是标题文字。布局偏移全是 0，没有东西在加载过程中跳位置。</p>
+</div></section>
+
+<section class="section section--alt"><div class="wrap">
+<h2>再算：五项能力各自的下限</h2>
+<p class="lead" style="margin-bottom:24px">这个系统做的事只有一件：把经过验证的结论送到读者眼前，并且让人能复核。拆成五项可以度量的能力。</p>
+<div class="tbl-wrap"><table class="tbl"><thead><tr><th>能力</th><th>现在</th><th>下限</th><th class="num">最多能提几倍</th><th>说明</th></tr></thead><tbody><tr><td><strong>第一条有用内容到达读者眼前</strong></td><td>808 毫秒</td><td>约 250 毫秒，一个网络往返加渲染</td><td class='num'>3 倍</td><td class='small'>做不到 100 倍。剩下的差距是物理定律：内容再小，也得等一个往返。</td></tr><tr><td><strong>读者定位到自己要的那一条结论</strong></td><td>没量过，估计一两分钟</td><td>约 1 秒</td><td class='num'>大约 100 倍</td><td class='small'>唯一有 100 倍空间的地方。办法是一个页面内的索引，输入两三个字就跳过去。</td></tr><tr><td><strong>数据的新鲜度</strong></td><td>手动，做完了就不更新</td><td>每小时</td><td class='num'>看怎么算</td><td class='small'>星数、版本每天在变。一个定时任务就能把「永不更新」变成「每小时更新」。</td></tr><tr><td><strong>单次访问的成本与并发</strong></td><td>接近零，静态文件走内容分发</td><td>零</td><td class='num'>没有空间</td><td class='small'>已经在下限上。</td></tr><tr><td><strong>产出一条经过验证的结论</strong></td><td>首次约一个半小时</td><td>由人的判断决定</td><td class='num'>首次没有空间</td><td class='small'>首次研究的时间花在判断上，压不动。重跑一遍只要几分钟，这一段已经是自动的。</td></tr></tbody></table></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<h2>对照实验：把样式表内联进页面</h2>
+<p class="lead" style="margin-bottom:24px">基线是现在的版本：浏览器先取 HTML，再取样式表，渲染要等两个往返。副本把样式表直接写进每个页面，省掉一次请求。两边各跑三次，取中位数。</p>
+<div class="tbl-wrap"><table class="tbl tbl--compact"><thead><tr><th>页面</th><th>三次的最大内容绘制</th><th class="num">中位数</th><th class="num">请求数</th><th class="num">HTML 大小</th></tr></thead><tbody>
+<tr><td>首页，现在</td><td class='num'>800, 824, 808 ms</td><td class='num'><strong>808 ms</strong></td><td class='num'>4</td><td class='num'>26 KB</td></tr>
+<tr><td>首页，内联样式</td><td class='num'>400, 384, 352 ms</td><td class='num'><strong>384 ms</strong></td><td class='num'>3</td><td class='num'>51 KB</td></tr>
+<tr><td>20 个工作流，现在</td><td class='num'>748, 708, 724 ms</td><td class='num'><strong>724 ms</strong></td><td class='num'>3</td><td class='num'>106 KB</td></tr>
+<tr><td>20 个工作流，内联样式</td><td class='num'>520, 384, 392 ms</td><td class='num'><strong>392 ms</strong></td><td class='num'>2</td><td class='num'>131 KB</td></tr>
+</tbody></table></div>
+<div class="split" style="margin-top:32px">
+<div class="stack"><h3>看到了什么</h3><p>首页快了 52%，20 个工作流那一页快了 46%。省下的时间比一个往返多，因为样式表不到，后面的解析和渲染都排在后面等。</p>
+<p>代价是每个页面的 HTML 多了 25 KB 左右，而且换页时样式表不再走缓存。GitHub Pages 会做压缩，实际传输量小得多，这一点没有在线上量。</p></div>
+<div class="stack"><h3>它说明了什么</h3><p>一次改动就拿到了两倍多，说明基线离下限并不远。内联之后的 384 毫秒里，150 毫秒是往返，剩下的主要是四倍降速下的解析和渲染。从这里到下限，最多再提 1.5 倍。</p>
+<p class="muted">所以「加载快 100 倍」这个目标，在物理上不成立。把它换成「找到要找的东西快 100 倍」，才成立。</p></div>
+</div>
+</div></section>
+
+<section class="section section--dark"><div class="wrap">
+<h2>哪些工作其实可以不做</h2>
+<div class="split" style="margin-top:32px">
+<div class="stack"><h3>流程里</h3><p>27 组关键词扫描：前十组之后的产出接近零。</p><p>第 8 名以后的 13 个项目，每个都写了同样长的条目。它们的信息量撑不起这个长度。</p><p>对话和网站各讲了一遍同样的内容。</p></div>
+<div class="stack"><h3>页面上</h3><p>每个项目 13 个字段里有 5 个写着「没核到」。默认应该折叠，想看的人再展开。</p><p>20 个项目的小节里嵌着 20 张机制图，是 DOM 节点数的主要来源（2333 个）。改成进入视口再画，首屏能少一部分工作。</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap wrap--narrow">
+<h2>方案：三件事，各配一个验证办法</h2>
+<ol class="stack-l" style="margin-top:28px">
+<li><p><strong>样式表内联。</strong>收益：首页的最大内容绘制从 808 毫秒降到约 384 毫秒。验证：部署后在线上用同一个脚本再量一次，三次取中位数，看是否低于 450 毫秒。</p></li>
+<li><p><strong>页面内索引。</strong>收益：定位一条结论从一两分钟降到一秒左右，这是唯一称得上 100 倍的一项。做法是把 20 个项目、20 条风险、每一条结论的标题做成一份很小的索引文件，按键盘快捷键弹出，输入即筛。验证：找五个没看过这个站的人，各提三个问题（比如「LiteLLM 的回退配置项叫什么」），记录从打开页面到看到答案的时间，和现在对比。</p></li>
+<li><p><strong>定时刷新。</strong>收益：星数、版本、许可从「做完就不变」变成每天更新一次，失效的链接当天就能发现。做法是用仓库的抓取脚本加一个定时任务，差异超过阈值才重新生成页面。验证：连续跑七天，看每天的差异日志和页面是否仍然可构建。</p></li>
+</ol>
+<h3 style="margin-top:48px">不建议做的</h3>
+<ul class="stack" style="margin-top:14px">
+<li><p><strong>换成前端框架。</strong>多出来的运行时只会增加字节和请求数，而现在瓶颈是往返次数。</p></li>
+<li><p><strong>加离线缓存。</strong>多一套要维护的版本逻辑，换来的是第二次访问快一点。静态页面本身已经被浏览器缓存。</p></li>
+<li><p><strong>把 20 个工作流那一页拆成 20 个子页。</strong>节点数多一点不影响绘制，拆了反而要多点很多次。</p></li>
+</ul>
+<p class="small muted" style="margin-top:24px">复现：仓库里的 <code>research/measure.cjs</code> 量页面，实验副本是把样式表写进 HTML 之后放到另一个目录再量一遍。两份原始数据在 <code>research/raw/perf_local.json</code> 和 <code>perf_experiment.json</code>。</p>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><p class="foot__t">这份手册</p><p class="small">2026 年 12 月 13 日做的一次调查。GitHub 星数、版本、许可都查于当天；实测在这台 Mac 上完成，原始日志随仓库公开。</p></div>
+<div><p class="foot__t">页面</p><ul><li><a href="workflows.html">20 个工作流</a></li><li><a href="trials.html">实测记录</a></li><li><a href="strategy.html">需求与分层</a></li><li><a href="risks.html">风险与思维模型</a></li><li><a href="performance.html">性能分析</a></li><li><a href="design.html">设计依据</a></li></ul></div>
+<div><p class="foot__t">源码与证据</p><ul><li><a href="https://github.com/wulinjun007/rehab-device-workbench">GitHub 仓库</a></li><li><a href="https://github.com/wulinjun007/rehab-device-workbench/tree/main/research">抓取脚本与原始数据</a></li><li><a href="https://github.com/wulinjun007/rehab-device-workbench/tree/main/research/trials">实测代码</a></li></ul></div>
+</div>
+<p class="legal small">手册里的病例是编的，安全规则是演示用的示例规则，没有经过临床审核。文中的「治疗师」由操作者扮演。真实使用前，规则表必须由执业治疗师逐条确认。星数只作同分时的参考。</p>
+</div></footer>
+
+<script src="assets/app.js?v=d5e45ac1"></script>
+</body>
+</html>

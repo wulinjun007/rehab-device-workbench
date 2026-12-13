@@ -1,0 +1,328 @@
+{
+  "q": " Rehabilitation in:name",
+  "total": 1880,
+  "items": [
+    {
+      "full_name": "AnsonZnl/RehabilitationGuide",
+      "stars": 3430,
+      "desc": "颈椎病腰突康复指南，为程序员群体提供简单可靠的康复指南。",
+      "pushed_at": "2023-12-25T02:18:56Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "markdown"
+      ]
+    },
+    {
+      "full_name": "avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+      "stars": 75,
+      "desc": "A framework for quality assessment of exercises in physical rehabilitation based on skeletal joint displacements collected with a motion capture system.",
+      "pushed_at": "2023-12-20T16:00:35Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "deep-neural-networks",
+        "movement-modeling",
+        "physical-rehabilitation",
+        "spatio-temporal-models"
+      ]
+    },
+    {
+      "full_name": "PrithivirajManiram/Robotic-EXoskeleton-for-Arm-Rehabilitation-REXAR-",
+      "stars": 16,
+      "desc": "Rehabilitation of people afflicted with elbow joint ailments is quite challenging. Studies reveal that rehabilitation through robotic devices exhibits promising results, in particular exoskeleton robots. In this work, 1 degree of freedom active upper-limb exoskeleton robot with artificial intelligence aided myoelectric control system has been developed for elbow joint rehabilitation. The raw surface electromyogram (sEMG) signals from seventeen different subjects for five different elbow joint angles were acquired using the Myo armband. Time-domain statistical features such as waveform length, root mean square, variance, and a number of zero crossings were extracted and the most advantageous feature was investigated for Artificial Neural Network (ANN) – a backpropagation neural network with Levenberg-Marquardt training algorithm and Support Vector Machine (SVM) – with Gaussian kernel. The results show that waveform length consumes the least amount of computation time. With waveform length as an input feature, ANN and SVM exhibited an average overall classification accuracy of 91.33% and 91.03% respectively. Moreover, SVM consumed 36% more time than ANN or classification.",
+      "pushed_at": "2021-11-25T18:42:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Joy9Lee/Rehabilitation",
+      "stars": 9,
+      "desc": "The analysis program for sEMG and motion trajectory data of up limb",
+      "pushed_at": "2016-03-25T12:57:50Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "EyalMaoz/Pinch_Rehabilitation_VR_Personalized_Treatment",
+      "stars": 9,
+      "desc": "VR Application for personalized pinch rehabilitation, Final project in Software Engineering B.Sc.",
+      "pushed_at": "2022-12-10T18:22:33Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "exercises",
+        "oculus",
+        "oculus-quest",
+        "rehabilitation",
+        "rehabilitation-system",
+        "treatment"
+      ]
+    },
+    {
+      "full_name": "ulkudilemre/a-deep-learning-framework-for-assesing-physical-rehabilitation-exercises",
+      "stars": 9,
+      "desc": "trying to understand the framework",
+      "pushed_at": "2022-09-18T20:11:14Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "weibayang/rehabilitation_glove",
+      "stars": 8,
+      "desc": "A soft-packaged and portable rehabilitation glove capable of closed-loop fine motor skills",
+      "pushed_at": "2023-08-22T11:08:46Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TARUN-1212/Enhanced-Rehabilitation-Glove-ImageProcessing",
+      "stars": 7,
+      "desc": "Image-guided rehabilitation glove system for hand injury patients",
+      "pushed_at": "2025-04-20T14:04:25Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Studio-Yandex-Practicum/rehabilitation_bot",
+      "stars": 6,
+      "desc": "Телеграм бот для сообщества реабилитологов",
+      "pushed_at": "2023-08-29T11:52:36Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "python",
+        "telegram-bot"
+      ]
+    },
+    {
+      "full_name": "Mohamed-Amine-Slama/Rehabilitation-Center",
+      "stars": 6,
+      "desc": null,
+      "pushed_at": "2025-09-22T02:49:09Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "avakanski/Rehabilitation-Assessment-through-Dimensionality-Reduction-and-Statistical-Modeling",
+      "stars": 6,
+      "desc": "An autoencoder neural network and a Gaussian mixture model are used for generating movement quality scores for rehabilitation exercises.",
+      "pushed_at": "2020-03-02T18:05:11Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "dimensionality-reduction",
+        "movement-modeling",
+        "physical-rehabilitation",
+        "statistical-modeling"
+      ]
+    },
+    {
+      "full_name": "B3none/rehabilitation",
+      "stars": 5,
+      "desc": "A simple chat command to let admins respawn a player in Counter Strike.",
+      "pushed_at": "2018-08-14T15:45:37Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "csgo",
+        "sourcemod",
+        "sourcepawn"
+      ]
+    },
+    {
+      "full_name": "lotfiferaga/application_for_arm_rehabilitation",
+      "stars": 5,
+      "desc": "a virtual reality application for arm rehabilitation developped with Unity3D and C#",
+      "pushed_at": "2023-12-03T10:28:45Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arm-rehabilitation",
+        "csharp",
+        "unity3d",
+        "unityhub",
+        "virtual-reality"
+      ]
+    },
+    {
+      "full_name": "luxingxiao/heart_rehabilitation",
+      "stars": 5,
+      "desc": null,
+      "pushed_at": "2026-03-02T09:50:19Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zixiangfei/eeg-emg-lowerlimb-rehabilitation",
+      "stars": 5,
+      "desc": "脑肌电融合控制的下肢康复系统",
+      "pushed_at": "2023-11-13T12:45:05Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JihanDesai/FushichoAI-Stroke-Rehabilitation-by-CV",
+      "stars": 5,
+      "desc": "Up to 70% of post-stroke patients perform home exercises incorrectly, risking re-injury. FushichōAI turns any webcam into a live AI rehab coach. Powered by MediaPipe Pose, it tracks joint angles locally with instant voice feedback and 100% privacy—making safe physical therapy accessible to anyone, anywhere.",
+      "pushed_at": "2026-08-28T15:49:29Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "healthcare",
+        "mediapipe",
+        "pose-detection",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "HuyVu0508/kinect-rehabilitation",
+      "stars": 4,
+      "desc": "A proposed model for physical rehabilitation assisting using Kinect. ",
+      "pushed_at": "2020-09-16T03:36:57Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "VittalAB/REHABILITATION-DATABASE",
+      "stars": 4,
+      "desc": "Web application GUI  built for rehab database using php and mysql .",
+      "pushed_at": "2023-01-09T13:44:55Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "backend",
+        "database",
+        "dynamic-website",
+        "gui",
+        "mysql",
+        "php"
+      ]
+    },
+    {
+      "full_name": "bigmazi/flamethrower-rehabilitation",
+      "stars": 4,
+      "desc": "[TF2] Flamethrower mechanics overhaul",
+      "pushed_at": "2026-12-10T20:14:14Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ChillAmnesiac/Medical-Rehabilitation-Manipulator",
+      "stars": 4,
+      "desc": null,
+      "pushed_at": "2026-07-21T04:57:57Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cherrytank/stroke_rehabilitation_app",
+      "stars": 4,
+      "desc": null,
+      "pushed_at": "2023-12-21T12:38:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "manhdq/Action_Localization_For_Rehabilitation",
+      "stars": 4,
+      "desc": null,
+      "pushed_at": "2022-06-21T11:14:58Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "meetpotdar777/Active-Resistance-Haptic-Rehabilitation-Glove",
+      "stars": 4,
+      "desc": "An intelligent, closed-loop haptic glove for neuromuscular rehabilitation. It provides dynamic, servo-driven resistance training and real-time biometric tracking to assist in stroke and injury recovery. Engineered for adaptive, data-driven physical therapy.",
+      "pushed_at": "2026-05-08T13:33:24Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "assistive-tech",
+        "biometrics",
+        "esp32",
+        "haptics",
+        "physical-therapy"
+      ]
+    },
+    {
+      "full_name": "YucongDuan/DIKWP-RefractoRehab-OS-High-myopia-astigmatism-presbyopia-vision-rehabilitation-planning-system.-",
+      "stars": 4,
+      "desc": "an offline, GitHub-ready, non-prescriptive clinical education and rehabilitation planning tool. It helps patients, optometrists, ophthalmologists, and vision rehabilitation teams organize visual task needs, high-myopia safety surveillance, optical-option questions, low-vision adaptations, and clinician handoff notes.",
+      "pushed_at": "2026-09-08T13:11:34Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "LucasXu77/AceGuard--Dual-AI-Tennis-Sports-Monitoring-and-Rehabilitation-System-Based-on-RK3588",
+      "stars": 4,
+      "desc": "本系统提出基于端边云协同架构的专业网球运动监测康复解决方案，以RK3588为主控核心，面向运动员、教练及医学团队，实现高精度动作捕捉、实时生物力学分析与损伤即时预警。端侧采用轻量化IMU模块化部署于腕部、肘部等，通过副控RK3506滤波预处理后回传ELF2，同时支持语音唤醒RK3506全过程记录；边缘侧集成经过RAG处理的Qwen大语言模型医学知识库、PaAno网络异常检测，联合YOLOv8-pose和自行训练的YOLOv26-tennis、轻量级U-Net架构的TrackNet网球场视觉模型实现本地多模态推理，即时评估动作规范性并进行预警语音播报、生成损伤风险图，通过PyQt设计了用户友好型的交互界面；云端通过MQTT发送训练数据及分析结果，并开发UI展现运动轨迹，辅助动作纠正。",
+      "pushed_at": "2026-07-09T10:26:04Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "paarthmadan/leap-motion-rehabilitation",
+      "stars": 3,
+      "desc": "A collection of leap-motion games that target rehabilitation specific movements.",
+      "pushed_at": "2016-03-27T18:38:34Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "VenkataSatya05/Brain-Stroke-Rehabilitation-App",
+      "stars": 3,
+      "desc": "A flutter based Android Application",
+      "pushed_at": "2025-07-27T17:32:09Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "bharadwaj-chukkala/Enhancing-Rehabilitation-Outcomes-with-a-Virtual-Reality-Integrated-Robotic-System-for-Arm-Leg-Gait",
+      "stars": 3,
+      "desc": "ENPM640: Rehabilitation Robotics ",
+      "pushed_at": "2023-01-20T14:37:53Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Rehabilitation-Committee/C-yanglegeyang",
+      "stars": 3,
+      "desc": "类《羊了个羊》基于EasyX图形库的C语言实现，别名《二叉树的简单运用了个二叉树的简单运用》",
+      "pushed_at": "2022-11-10T16:50:01Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DaakXu/Lumbar-prolapse-rehabilitation",
+      "stars": 3,
+      "desc": "腰椎间盘突出康复指南，上手即查即用",
+      "pushed_at": "2024-03-08T00:16:47Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

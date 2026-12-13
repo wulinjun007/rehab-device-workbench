@@ -1,0 +1,26 @@
+{
+  "full_name": "huggingface/smolagents",
+  "html_url": "https://github.com/huggingface/smolagents",
+  "description": "🤗 smolagents: a barebones library for agents that think in code.",
+  "stargazers_count": 30797,
+  "forks_count": 3336,
+  "open_issues_count": 674,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2024-12-05T11:28:04Z",
+  "pushed_at": "2026-12-11T17:08:56Z",
+  "default_branch": "main",
+  "homepage": "https://huggingface.co/docs/smolagents",
+  "license": "Apache-2.0",
+  "topics": [],
+  "query": "huggingface/smolagents",
+  "latest_release": {
+    "tag": "v1.26.0",
+    "published_at": "2026-05-29T05:09:47Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/huggingface/smolagents/blob/main/README.md",
+    "blob_sha": "7f6b4f3b40ae1a69c113a64897cf2919663300e2"
+  }
+}

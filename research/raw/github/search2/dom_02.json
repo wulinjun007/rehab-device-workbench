@@ -1,0 +1,507 @@
+{
+  "q": "运动处方",
+  "total": 236,
+  "items": [
+    {
+      "full_name": "fighting41love/funNLP",
+      "stars": 85015,
+      "desc": "中英文敏感词、语言检测、中外手机/电话归属地/运营商查询、名字推断性别、手机号抽取、身份证抽取、邮箱抽取、中日文人名库、中文缩写库、拆字词典、词汇情感值、停用词、反动词表、暴恐词表、繁简体转换、英文模拟中文发音、汪峰歌词生成器、职业名称词库、同义词库、反义词库、否定词库、汽车品牌词库、汽车零件词库、连续英文切割、各种中",
+      "pushed_at": "2024-05-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Dujltqzv/Some-Many-Books",
+      "stars": 27242,
+      "desc": "个人收藏书籍列表　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　",
+      "pushed_at": "2026-06-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cirosantilli/x86-bare-metal-examples",
+      "stars": 5492,
+      "desc": "Dozens of minimal operating systems to learn x86 system programming. Tested on Ubuntu 17.10 host in QEMU 2.10 and real hardware. Userland cheat at: https://gith",
+      "pushed_at": "2022-07-18",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "assembly",
+        "bare-metal",
+        "baremetal",
+        "x64",
+        "x86",
+        "x86-64"
+      ]
+    },
+    {
+      "full_name": "cirosantilli/china-dictatorship",
+      "stars": 3402,
+      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends wh",
+      "pushed_at": "2026-02-05",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": [
+        "996",
+        "censorship",
+        "censorship-circumvention",
+        "china",
+        "china-dictatorship",
+        "chinese-communist-party"
+      ]
+    },
+    {
+      "full_name": "gege-circle/.github",
+      "stars": 2154,
+      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anim",
+      "pushed_at": "2025-10-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "a-soul",
+        "acfun",
+        "bilibili",
+        "china",
+        "gege-circle",
+        "message-board"
+      ]
+    },
+    {
+      "full_name": "zhongmiao0706/NumberOne-MM",
+      "stars": 754,
+      "desc": "Java SSM 商户管理系统 客户管理 库存管理 销售报表 项目源码 本商品卖的是源码，合适的地方直接拿来使用，不合适的根据自己的需求二次开发 系统介绍： 1.系统采用主流的 SSM 框架 jsp JSTL bootstrap html5 (PC浏览器使用) 2.springmvc +spring4.2.5+ myb",
+      "pushed_at": "2017-08-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "changechenyu/chenyuEbook",
+      "stars": 572,
+      "desc": "1000多个电子书涉及方向有C/C++、java基础、java服务端、php、Go、C#、python、前端(小程序、uniapp、跨平台...)、Android/ios、数据结构和算法、面试、linux入门、linux c/c++服务端、嵌入式、运维、linux内核、linux内核、linux驱动、底层操作系统、计算",
+      "pushed_at": "2021-12-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Evil0ctal/Fast-Powerful-Whisper-AI-Services-API",
+      "stars": 480,
+      "desc": "⚡ 一款用于自动语音识别 (ASR)、翻译的高性能异步 API。不需要购买Whisper API，使用本地运行的Whisper模型进行推理，并支持多GPU并发，针对分布式部署进行设计。还内置了包括TikTok、抖音等社交媒体平台的爬虫，可实现来自多个社交平台的无缝媒体处理，为媒体内容数据自动化处理提供了强大且可扩展的解",
+      "pushed_at": "2025-06-17",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "asr",
+        "crawler",
+        "douyin-api",
+        "fastapi",
+        "faster-whisper",
+        "openai-whisper"
+      ]
+    },
+    {
+      "full_name": "cirosantilli/china-dictatroship-7",
+      "stars": 405,
+      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠",
+      "pushed_at": "2026-02-05",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cirosantilli/cirosantilli",
+      "stars": 338,
+      "desc": "小粉红小朋友们，新issue 在这儿开： https://github.com/cirosantilli/china-dictatorship/issues # 21世纪新政宣言（2020年4月5曰笫四次修改稿)（2020年6月19曰第七次修改，以下“【】”内文字为非正文内容的说明）20世纪苏联的消亡和东欧的大变革，使",
+      "pushed_at": "2026-09-22",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mRFWq7LwNPZjaVv5v6eo/cihna-dictattorshrip-8",
+      "stars": 227,
+      "desc": "反中共政治宣传库。Anti Chinese government propaganda. https://github.com/cirosantilli/china-dictatorship 的备份backup. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠",
+      "pushed_at": "2026-02-05",
+      "license": "CC-BY-SA-4.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Southeastofstar/C-Sharp-Industry-Automation-Common-Tools-Codes",
+      "stars": 223,
+      "desc": "C#: EPSON Robot Remote TCP/IP Control,Motion Control(GoogolTech/LeadShine),Advantech(PCI1752/PCI1754),Keyence Laser,RS232C,RS485,TCP/IP Server/Client(Sync/Async",
+      "pushed_at": "2019-10-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "panbinibn/OpenPacketFix_",
+      "stars": 219,
+      "desc": "大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班“红色仕途翻身，所以王的本质是极左的。他",
+      "pushed_at": "2022-08-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "fnet123/clover",
+      "stars": 197,
+      "desc": "clover 1、开发server和client端 定时向zk集群发送心跳数据包，利用Java自带的timer程序实现该功能 2、开发整天的monitor程序，用来定时向zk中获取server和client端的心跳数据信息，如果超过指定时间没有收到最新的数据包，那么任务server端或者client端死掉了，此时要删除",
+      "pushed_at": "2015-04-15",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "szc19990412/Path-Planning",
+      "stars": 174,
+      "desc": "本代码的实现包括两个部分： 第一部分：       基于人工势场法的机器人路径规划：随机生成12-15个障碍物，每个障碍物随机占据6-20个栅格，利用该人工势场法编程实现机器人从左下到右上的路径规划。       同时在代码中已实现动态展示的效果。 第二部分：       基于果蝇优化算法的路径规划：根据提供的地图，实",
+      "pushed_at": "2020-10-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zpc1314521/PCL2",
+      "stars": 141,
+      "desc": "[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高",
+      "pushed_at": "2022-08-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Tang1705/BJTU-Sophomore-Mini-Semester",
+      "stars": 124,
+      "desc": "基于实时的视频流,利用图像识别功能,自动检测视频中的运动物体。包括后端数据处理和前端 web 页面实时显示结果, 广泛应用在小区入侵监测,智能家居的安防,老人智能看护等领域; 加入人脸识别系统，结合其他的智能产品，实现高度自动化的物联网自动化运行环境。同时支持异常图像上传至云服务器,可以配合手机APP,实现全方位,实时",
+      "pushed_at": "2020-04-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "wanjunshe/Python-Tensorflow-",
+      "stars": 116,
+      "desc": "人工智能Python全栈工程师 人工智能时代已经来临，再不学习就会被淘汰！ python考试，已经被列为国家计算机二级考试 python课程，已经被浙江的中学列为必修课内容之一 python课程，已经被山东的小学列为选修课课程之一 零基础？ 怕啥，君社教育来帮你！  Python人才到2020年，全球15%以上的企业会",
+      "pushed_at": "2021-02-01",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jiangsongHB/spring-boot-demo",
+      "stars": 89,
+      "desc": "spring boot demo 是一个用来学习 spring boot 的项目，总共包含 47 个集成demo，已经完成 36 个。包含集成 actuator(监控)、admin(可视化监控)、logback(日志)、aopLog(通过AOP记录web请求日志)、统一异常处理(json级别和页面级别)、freemar",
+      "pushed_at": "2018-12-28",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zaohmeing/21-",
+      "stars": 89,
+      "desc": "召赫名推荐：“21世纪新政宣言”和“三朝罪恶元凶王沪宁” ----推崇一篇见解温和奇特不左不右极罕见难得而又解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考：                        21世纪新政宣言【让香港先行是唯一圆满解决现难",
+      "pushed_at": "2021-03-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "shengchina1125/spring-boot-base",
+      "stars": 77,
+      "desc": "Licence GitHub Release  简介  Spring Boot API Project Seed 是一个基于Spring Boot & MyBatis的种子项目，用于快速构建中小型API、RESTful API项目，该种子项目已经有过多个真实项目的实践，稳定、简单、快速，使我们摆脱那些重复劳动，专注于业",
+      "pushed_at": "2022-06-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "xiaoxiangai/analysis",
+      "stars": 53,
+      "desc": "小象数据完整产品包括用户行为分析、用户画像、智慧运营，通过采集用户行为数据和第三方数据进行实时处理和分析，实时获取用户操作、产品体验和运营活动的数据反馈。兼容神策SDK，完整产品包括用户行为分析、用户画像、智慧运营，通过采集用户行为数据和第三方数据进行实时处理和分析，实时获取用户操作、产品体验和运营活动的数据反馈。采用",
+      "pushed_at": "2024-04-06",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SUHONGJIAN/Matlab-make-blurred-images-clear",
+      "stars": 52,
+      "desc": "分别实现：1.对模糊车牌图像进行清晰处理；2.对高斯模糊图像进行高斯平滑滤波处理；3.对椒盐噪声图像进行中值滤波处理；4.对雾化图像进行直方图均衡化处理；5.对模糊图像进行对比度拉伸与灰度拉伸处理；6.对运动模糊图像进行维纳滤波处理；",
+      "pushed_at": "2018-05-18",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "matlab"
+      ]
+    },
+    {
+      "full_name": "Mrsjunjie/laorenApp",
+      "stars": 52,
+      "desc": "监护人可以关联被监护人，为被监护人设定安全区域，当被监护人，在安全区域外活动时，监护人可以自动收到系统的报警提示。通过手机自带GPS定位功能实现了位置信息采集，自定义Json数据传送格式.调用百度API处理显示服务，实现了老人实时位置显示。监护人可以随时查看被监护人的位置。.运动轨迹回放用Polyline方法先绘制好路",
+      "pushed_at": "2018-09-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "moonufo/galaxyLight",
+      "stars": 50,
+      "desc": "欢迎大家完善本系统，结合目前事务处理的精华，我开发了太极分布式事务处理框架MOONWATER，采用可靠消息服务和重试、补偿处理机制，使用事件驱动、最终一致的事务模型，巧妙地运用数据库的事务处理能力，对服务操作结果进行判断，调用应用系统自身的事务处理功能，自动进行事务处理，从而有效地解决微服务的分布式事务处理问题。框架采",
+      "pushed_at": "2017-06-05",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "distributed",
+        "java",
+        "message",
+        "rabbitmq",
+        "rest",
+        "spring-boot"
+      ]
+    },
+    {
+      "full_name": "zhaohmng-outlook-com/21-",
+      "stars": 45,
+      "desc": "“21世纪新政宣言”和“三朝罪恶元凶王沪宁”  ----推崇一篇见解温和奇特不左不右极罕见难得解困可行很有现实意义的文章《21世纪新政宣言》，和介绍一篇见解也独特但观点很强硬的《三朝罪恶元凶王沪宁》供比较和参考：   21世纪新政宣言【让香港先行是唯一圆满解决问提的双赢方案！】（第3次修改）         20世纪苏",
+      "pushed_at": "2019-08-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cbwang505/DIYDynamoRIO",
+      "stars": 35,
+      "desc": "动态二进制插桩框架DynamoRIO通过将程序代码进行反复插桩(Instrumentation)执行构建了源程序代码与操纵代码之间的桥梁,使DynamoRIO的客户端编写者能够在更高的层面上驾驭原有的程序代码.虽然程序的载体还是被编译成原生的汇编指令集执行,但是不管是原生代码还是程序行为逻辑DynamoRIO为我们提供",
+      "pushed_at": "2022-04-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "liufeiit/lnk",
+      "stars": 28,
+      "desc": "Lnk RPC是一款基于Netty实现RPC通讯协议，支持同步，异步和异步回调三种RPC调用方式，支持参数和返回值多态。支持多种负载均衡方式，支持调用流量控制，支持zookeeper和consul等服务注册发现方式，服务端口支持开发人员，运维人员配置以及动态分配，支持服务依赖关系梳理以及调用链路跟踪。支持spring配",
+      "pushed_at": "2017-12-06",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "consul",
+        "hessian",
+        "jackson",
+        "java",
+        "loadbalancer",
+        "lookup"
+      ]
+    },
+    {
+      "full_name": "Wang-yan-926/Multi-modal-Fall-Detection-and-Affective-Care",
+      "stars": 28,
+      "desc": "MediaPipe Fall Detector 是一套面向室内安防、养老看护和视频分析原型场景的实时跌倒检测桌面应用。项目将 YOLOv8 的人员检测能力与 MediaPipe 的人体姿态估计结合，通过分析肩部和髋部的相对位置计算躯干倾角，从而识别人员是否处于站立、跌倒中或平躺状态。  系统支持摄像头实时画面和本地视频",
+      "pushed_at": "2026-08-14",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tangcr/Redis-",
+      "stars": 28,
+      "desc": "Redis是什么 Redis是一个NOSQL，NOSQL有许多种，它们分为： 列存储，如：Hbase、Cassandra这种 文档存储，如：MongoDB（首推） key-value存储，如：Berkeley DB、MemcacheDB、Redis，其中Redis最强 图存储，这块基本不用，有：Neo4j、Versan",
+      "pushed_at": "2017-01-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Happy520-ship-it/rentixingweishibie",
+      "stars": 25,
+      "desc": "本文设计了一款人体行为异常监控系统，主要适用人群是老年人，在摄像头固定的情况下，自动检测人体运动轨迹，并与提前设定好的行为库进行匹配，分析判断是否具有异常行为。 在数字图像预处理部分采用了图像二值化，腐蚀与膨胀等几种方法为人体目标的跟踪和检测做准备。为了克服在实际操作中遇到的问题，采用了帧差法和ViBe算法，帧差法即利",
+      "pushed_at": "2021-10-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SmileShow-DH/Linux-",
+      "stars": 23,
+      "desc": "查看软件xxx安装内容 #dpkg -L xxx 查找软件 #apt-cache search 正则表达式 查找文件属于哪个包 #dpkg -S filename apt-file search filename 查询软件xxx依赖哪些包 #apt-cache depends xxx 查询软件xxx被哪些包依赖 #ap",
+      "pushed_at": "2015-03-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "qq1748766088/yike",
+      "stars": 21,
+      "desc": "软件介绍 No.1  软件工作原理     QQ群监控软件的核心功能批量监控QQ群，对新进群成员自动推送广告邮件，利用QQ群分类做到精准引流，通俗易懂的讲就是利用软件自动化实时化的优势对自己有需求的QQ群进行监控，群里每进一位新人软件自动采集目标邮箱地址并推送一封广告邮件，邮件送到的效果即手机电 脑均弹窗提醒，关联的微",
+      "pushed_at": "2020-06-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "itenfay/Swift-study",
+      "stars": 20,
+      "desc": "Swift 是一门开发 iOS, macOS, watchOS 和 tvOS 应用的新语言。本仓库包涵了Swift的基础部分、基本运算符、字符串和字符、集合类型、控制流、函数、闭包、枚举、类和结构体、属性、方法、下标、继承、构造过程、析构过程、可选链、错误处理、类型转换、嵌套类型、扩展、协议、泛型、自动引用计数、内存安",
+      "pushed_at": "2023-06-27",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "swift",
+        "swift-language",
+        "swift-practice",
+        "swift-programming",
+        "swift-programming-language",
+        "swift-projects"
+      ]
+    },
+    {
+      "full_name": "BoZhu-SYSU/3-DOF-helicopter_modeling-identification-verification",
+      "stars": 19,
+      "desc": "三自由度直升机具有典型的欠驱动、非线性、模型不确定因素与外部干扰作用明显等特点, 作为机器人运动规划与鲁棒控制技术验证的理想平台, 近年来得到国内外知名研究机构的广泛关注。然而, 由于目前文献中缺乏完整和精确的动力学与执行机构模型, 严重制约了先进运动规划与控制算法和其他算法的全面综合对比研究. 对此, 针对测角精度有",
+      "pushed_at": "2021-05-28",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Yanqiu-gui/-",
+      "stars": 18,
+      "desc": "  “喂，你们两个，练习完记得早点回家哦。记得好好休息。”   “是！”   日向翔阳坐在木质的地板上休息，什么都没有想。只是突然觉得灯光的昏亮，和正在捡球的影山都刚刚好。   “影山，来做吧。”等到发觉时话已经脱口而出了。   意料之外。影山没有像平常一样，回过头来，骂他是呆子。可能他也觉得正好。   他被影山拉了起",
+      "pushed_at": "2020-07-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ShaunnMaxx/ColorTrack-Rover",
+      "stars": 16,
+      "desc": "ColorTrack Rover 是一款由树莓派驱动的自主机器人小车，能够实时检测并跟随特定颜色目标。小车利用OpenCV的计算机视觉算法，通过广角CSI摄像头在HSV颜色空间中识别并追踪目标，适应动态环境。配备麦克纳姆轮，小车可以实现全向移动，包括前进、后退、横移以及原地旋转，从而确保精确且流畅的跟踪效果。为了稳定运",
+      "pushed_at": "2025-01-03",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "inmis/Fixmms",
+      "stars": 15,
+      "desc": "《设备维护保养管理系统》是一个包括设备台帐、使用、备件及维修保养的管理系统。　　系统的主要项目概括为：设备资产管理、设备使用管理、设备保养管理、设备维修管理、设备备件仓库管理、设备资料管理、基础设置和手机模块，对设备的状况进行了全面管理，有利于用户了解设备的最新状态，提供工作效率。  主要功能包括：  1、设备资产管理",
+      "pushed_at": "2022-07-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DingGSUN/BenefitMall",
+      "stars": 13,
+      "desc": "面向互联网用户运营场景的权益商城与营销活动平台，采用 Go + Gin 构建 API、Admin、Worker 三进程架构，覆盖积分商城、优惠券、秒杀、抽奖、社区互动及 AI 智能导购等业务。针对营销活动高峰期间的库存竞争、热点写入、异步处理和数据一致性问题，引入 Redis、RabbitMQ、状态机、幂等控制、补偿机",
+      "pushed_at": "2026-08-06",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "laoyin/ai_sport",
+      "stars": 13,
+      "desc": "基于yolo+qwen-vl+mnn+实时状态机逻辑的轻量级 AI 体育动作分析工具。该项目专注于流式视频数据的实时处理，能够精准识别并自动统计俯卧撑、深蹲等核心健身动作的完成次数。通过提取人体关键点坐标并结合自定义角度阈值的状态机算法，实现了毫秒级低延迟反馈，为个人健身、体能训练及运动数据分析提供高效、可解释的开源解",
+      "pushed_at": "2026-08-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "youyayo/-IDA-Pro9.3",
+      "stars": 12,
+      "desc": "本项目提供了一个适用于 Linux 环境下 IDA Pro 9.3 的非破坏性汉化方案。通过动态拦截 Qt6 的底层字符串处理函数，结合外部翻译字典，在运行时实现界面汉化，无需修改任何官方二进制文件。",
+      "pushed_at": "2026-05-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "houzhijun/application",
+      "stars": 12,
+      "desc": "iPhone应用程序是由主函数main启动，它负责调用UIApplicationMain函数，该函数的形式如下所示：  int UIApplicationMain (  int argc,  char *argv[],  NSString *principalClassName,  NSString *delegate",
+      "pushed_at": "2016-10-24",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ypq123456789/RealityGo",
+      "stars": 12,
+      "desc": "这是一个为 Linux 服务器设计的 sing-box VLESS + Reality 节点一键安装与配置脚本。它能够自动化完成 sing-box 的下载安装、依赖处理、服务配置（支持 systemd 和 OpenRC），并智能检测服务器的操作系统、CPU 架构、公网 IP (IPv4/IPv6)、硬件配置（CPU核心",
+      "pushed_at": "2025-05-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "guangchacha/multi-source-data-fusion-nanjing-scenic",
+      "stars": 11,
+      "desc": "本研究聚焦城市动态系统下的文旅资源优化，以南京景点为对象，通过多源数据融合挖掘景点运行规律与游客情感特征。研究整合三类核心数据：含用户评论与空间位置的微博签到数据、含分类标签与地理坐标的景点 POI 数据、含天气类型与气温的南京气象数据，经坐标统一、空间关联等预处理形成三维数据集。 分析采用情感分析、K-means 聚",
+      "pushed_at": "2025-10-31",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "xiaoyin998/linux",
+      "stars": 11,
+      "desc": "###什么是Linux系统，Linux有哪些部分，Linux都用在了哪些地方？        Linux是一套免费使用和自由传播的类Unix操作系统，Linux可安装在各种计算机硬件设备中，比如手机、平板电脑、路由器、视频游戏控制台、台式计算机、大型机和超级计算机。 其创始人为林纳斯·托瓦兹，于1991 年10 月5 ",
+      "pushed_at": "2018-11-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yuki-Feng0307/Virtual-Reality-based-Human-Machine-Collaboration-System",
+      "stars": 10,
+      "desc": "本系统实现了以Kinect骨骼识别为基础的人机协同运动，模拟平行空间实现远程协同。 Kinect方面的开发重点在于“人机协同”。结合Kinect体感控制技术与机器人控制技术，通过Kinect体感传感器采集人体动作信息，在电脑上进行图像处理，解析出相应的人体动作，然后建立socket通信向水滴机器人发送相应的控制指令，控",
+      "pushed_at": "2024-12-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lshAndroid/HotfixFramework",
+      "stars": 9,
+      "desc": "tinker热修复好是好,集成到项目一大堆配置,导致请神容易送神难,想要切换个框架都不好动;这里提供一个简易集成并且方便运行的二次封装处理",
+      "pushed_at": "2019-03-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "imfinefku/health",
+      "stars": 9,
+      "desc": "社区老人健康信息管理系统是一套基于SpringBoot的前后端分离的管理系统，分为管理员、社区医生、老人三个角色。 管理员可以对用户、角色等权限进行管理，并且可以发布通知公告，也可以查看老人的身体健康信息。 社区医生可以对老人的预约申请进行通过或拒绝处理，并且可以查看每个老人每天的身体信息以及健康评估信息，并且可以更新",
+      "pushed_at": "2025-03-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JIAOJIEXIAN/Privacy",
+      "stars": 8,
+      "desc": "隐私政策 更新日期：2022 年 7 月 1 日 生效日期：2022 年 7 月 1 日  本隐私政策将帮助您了解：  • 本应用会遵循隐私政策收集、使用您的信息，但不会仅因您同意本隐私政策而采用强制捆绑的方式一揽子收集个人信息。  • 当您使用或开启相关功能或使用服务时，为实现功能、服务所必需，我们会收集、使用相关信",
+      "pushed_at": "2022-10-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Luminary-Ming/iot_device_management_platform_and_MQTT",
+      "stars": 7,
+      "desc": "基于 Linux 环境开发了一个高性能工业物联网智能网关，采用 poll + 非阻塞 IO 实现 TCP 命令通道与 UDP 组播数据接收。服务端设计动态线程池与动态进程池，实现业务逻辑的异步处理和隔离任务的自动回收。同时集成了令牌桶限流器、基于 setitimer 的闹钟调度器以及 MQTT 客户端，可将解析后的传感",
+      "pushed_at": "2026-04-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "full_name": "coze-dev/coze-studio",
+  "html_url": "https://github.com/coze-dev/coze-studio",
+  "description": "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.",
+  "stargazers_count": 21849,
+  "forks_count": 3146,
+  "open_issues_count": 579,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2025-06-26T02:19:21Z",
+  "pushed_at": "2026-07-29T03:18:43Z",
+  "default_branch": "main",
+  "homepage": "",
+  "license": "Apache-2.0",
+  "topics": [
+    "agent",
+    "agent-platform",
+    "ai-plugins",
+    "chatbot",
+    "chatbot-framework",
+    "coze",
+    "coze-platform",
+    "generative-ai",
+    "go",
+    "kouzi",
+    "low-code-ai",
+    "multimodel-ai"
+  ],
+  "query": "coze-dev/coze-studio",
+  "latest_release": {
+    "tag": "v0.5.1",
+    "published_at": "2026-02-05T06:04:16Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/coze-dev/coze-studio/blob/main/README.md",
+    "blob_sha": "6f4221d806888d45596156bec6f5599294ea6a2f"
+  }
+}

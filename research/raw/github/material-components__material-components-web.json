@@ -1,0 +1,32 @@
+{
+  "full_name": "material-components/material-components-web",
+  "html_url": "https://github.com/material-components/material-components-web",
+  "description": "Modular and customizable Material Design UI components for the web",
+  "stargazers_count": 17020,
+  "forks_count": 2115,
+  "open_issues_count": 0,
+  "language": "TypeScript",
+  "archived": true,
+  "created_at": "2016-12-05T16:04:09Z",
+  "pushed_at": "2025-01-13T20:42:50Z",
+  "default_branch": "master",
+  "homepage": "https://material.io/develop/web",
+  "license": "MIT",
+  "topics": [
+    "css",
+    "javascript",
+    "material-components",
+    "material-design",
+    "web"
+  ],
+  "query": "material-components/material-components-web",
+  "latest_release": {
+    "tag": "v14.0.0",
+    "published_at": "2022-04-28T16:54:33Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/material-components/material-components-web/blob/master/README.md",
+    "blob_sha": "e801477a637fbafe49de1cf9a5d68397b62261e5"
+  }
+}

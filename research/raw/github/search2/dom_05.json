@@ -1,0 +1,518 @@
+{
+  "q": "rehabilitation assessment",
+  "total": 198,
+  "items": [
+    {
+      "full_name": "avakanski/A-Deep-Learning-Framework-for-Assessing-Physical-Rehabilitation-Exercises",
+      "stars": 75,
+      "desc": "A framework for quality assessment of exercises in physical rehabilitation based on skeletal joint displacements collected with a motion capture system.",
+      "pushed_at": "2023-12-20",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "deep-neural-networks",
+        "movement-modeling",
+        "physical-rehabilitation",
+        "spatio-temporal-models"
+      ]
+    },
+    {
+      "full_name": "fokhruli/STGCN-rehab",
+      "stars": 47,
+      "desc": "This repository provides training and evaluation code for paper titled \"Graph Convolutional Networks for Assessment of Physical Rehabilitation Exercises\" (accep",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "assessment-project",
+        "deep-learning",
+        "graph-convolutional-networks",
+        "tensorflow"
+      ]
+    },
+    {
+      "full_name": "MSD-IRIMAS/DeepRehabPile",
+      "stars": 19,
+      "desc": "A Standardized Benchmark for Skeleton-Based Rehabilitation Assessment Using Deep Learning",
+      "pushed_at": "2026-06-07",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "deep-learning",
+        "human-motion",
+        "human-motion-analysis",
+        "machine-learning",
+        "physical-rehabilitation",
+        "rehabilitation-assessment"
+      ]
+    },
+    {
+      "full_name": "Kelly510/RehabExerAssess",
+      "stars": 14,
+      "desc": "[TNSRE 2023] The official PyTorch code for A Skeleton-Based Rehabilitation Exercise Assessment System With Rotation Invariance",
+      "pushed_at": "2025-07-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jessicaxtang/ExerciseLLM",
+      "stars": 8,
+      "desc": "[ARIAL@IJCAI2025] Rehabilitation Exercise Quality Assessment and Feedback Generation Using Large Language Models with Prompt Engineering",
+      "pushed_at": "2025-11-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ounospanas/KneE-PAD",
+      "stars": 6,
+      "desc": "Knee Rehabilitation Exercises for Postural Assessment Dataset",
+      "pushed_at": "2024-10-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "avakanski/Rehabilitation-Assessment-through-Dimensionality-Reduction-and-Statistical-Modeling",
+      "stars": 6,
+      "desc": "An autoencoder neural network and a Gaussian mixture model are used for generating movement quality scores for rehabilitation exercises.",
+      "pushed_at": "2020-03-02",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "dimensionality-reduction",
+        "movement-modeling",
+        "physical-rehabilitation",
+        "statistical-modeling"
+      ]
+    },
+    {
+      "full_name": "pratham-asthana/Posture-Detection",
+      "stars": 6,
+      "desc": "This project showcases a real-time posture detection system using OpenCV and MediaPipe. It efficiently detects and classifies human postures from live video fee",
+      "pushed_at": "2024-08-30",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "John-Prabu-A/Smart-Rehab-AI",
+      "stars": 4,
+      "desc": " Smart Rehabilitation: AI-Driven Exercise Assessment  and Live Feedback for Enhanced Recovery",
+      "pushed_at": "2025-07-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MSD-IRIMAS/Weighted-ShapeDBA-4-Rehab",
+      "stars": 3,
+      "desc": "Weighted Average of Human Motion Sequences for Improving Rehabilitation Assessment",
+      "pushed_at": "2025-06-23",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "dynamic-time-warping",
+        "human-motion-analysis",
+        "human-motion-generation",
+        "regression",
+        "rehabilitation-medicine",
+        "time-series-analysis"
+      ]
+    },
+    {
+      "full_name": "cty2489/Rehabilitation-Assessment-System-main",
+      "stars": 2,
+      "desc": "",
+      "pushed_at": "2026-09-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aperry938/movecalibrate",
+      "stars": 2,
+      "desc": "Adaptive movement rehabilitation with confidence calibration — novel Movement Calibration Gap metric combining real-time pose estimation with metacognitive self",
+      "pushed_at": "2026-03-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "adaptive-systems",
+        "biomechanics",
+        "confidence-calibration",
+        "human-computer-interaction",
+        "kinesiology",
+        "mediapipe"
+      ]
+    },
+    {
+      "full_name": "Dongjie-Cheng/RNR-TATD",
+      "stars": 2,
+      "desc": "Rehabilitation Nursing Robot-Trust Assessment Trial Database, 康复护理机器人信任度评估试验数据库",
+      "pushed_at": "2024-04-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "thomas-c-reid/Swift-Stroke-Rehabiliation",
+      "stars": 2,
+      "desc": "Swift Stroke rehabilitation app, was an app created as part of my final year project in University. The idea was to create a game based assessment that mimics t",
+      "pushed_at": "2023-04-11",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Krishnaa265/AI-COGNITIVE-ADVENTURE",
+      "stars": 2,
+      "desc": "AI Cognitive Adventure is a full-stack web application that transforms standard cognitive assessments into an immersive Fantasy RPG experience. Designed for eld",
+      "pushed_at": "2026-07-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "arifhaidari/gait_phase_analysis",
+      "stars": 2,
+      "desc": "A machine learning and deep learning project for analyzing gait phases and walking speeds using force and marker data. This project includes exploratory data an",
+      "pushed_at": "2025-01-13",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "baskayj/Reconstructing-3D-histological-structures-using-machine-learning-AI-algorithms",
+      "stars": 2,
+      "desc": "Oral rehabilitation with dental implant born prostheses is a safe and predictable intervention following tooth loss.  Assessment of bone quality of the implant ",
+      "pushed_at": "2022-08-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Rushikesh042/Form_Assessment_REHAB24-6",
+      "stars": 1,
+      "desc": "REHAB24-6: SKELETON-BASED REHABILITATION EXERCISE FORM ASSESSMENT",
+      "pushed_at": "2026-06-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zjw2zrcx-pixel/RehabEval-UI-PRMD-Rehabilitation-Exercise-Recognition-Correctness-Assessment",
+      "stars": 1,
+      "desc": "RehabEval-UI-PRMD-Rehabilitation-Exercise-Recognition-Correctness-Assessment",
+      "pushed_at": "2026-08-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Shreya-Saravanan/Arm-Rehabilitation-Assessment",
+      "stars": 1,
+      "desc": "Welcome to the ArmRehab Deep Learning Web Application project! Our mission is to leverage cutting-edge deep learning models to assess the extent of recovery in ",
+      "pushed_at": "2024-02-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jiahuisoh/Human-Augmentation-Assessment",
+      "stars": 1,
+      "desc": "Liaised with fallsefficacy. Application and research on healthcare solutions to support movement assessment, fall monitoring and related operations in rehabilit",
+      "pushed_at": "2026-08-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "RAMBO-Lab-sticc/SSLRehabCVIU",
+      "stars": 1,
+      "desc": "Assessment of Physical Rehabilitation Exercises Through Self-Supervised Learning of 3D Skeleton Representations",
+      "pushed_at": "2026-12-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "zou123-lichang/Skeleton-AQA-CF",
+      "stars": 1,
+      "desc": "Code for interpretable skeleton-based rehabilitation action quality assessment with biomechanics-constrained counterfactual feedback.",
+      "pushed_at": "2026-08-31",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "saiashwinkumar/Rehab_Coach",
+      "stars": 1,
+      "desc": "AI-powered rehabilitation coaching platform with live pose assessment, personalized guidance, and clinical monitoring",
+      "pushed_at": "2026-08-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Drehabwen/RehabScreenLab",
+      "stars": 1,
+      "desc": "Field rehabilitation screening system for posture symmetry, squat assessment, Adams testing, and cross-protocol reports",
+      "pushed_at": "2026-11-09",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "android",
+        "fastapi",
+        "mediapipe",
+        "motion-analysis",
+        "react",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "Fatma-Alhabbash/-Expert-System-for-Post-War-Building-Assessment-and-Rehabilitation",
+      "stars": 1,
+      "desc": "",
+      "pushed_at": "2025-01-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jsexyp/computer-vision-rehab-system",
+      "stars": 1,
+      "desc": "Real-time posture assessment and rehabilitation feedback using Python, MediaPipe Pose, Open CV and embedded systems integration.",
+      "pushed_at": "2026-10-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Amanchander/Towards-an-RGB-camera-based-rehabilitation-exercise-assessment-enhanced-spatio-temporal-transformer",
+      "stars": 1,
+      "desc": "This contains code and dataset for the an enhanced spatio-temporal transformer framework for human motion quality assessment. The codes and results are availabl",
+      "pushed_at": "2025-09-03",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "exercise",
+        "exergaming",
+        "human-motion-analysis",
+        "human-motion-quality-assessment",
+        "machine-learning",
+        "mediapipe"
+      ]
+    },
+    {
+      "full_name": "AbdelrahmanOsama74/Locomotion-and-Gait-Analysis",
+      "stars": 1,
+      "desc": "A compact, wireless gait analysis system that integrates pressure and motion sensing into a foot‐insole. Ideal for clinical assessment, sports training, and reh",
+      "pushed_at": "2025-05-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "liddic/resto_traj",
+      "stars": 1,
+      "desc": "Code for proof-of-concept paper introducing microbiota-based 'rehabilitation trajectory assessments', with applications in monitoring and evaluating ecosystem r",
+      "pushed_at": "2022-02-17",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ShathaVarsha/Agentic-LLM-for-Neurological-Speech-Disorder-Diagnosis-Therapy-and-Voice-Restoration",
+      "stars": 1,
+      "desc": "An agentic LLM-based system for diagnosing neurological speech disorders and supporting therapy planning and voice restoration. Combines autonomous AI agents wi",
+      "pushed_at": "2026-07-16",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "agentic-ai",
+        "healthcare-ai",
+        "llm",
+        "nlp",
+        "python",
+        "speech-processing"
+      ]
+    },
+    {
+      "full_name": "jdmartinev/NeuroStrideAI",
+      "stars": 1,
+      "desc": "AI-powered platform for early detection and analysis of gait pathologies in children with cerebral palsy using a sensorized pediatric exoskeleton. The system co",
+      "pushed_at": "2026-08-24",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Ash-Geek8/PoseXplore",
+      "stars": 1,
+      "desc": "An innovative AI-powered platform for real-time joint movement analysis, FlexTrackAI specializes in medical and physiotherapy applications. It tracks flexion, r",
+      "pushed_at": "2026-11-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ananya-arv/Myonix",
+      "stars": 1,
+      "desc": "Myonix is a wearable forearm sleeve that integrates muscle activity (EMG), skin conductance (EDA), and motion (IMU) sensing to monitor user exertion and recover",
+      "pushed_at": "2025-10-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "deanziyangyu/TRViT",
+      "stars": 0,
+      "desc": "TRViT: End-to-end System for Tele-Rehabilitation Exercise Assessment and Feedback with Video Vision Transformer",
+      "pushed_at": "2024-07-31",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ranjith44sys/A-Specialized-AI-Patient-Assistant-for-Shoulder-Injury-Assessment-and-Personalized-Rehabilitation",
+      "stars": 0,
+      "desc": "AI agent based shoulder care assistant",
+      "pushed_at": "2026-04-06",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "yuketeng/kangping-assistant",
+      "stars": 0,
+      "desc": "Rehabilitation Assessment Teaching Assistant",
+      "pushed_at": "2026-07-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lewismaker/AbsUniReha",
+      "stars": 0,
+      "desc": "Absolute-Unified Rehabilitation Exercise Assessment",
+      "pushed_at": "2025-11-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "theraghav12/CogniTrack",
+      "stars": 0,
+      "desc": "AI-Powered Pediatric Cognitive Assessment & Rehabilitation",
+      "pushed_at": "2026-05-15",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "huzuyu2/Muti_Agent_demo",
+      "stars": 0,
+      "desc": "Multi-agent rehabilitation assessment  demo system",
+      "pushed_at": "2026-06-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "z0z0ash2100-ai/BurnCare_AI",
+      "stars": 0,
+      "desc": "Smart Burn Assessment and Rehabilitation System",
+      "pushed_at": "2026-11-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rajingle532/movement-range-assessment",
+      "stars": 0,
+      "desc": "Computer Vision project for Rehabilitation Therapy ROM Assessment",
+      "pushed_at": "2026-06-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "edgarespinoza312/rehab-assessment",
+      "stars": 0,
+      "desc": "Revaliv develops intelligent rehabilitation technologies by combining computer vision, embedded AI, and human movement analysis to advance the future of physica",
+      "pushed_at": "2026-11-11",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "dbtd123123/spinal-rehab-homepage",
+      "stars": 0,
+      "desc": "Static site for scoliosis assessment and rehabilitation",
+      "pushed_at": "2026-10-28",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "absolutegis/rehabilitation-assessments",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2025-01-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Maker-SI/Rehabilitation_Assessment",
+      "stars": 0,
+      "desc": "康复评估系统",
+      "pushed_at": "2022-12-14",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "data-processing",
+        "deep-learning",
+        "machine-learning",
+        "python"
+      ]
+    },
+    {
+      "full_name": "RahmatOrakzai/dks-rehab-assessment",
+      "stars": 0,
+      "desc": "Decomposed Kinematic Similarity: interpretable, training-free assessment of rehabilitation exercises",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "amenacer/deeprehabpile-ssl-rehabilitation",
+      "stars": 0,
+      "desc": "Self-supervised contrastive learning for rehabilitation movement assessment",
+      "pushed_at": "2026-09-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "thevikram123/reform-ipad-demo",
+      "stars": 0,
+      "desc": "Bilingual REFORM assessment and rehabilitation demo for iPad",
+      "pushed_at": "2026-09-11",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "P1ne4pp1e/Stroke-Rehabilitation-Assessment",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2025-03-06",
+      "license": "LGPL-3.0",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

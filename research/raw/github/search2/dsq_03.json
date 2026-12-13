@@ -1,0 +1,406 @@
+{
+  "q": "topic:component-library",
+  "total": 3738,
+  "items": [
+    {
+      "full_name": "DavidHDev/react-bits",
+      "stars": 54157,
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "saadeghi/daisyui",
+      "stars": 43193,
+      "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "heroui-inc/heroui",
+      "stars": 31423,
+      "desc": "🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "layui/layui",
+      "stars": 30602,
+      "desc": "一套遵循浏览器原生态开发模式的 Web UI 组件库。",
+      "pushed_at": "2026-11-24",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "element-plus/element-plus",
+      "stars": 27906,
+      "desc": "🎉 A Vue.js 3 UI Library made by Element team",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/primitives",
+      "stars": 19782,
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @wo",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "tusen-ai/naive-ui",
+      "stars": 18644,
+      "desc": "A Vue 3 Component Library. Fairly Complete. Theme Customizable. Uses TypeScript. Fast.",
+      "pushed_at": "2026-11-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "bootstrap-vue/bootstrap-vue",
+      "stars": 14398,
+      "desc": "MOVED to https://github.com/bootstrap-vue-next/bootstrap-vue-next",
+      "pushed_at": "2026-04-02",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Semantic-Org/Semantic-UI-React",
+      "stars": 13187,
+      "desc": "The official Semantic-UI-React integration",
+      "pushed_at": "2024-11-22",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "segmentio/evergreen",
+      "stars": 12428,
+      "desc": "🌲 Evergreen React UI Framework by Segment",
+      "pushed_at": "2026-06-25",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/shadcn-vue",
+      "stars": 10902,
+      "desc": "Vue port of shadcn-ui",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "MudBlazor/MudBlazor",
+      "stars": 10686,
+      "desc": "Blazor Component Library based on Material Design principles. Do more with Blazor, utilizing CSS and keeping JavaScript to a bare minimum.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "microsoft/fast",
+      "stars": 9698,
+      "desc": "The adaptive interface system for modern web experiences.",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "uber/baseweb",
+      "stars": 9046,
+      "desc": "A React Component library implementing the Base design language",
+      "pushed_at": "2026-09-25",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "vercel-labs/ui",
+      "stars": 8990,
+      "desc": "A library of behaviors for agents to build and drive the next generation of user interfaces.",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "radix-ui/themes",
+      "stars": 8925,
+      "desc": "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.",
+      "pushed_at": "2026-04-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "react95-io/React95",
+      "stars": 7310,
+      "desc": "🌈🕹  Windows 95 style UI component library for React",
+      "pushed_at": "2024-01-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "olton/metroui",
+      "stars": 7090,
+      "desc": "A progressive front-end framework for creating high-performance responsive reactive web applications!",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "petyosi/react-virtuoso",
+      "stars": 6493,
+      "desc": "The most powerful virtual list component for React",
+      "pushed_at": "2026-12-11",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "vmware-archive/clarity",
+      "stars": 6380,
+      "desc": "Clarity is a scalable, accessible, customizable, open source design system built with web components. Works with any JavaScript framework, b",
+      "pushed_at": "2023-03-16",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "Shopify/polaris-react-archive",
+      "stars": 6144,
+      "desc": "Shopify's Polaris Design System - React implementation (Deprecated)",
+      "pushed_at": "2026-09-11",
+      "license": "NOASSERTION",
+      "archived": true
+    },
+    {
+      "full_name": "DavidHDev/canvas-ui",
+      "stars": 5897,
+      "desc": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
+      "pushed_at": "2026-12-02",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "arco-design/arco-design",
+      "stars": 5789,
+      "desc": "A comprehensive React UI components library based on Arco Design",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "knadh/oat",
+      "stars": 5733,
+      "desc": "Ultra-lightweight, zero dependency, semantic HTML, CSS, JS UI library. ~10KB min+gz.",
+      "pushed_at": "2026-11-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "gluestack/gluestack-ui",
+      "stars": 5388,
+      "desc": "React & React Native Components & Patterns (copy-paste components & patterns crafted with Tailwind CSS (NativeWind))",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "guokaigdg/animal-island-ui",
+      "stars": 5278,
+      "desc": "A Kawaii React UI component library | Vibe-coding friendly 一个可爱的 React UI 组件库 | vibecoding 友好",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "microsoft/fluentui-blazor",
+      "stars": 4868,
+      "desc": "Microsoft Fluent UI Blazor components library. For use with ASP.NET Core Blazor applications",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "keenthemes/reui",
+      "stars": 4542,
+      "desc": "Design-forward shadcn kit for interfaces that stand out. 1000+ free patterns!",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "radzenhq/radzen-blazor",
+      "stars": 4398,
+      "desc": "Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid, Scheduler, Gantt an",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "melt-ui/melt-ui",
+      "stars": 4195,
+      "desc": "A set of headless, accessible component builders for Svelte.",
+      "pushed_at": "2025-09-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "taiga-family/taiga-ui",
+      "stars": 4105,
+      "desc": "Angular components library for awesome people",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "primer/react",
+      "stars": 3954,
+      "desc": "An implementation of GitHub's Primer Design System using React",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ui-layouts/uilayouts",
+      "stars": 3906,
+      "desc": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, ever",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "fomantic/Fomantic-UI",
+      "stars": 3772,
+      "desc": "Fomantic-UI is the official community fork of Semantic-UI",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "huntabyte/bits-ui",
+      "stars": 3709,
+      "desc": "The headless components for Svelte.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Megabit/Blazorise",
+      "stars": 3538,
+      "desc": "Blazorise is a component library built on top of Blazor with support for CSS frameworks like Bootstrap, Tailwind, Bulma, AntDesign, and Mate",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "ElemeFE/vue-amap",
+      "stars": 3376,
+      "desc": "🌍  基于 Vue 2.x 和高德地图的地图组件 ",
+      "pushed_at": "2022-12-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "plugin87/ux-ui-agent-skills",
+      "stars": 3307,
+      "desc": "Design-system skills for Claude Code, Codex, Cursor, Copilot and Gemini CLI: DTCG tokens, WCAG 2.2 AA to AAA, 2,144 design systems, 26 skill",
+      "pushed_at": "2026-11-18",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "signerlabs/ShipSwift",
+      "stars": 3300,
+      "desc": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules y",
+      "pushed_at": "2026-11-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Chainlift/liftkit",
+      "stars": 3275,
+      "desc": "The UI kit for React devs who want to have fun and get creative while keeping the code clean.",
+      "pushed_at": "2026-12-09",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "arco-design/arco-design-vue",
+      "stars": 3128,
+      "desc": "A Vue.js 3 UI Library based on Arco Design",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Charlie85270/tail-kit",
+      "stars": 2971,
+      "desc": "Tail-kit is a free and open source components and templates kit fully coded with Tailwind css 3.0. ",
+      "pushed_at": "2023-10-31",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon-components-svelte",
+      "stars": 2925,
+      "desc": "Svelte implementation of the Carbon Design System",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "weui/react-weui",
+      "stars": 2850,
+      "desc": "weui for react",
+      "pushed_at": "2020-08-06",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "themeselection/flyonui",
+      "stars": 2551,
+      "desc": "🚀 The easiest, free and open-source Tailwind CSS component library with semantic classes.",
+      "pushed_at": "2026-03-20",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "primocms/primo",
+      "stars": 2387,
+      "desc": "Build client-editable sites with Claude, Codex, Cursor, or whatever comes next. ",
+      "pushed_at": "2026-11-23",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mlaursen/react-md",
+      "stars": 2326,
+      "desc": "React material design - An accessible React component library built from the Material Design guidelines in Sass",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "opentiny/tiny-vue",
+      "stars": 2276,
+      "desc": "TinyVue is an enterprise-class UI component library of OpenTiny community, support both Vue.js 2 and Vue.js 3, as well as PC and mobile.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "youzan/zent",
+      "stars": 2249,
+      "desc": "A collection of essential UI components written with React.",
+      "pushed_at": "2025-07-09",
+      "license": "MIT",
+      "archived": false
+    }
+  ]
+}

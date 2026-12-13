@@ -1,0 +1,23 @@
+{
+  "full_name": "PingYe616/Actioneval-Medbench",
+  "html_url": "https://github.com/PingYe616/Actioneval-Medbench",
+  "description": "ActionEval-MedBench benchmarks multimodal LLMs on rehabilitation and biomechanics videos, measuring movement understanding, clinical reasoning, pathological compensation, and visual-grounding safety across 522 videos and 26 models.",
+  "stargazers_count": 1,
+  "forks_count": 0,
+  "open_issues_count": 0,
+  "language": "CSS",
+  "archived": false,
+  "created_at": "2026-09-16T10:06:55Z",
+  "pushed_at": "2026-09-16T13:35:52Z",
+  "default_branch": "main",
+  "homepage": null,
+  "license": null,
+  "topics": [],
+  "query": "PingYe616/Actioneval-MedBench",
+  "latest_release": null,
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/PingYe616/Actioneval-Medbench/blob/main/README.md",
+    "blob_sha": "b2e515e400981b9e6a0f0d633e849b29328003ea"
+  }
+}

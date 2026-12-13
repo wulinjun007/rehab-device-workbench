@@ -1,0 +1,35 @@
+{
+  "full_name": "tailwindlabs/headlessui",
+  "html_url": "https://github.com/tailwindlabs/headlessui",
+  "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+  "stargazers_count": 28863,
+  "forks_count": 1226,
+  "open_issues_count": 133,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2020-09-16T09:53:09Z",
+  "pushed_at": "2026-04-13T16:12:31Z",
+  "default_branch": "main",
+  "homepage": "https://headlessui.com",
+  "license": "MIT",
+  "topics": [
+    "a11y",
+    "accessibility",
+    "components",
+    "headless-ui",
+    "headlessui",
+    "react",
+    "tailwindcss",
+    "vue"
+  ],
+  "query": "tailwindlabs/headlessui",
+  "latest_release": {
+    "tag": "@headlessui/react@v2.2.10",
+    "published_at": "2026-04-07T17:11:30Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/tailwindlabs/headlessui/blob/main/README.md",
+    "blob_sha": "4d8575d7370dd619d6ad6008a67eb9f07baa9290"
+  }
+}

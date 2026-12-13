@@ -1,0 +1,37 @@
+{
+  "full_name": "Shopify/polaris-react-archive",
+  "html_url": "https://github.com/Shopify/polaris-react-archive",
+  "description": "Shopify's Polaris Design System - React implementation (Deprecated)",
+  "stargazers_count": 6144,
+  "forks_count": 1243,
+  "open_issues_count": 46,
+  "language": "TypeScript",
+  "archived": true,
+  "created_at": "2017-04-20T18:26:34Z",
+  "pushed_at": "2026-09-11T19:54:08Z",
+  "default_branch": "main",
+  "homepage": "https://shopify.github.io/polaris-react-archive/",
+  "license": "NOASSERTION",
+  "topics": [
+    "component-library",
+    "design-system",
+    "design-systems",
+    "design-tokens",
+    "figma-plugin",
+    "icons",
+    "react",
+    "shopify-polaris",
+    "typescript",
+    "vscode-extension"
+  ],
+  "query": "Shopify/polaris",
+  "latest_release": {
+    "tag": "@shopify/polaris@13.9.5",
+    "published_at": "2025-03-26T17:16:31Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/Shopify/polaris-react-archive/blob/main/README.md",
+    "blob_sha": "36c92545fa4b99642e9987769e33b2e694ab7e0a"
+  }
+}

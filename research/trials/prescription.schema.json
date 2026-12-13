@@ -1,0 +1,29 @@
+{
+  "type": "object",
+  "properties": {
+    "warmup":   { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/block" } },
+    "main":     { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/block" } },
+    "cooldown": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/block" } },
+    "patient_note": { "type": "string" },
+    "evidence": { "type": "array", "items": { "type": "string" } }
+  },
+  "required": ["warmup", "main", "cooldown", "patient_note", "evidence"],
+  "additionalProperties": false,
+  "$defs": {
+    "block": {
+      "type": "object",
+      "properties": {
+        "action": { "type": "string" },
+        "device": { "type": ["string", "null"] },
+        "minutes": { "type": "integer" },
+        "reps": { "type": ["integer", "null"] },
+        "assistance": { "type": ["number", "null"] },
+        "rom_limit_deg": { "type": ["integer", "null"] },
+        "rom_joint": { "enum": ["肩前屈", "肘伸展", "无"] },
+        "target": { "type": ["string", "null"] }
+      },
+      "required": ["action", "device", "minutes", "reps", "assistance", "rom_limit_deg", "rom_joint", "target"],
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,2915 @@
+[
+  {
+    "full_name": "langchain-ai/langgraph",
+    "html_url": "https://github.com/langchain-ai/langgraph",
+    "description": "Build resilient agents.",
+    "stargazers_count": 46260,
+    "forks_count": 8038,
+    "open_issues_count": 523,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-08-09T18:33:12Z",
+    "pushed_at": "2026-12-13T00:37:50Z",
+    "default_branch": "main",
+    "homepage": "https://docs.langchain.com/oss/python/langgraph/",
+    "license": "MIT",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "chatgpt",
+      "deepagents",
+      "enterprise",
+      "framework",
+      "gemini",
+      "generative-ai",
+      "langchain",
+      "langgraph",
+      "llm"
+    ],
+    "query": "langchain-ai/langgraph",
+    "latest_release": {
+      "tag": "1.3.3",
+      "published_at": "2026-12-12T00:30:23Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/langchain-ai/langgraph/blob/main/README.md",
+      "blob_sha": "97c31e9cb4d8fe56be8d768ce3eb5e22400e897e"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "microsoft/autogen",
+    "html_url": "https://github.com/microsoft/autogen",
+    "description": "A programming framework for agentic AI",
+    "stargazers_count": 61997,
+    "forks_count": 9469,
+    "open_issues_count": 1171,
+    "language": "Python",
+    "archived": true,
+    "created_at": "2023-08-18T11:43:45Z",
+    "pushed_at": "2026-11-12T10:19:36Z",
+    "default_branch": "main",
+    "homepage": "https://microsoft.github.io/autogen/",
+    "license": "CC-BY-4.0",
+    "topics": [
+      "agentic",
+      "agentic-agi",
+      "agents",
+      "ai",
+      "autogen",
+      "autogen-ecosystem",
+      "chatgpt",
+      "framework",
+      "llm-agent",
+      "llm-framework"
+    ],
+    "query": "microsoft/autogen",
+    "latest_release": {
+      "tag": "python-v0.7.5",
+      "published_at": "2025-09-30T06:18:26Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/microsoft/autogen/blob/main/README.md",
+      "blob_sha": "042b9df197a220ec7072a116d694cd497ec332ad"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "crewAIInc/crewAI",
+    "html_url": "https://github.com/crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.",
+    "stargazers_count": 61815,
+    "forks_count": 9504,
+    "open_issues_count": 1477,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-10-27T03:26:59Z",
+    "pushed_at": "2026-12-12T07:39:15Z",
+    "default_branch": "main",
+    "homepage": "https://crewai.com",
+    "license": "MIT",
+    "topics": [
+      "agents",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "llms"
+    ],
+    "query": "crewAIInc/crewAI",
+    "latest_release": {
+      "tag": "1.15.52",
+      "published_at": "2026-12-11T18:52:28Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/crewAIInc/crewAI/blob/main/README.md",
+      "blob_sha": "7c049f36e74f8af344ff4c06b6450bc10c7934b2"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "openai/openai-agents-python",
+    "html_url": "https://github.com/openai/openai-agents-python",
+    "description": "A lightweight, powerful framework for multi-agent workflows",
+    "stargazers_count": 31190,
+    "forks_count": 5226,
+    "open_issues_count": 20,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2025-03-11T03:42:36Z",
+    "pushed_at": "2026-12-13T06:21:18Z",
+    "default_branch": "main",
+    "homepage": "https://openai.github.io/openai-agents-python/",
+    "license": "MIT",
+    "topics": [
+      "agents",
+      "ai",
+      "framework",
+      "harness",
+      "llm",
+      "openai",
+      "python"
+    ],
+    "query": "openai/openai-agents-python",
+    "latest_release": {
+      "tag": "v0.27.0",
+      "published_at": "2026-12-09T18:22:19Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/openai/openai-agents-python/blob/main/README.md",
+      "blob_sha": "40f490c110cd584f7034bd221c6da37379fc41ff"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "FoundationAgents/MetaGPT",
+    "html_url": "https://github.com/FoundationAgents/MetaGPT",
+    "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+    "stargazers_count": 71633,
+    "forks_count": 9141,
+    "open_issues_count": 183,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-06-30T09:04:55Z",
+    "pushed_at": "2026-01-21T10:12:33Z",
+    "default_branch": "main",
+    "homepage": "https://atoms.dev/",
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "gpt",
+      "llm",
+      "metagpt",
+      "multi-agent"
+    ],
+    "query": "FoundationAgents/MetaGPT",
+    "latest_release": {
+      "tag": "v0.8.1",
+      "published_at": "2024-04-22T10:56:23Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/FoundationAgents/MetaGPT/blob/main/README.md",
+      "blob_sha": "080c02cd99015ca01f5db2c1063473fc22939bec"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "run-llama/llama_index",
+    "html_url": "https://github.com/run-llama/llama_index",
+    "description": "LlamaIndex is the document processing platform for AI",
+    "stargazers_count": 53244,
+    "forks_count": 8795,
+    "open_issues_count": 1801,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2022-11-02T04:24:54Z",
+    "pushed_at": "2026-12-12T12:27:39Z",
+    "default_branch": "main",
+    "homepage": "https://developers.llamaindex.ai",
+    "license": "MIT",
+    "topics": [
+      "agents",
+      "application",
+      "data",
+      "fine-tuning",
+      "framework",
+      "llamaindex",
+      "llm",
+      "multi-agents",
+      "rag",
+      "vector-database"
+    ],
+    "query": "run-llama/llama_index",
+    "latest_release": {
+      "tag": "v0.14.26",
+      "published_at": "2026-11-13T22:38:15Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/run-llama/llama_index/blob/main/README.md",
+      "blob_sha": "572527a8f5293bcf001366da01e51549280ff2e0"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "Significant-Gravitas/AutoGPT",
+    "html_url": "https://github.com/Significant-Gravitas/AutoGPT",
+    "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
+    "stargazers_count": 188484,
+    "forks_count": 45794,
+    "open_issues_count": 870,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-03-16T09:21:07Z",
+    "pushed_at": "2026-12-13T10:21:34Z",
+    "default_branch": "master",
+    "homepage": "https://agpt.co",
+    "license": "NOASSERTION",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "ai",
+      "ai-agent-builder",
+      "ai-agents",
+      "artificial-intelligence",
+      "automation",
+      "autonomous-agents",
+      "claude",
+      "gpt",
+      "llm"
+    ],
+    "query": "Significant-Gravitas/AutoGPT",
+    "latest_release": {
+      "tag": "autogpt-platform-beta-v0.12.3",
+      "published_at": "2026-12-09T16:08:13Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/Significant-Gravitas/AutoGPT/blob/master/README.md",
+      "blob_sha": "7641cd0fdf39f29a5c4f68d68858a2242827868f"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "letta-ai/letta",
+    "html_url": "https://github.com/letta-ai/letta",
+    "description": "Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.",
+    "stargazers_count": 25730,
+    "forks_count": 2705,
+    "open_issues_count": 0,
+    "language": null,
+    "archived": false,
+    "created_at": "2023-10-11T07:38:37Z",
+    "pushed_at": "2026-10-18T22:28:04Z",
+    "default_branch": "main",
+    "homepage": "https://docs.letta.com/",
+    "license": "Apache-2.0",
+    "topics": [
+      "ai",
+      "ai-agents",
+      "llm",
+      "llm-agent"
+    ],
+    "query": "letta-ai/letta",
+    "latest_release": {
+      "tag": "0.16.8",
+      "published_at": "2026-05-14T17:14:24Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/letta-ai/letta/blob/main/README.md",
+      "blob_sha": "9a23cb4226d462b555ae75052e32370a7d82adee"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "google/adk-python",
+    "html_url": "https://github.com/google/adk-python",
+    "description": "An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",
+    "stargazers_count": 22641,
+    "forks_count": 4561,
+    "open_issues_count": 726,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2025-04-01T20:44:40Z",
+    "pushed_at": "2026-12-13T00:28:00Z",
+    "default_branch": "main",
+    "homepage": "https://google.github.io/adk-docs/",
+    "license": "Apache-2.0",
+    "topics": [
+      "agent",
+      "agentic",
+      "agentic-ai",
+      "agents",
+      "agents-sdk",
+      "ai",
+      "ai-agents",
+      "aiagentframework",
+      "genai",
+      "genai-chatbot",
+      "llm",
+      "llms"
+    ],
+    "query": "google/adk-python",
+    "latest_release": {
+      "tag": "v2.16.1",
+      "published_at": "2026-12-09T18:38:31Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/google/adk-python/blob/main/README.md",
+      "blob_sha": "c26675ea57aaa38ccd5348625af5909c4de15b5f"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "pydantic/pydantic-ai",
+    "html_url": "https://github.com/pydantic/pydantic-ai",
+    "description": "How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.",
+    "stargazers_count": 21672,
+    "forks_count": 3455,
+    "open_issues_count": 2903,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2024-06-21T15:55:04Z",
+    "pushed_at": "2026-12-13T10:03:14Z",
+    "default_branch": "main",
+    "homepage": "https://pydantic.dev/pydantic-ai",
+    "license": "MIT",
+    "topics": [
+      "agent-framework",
+      "genai",
+      "harness",
+      "harness-engineering",
+      "llm",
+      "pydantic",
+      "python"
+    ],
+    "query": "pydantic/pydantic-ai",
+    "latest_release": {
+      "tag": "v2.81.0",
+      "published_at": "2026-12-11T18:51:02Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/pydantic/pydantic-ai/blob/main/README.md",
+      "blob_sha": "4fb8b7620b433fdf6f5b7662332af96e7563824e"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "huggingface/smolagents",
+    "html_url": "https://github.com/huggingface/smolagents",
+    "description": "🤗 smolagents: a barebones library for agents that think in code.",
+    "stargazers_count": 30797,
+    "forks_count": 3336,
+    "open_issues_count": 674,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2024-12-05T11:28:04Z",
+    "pushed_at": "2026-12-11T17:08:56Z",
+    "default_branch": "main",
+    "homepage": "https://huggingface.co/docs/smolagents",
+    "license": "Apache-2.0",
+    "topics": [],
+    "query": "huggingface/smolagents",
+    "latest_release": {
+      "tag": "v1.26.0",
+      "published_at": "2026-05-29T05:09:47Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/huggingface/smolagents/blob/main/README.md",
+      "blob_sha": "7f6b4f3b40ae1a69c113a64897cf2919663300e2"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "langgenius/dify",
+    "html_url": "https://github.com/langgenius/dify",
+    "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
+    "stargazers_count": 162955,
+    "forks_count": 25787,
+    "open_issues_count": 1502,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-04-12T07:40:24Z",
+    "pushed_at": "2026-12-13T10:23:14Z",
+    "default_branch": "main",
+    "homepage": "https://dify.ai",
+    "license": "NOASSERTION",
+    "topics": [
+      "agent",
+      "agentic-ai",
+      "agentic-framework",
+      "agentic-workflow",
+      "ai",
+      "automation",
+      "claude",
+      "deepseek",
+      "genai",
+      "gpt",
+      "llm",
+      "low-code"
+    ],
+    "query": "langgenius/dify",
+    "latest_release": {
+      "tag": "1.21.0",
+      "published_at": "2026-12-11T07:49:12Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/langgenius/dify/blob/main/README.md",
+      "blob_sha": "1f2414728c9837eb0248680e1d1443c7b94a304d"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "coze-dev/coze-studio",
+    "html_url": "https://github.com/coze-dev/coze-studio",
+    "description": "An AI agent development platform with all-in-one visual tools, simplifying agent creation, debugging, and deployment like never before. Coze your way to AI Agent creation.",
+    "stargazers_count": 21849,
+    "forks_count": 3146,
+    "open_issues_count": 579,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2025-06-26T02:19:21Z",
+    "pushed_at": "2026-07-29T03:18:43Z",
+    "default_branch": "main",
+    "homepage": "",
+    "license": "Apache-2.0",
+    "topics": [
+      "agent",
+      "agent-platform",
+      "ai-plugins",
+      "chatbot",
+      "chatbot-framework",
+      "coze",
+      "coze-platform",
+      "generative-ai",
+      "go",
+      "kouzi",
+      "low-code-ai",
+      "multimodel-ai"
+    ],
+    "query": "coze-dev/coze-studio",
+    "latest_release": {
+      "tag": "v0.5.1",
+      "published_at": "2026-02-05T06:04:16Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/coze-dev/coze-studio/blob/main/README.md",
+      "blob_sha": "6f4221d806888d45596156bec6f5599294ea6a2f"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "FlowiseAI/Flowise",
+    "html_url": "https://github.com/FlowiseAI/Flowise",
+    "description": "Build AI Agents, Visually",
+    "stargazers_count": 55614,
+    "forks_count": 25082,
+    "open_issues_count": 1029,
+    "language": "TypeScript",
+    "archived": true,
+    "created_at": "2023-03-31T12:23:09Z",
+    "pushed_at": "2026-08-13T12:38:19Z",
+    "default_branch": "main",
+    "homepage": "https://flowiseai.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "agentic-ai",
+      "agentic-workflow",
+      "agents",
+      "artificial-intelligence",
+      "chatbot",
+      "chatgpt",
+      "javascript",
+      "langchain",
+      "large-language-models",
+      "low-code",
+      "multiagent-systems",
+      "no-code"
+    ],
+    "query": "FlowiseAI/Flowise",
+    "latest_release": {
+      "tag": "flowise@3.1.4",
+      "published_at": "2026-07-29T15:51:25Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/FlowiseAI/Flowise/blob/main/README.md",
+      "blob_sha": "7bda289a24d77ae605a40b91dad7b2ac98a6e636"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "langflow-ai/langflow",
+    "html_url": "https://github.com/langflow-ai/langflow",
+    "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+    "stargazers_count": 157248,
+    "forks_count": 10509,
+    "open_issues_count": 1493,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-02-08T22:28:03Z",
+    "pushed_at": "2026-12-13T01:59:44Z",
+    "default_branch": "main",
+    "homepage": "http://www.langflow.org",
+    "license": "MIT",
+    "topics": [
+      "agents",
+      "chatgpt",
+      "generative-ai",
+      "large-language-models",
+      "multiagent",
+      "react-flow"
+    ],
+    "query": "langflow-ai/langflow",
+    "latest_release": {
+      "tag": "v1.14.0",
+      "published_at": "2026-12-08T23:48:04Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/langflow-ai/langflow/blob/main/README.md",
+      "blob_sha": "0ccd11106f26fd7ba76807e9fe870c4a8f700088"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "n8n-io/n8n",
+    "html_url": "https://github.com/n8n-io/n8n",
+    "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+    "stargazers_count": 214012,
+    "forks_count": 61842,
+    "open_issues_count": 1194,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2019-06-22T09:24:21Z",
+    "pushed_at": "2026-12-13T10:01:44Z",
+    "default_branch": "master",
+    "homepage": "https://n8n.io",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai",
+      "apis",
+      "automation",
+      "cli",
+      "data-flow",
+      "development",
+      "integration-framework",
+      "integrations",
+      "ipaas",
+      "low-code",
+      "low-code-platform",
+      "mcp"
+    ],
+    "query": "n8n-io/n8n",
+    "latest_release": {
+      "tag": "n8n@3.5.6",
+      "published_at": "2026-12-10T08:42:07Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/n8n-io/n8n/blob/master/README.md",
+      "blob_sha": "2d2053d58750e70ca43f946ab75a6ec5d532f87c"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "activepieces/activepieces",
+    "html_url": "https://github.com/activepieces/activepieces",
+    "description": "AI Agents & MCPs & AI Workflow Automation • (~400 MCP servers for AI agents) • AI Automation / AI Agent with MCPs • AI Workflows & AI Agents • MCPs for AI Agents",
+    "stargazers_count": 26053,
+    "forks_count": 4664,
+    "open_issues_count": 915,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2022-12-03T02:52:46Z",
+    "pushed_at": "2026-12-13T10:29:32Z",
+    "default_branch": "main",
+    "homepage": "https://www.activepieces.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agent",
+      "ai-agent-tools",
+      "ai-agents",
+      "ai-agents-framework",
+      "mcp",
+      "mcp-server",
+      "mcp-tools",
+      "mcps",
+      "n8n-alternative",
+      "no-code-automation",
+      "workflow",
+      "workflow-automation"
+    ],
+    "query": "activepieces/activepieces",
+    "latest_release": {
+      "tag": "0.94.0-hotfix.1",
+      "published_at": "2026-12-01T12:39:08Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/activepieces/activepieces/blob/main/README.md",
+      "blob_sha": "a0b8adff34d2909d02480a2ed61a13b4e87a2ce4"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "windmill-labs/windmill",
+    "html_url": "https://github.com/windmill-labs/windmill",
+    "description": "Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and Temporal). Business teams build with AI, engineers control what ships. Open-source alternative to Lovable, Retool and n8n.",
+    "stargazers_count": 19083,
+    "forks_count": 1197,
+    "open_issues_count": 851,
+    "language": "Rust",
+    "archived": false,
+    "created_at": "2022-05-05T02:21:17Z",
+    "pushed_at": "2026-12-13T10:17:43Z",
+    "default_branch": "main",
+    "homepage": "https://windmill.dev",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-agents",
+      "airflow-alternative",
+      "internal-tools",
+      "open-source",
+      "orchestration",
+      "postgresql",
+      "python",
+      "rust",
+      "self-hostable",
+      "self-hosted",
+      "typescript",
+      "vibe-coding"
+    ],
+    "query": "windmill-labs/windmill",
+    "latest_release": {
+      "tag": "v1.908.1",
+      "published_at": "2026-12-12T06:42:46Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/windmill-labs/windmill/blob/main/README.md",
+      "blob_sha": "b7505151d3c748be012b5d7ec541df9bd484a035"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "labring/FastGPT",
+    "html_url": "https://github.com/labring/FastGPT",
+    "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration.",
+    "stargazers_count": 30196,
+    "forks_count": 7388,
+    "open_issues_count": 106,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-02-23T16:53:25Z",
+    "pushed_at": "2026-12-13T05:47:12Z",
+    "default_branch": "main",
+    "homepage": "https://fastgpt.cn",
+    "license": "NOASSERTION",
+    "topics": [
+      "agent",
+      "claude",
+      "deepseek",
+      "llm",
+      "mcp",
+      "nextjs",
+      "openai",
+      "qwen",
+      "rag",
+      "workflow"
+    ],
+    "query": "labring/FastGPT",
+    "latest_release": {
+      "tag": "v4.18.1",
+      "published_at": "2026-12-10T05:00:42Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/labring/FastGPT/blob/main/README.md",
+      "blob_sha": "ea2dfc2e011b33c114ec5cb9a8cba2c35f0dfdd4"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "infiniflow/ragflow",
+    "html_url": "https://github.com/infiniflow/ragflow",
+    "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+    "stargazers_count": 95489,
+    "forks_count": 11602,
+    "open_issues_count": 1212,
+    "language": "Go",
+    "archived": false,
+    "created_at": "2023-12-12T06:13:13Z",
+    "pushed_at": "2026-12-13T09:15:23Z",
+    "default_branch": "main",
+    "homepage": "https://ragflow.io",
+    "license": "Apache-2.0",
+    "topics": [
+      "agent-harness",
+      "agent-native-database",
+      "agentic-ai",
+      "agentic-retrieval",
+      "agentic-search",
+      "ai",
+      "ai-agents",
+      "context-engine",
+      "context-engineering",
+      "context-management",
+      "harness-engineering",
+      "knowledge-compilation"
+    ],
+    "query": "infiniflow/ragflow",
+    "latest_release": {
+      "tag": "v1.1.0",
+      "published_at": "2026-12-07T11:54:31Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/infiniflow/ragflow/blob/main/README.md",
+      "blob_sha": "07c4452c0960e007ccad010fb177a90e5c30d221"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "temporalio/temporal",
+    "html_url": "https://github.com/temporalio/temporal",
+    "description": "Temporal service",
+    "stargazers_count": 25042,
+    "forks_count": 2215,
+    "open_issues_count": 1076,
+    "language": "Go",
+    "archived": false,
+    "created_at": "2019-10-16T22:15:35Z",
+    "pushed_at": "2026-12-13T07:10:45Z",
+    "default_branch": "main",
+    "homepage": "https://docs.temporal.io",
+    "license": "MIT",
+    "topics": [
+      "cronjob-scheduler",
+      "distributed-cron",
+      "distributed-systems",
+      "durable-execution",
+      "golang",
+      "microservice-framework",
+      "microservice-orchestration",
+      "microservices-architecture",
+      "orchestrator",
+      "service-bus",
+      "service-fabric",
+      "workflow-automation"
+    ],
+    "query": "temporalio/temporal",
+    "latest_release": {
+      "tag": "v1.32.3",
+      "published_at": "2026-12-07T22:36:35Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/temporalio/temporal/blob/main/README.md",
+      "blob_sha": "d89e30ebb9863ea82c9203e1e696170ea9484af9"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "dbos-inc/dbos-transact-py",
+    "html_url": "https://github.com/dbos-inc/dbos-transact-py",
+    "description": "Database-Backed Durable Python Workflows",
+    "stargazers_count": 1741,
+    "forks_count": 140,
+    "open_issues_count": 13,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2024-07-19T15:53:44Z",
+    "pushed_at": "2026-12-11T23:50:33Z",
+    "default_branch": "main",
+    "homepage": "https://docs.dbos.dev",
+    "license": "MIT",
+    "topics": [
+      "agentic-workflow",
+      "cronjob-scheduler",
+      "dbos",
+      "durable-execution",
+      "microservice-orchestration",
+      "microservices-orchestration",
+      "orchestration",
+      "postgresql",
+      "python",
+      "sqlite",
+      "workflow-engine",
+      "workflows"
+    ],
+    "query": "dbos-inc/dbos-transact-py",
+    "latest_release": {
+      "tag": "3.7.0",
+      "published_at": "2026-11-24T16:12:12Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/dbos-inc/dbos-transact-py/blob/main/README.md",
+      "blob_sha": "0673b0f91d427905e684b436d8edac0b100e66f1"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "restatedev/restate",
+    "html_url": "https://github.com/restatedev/restate",
+    "description": "Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD.",
+    "stargazers_count": 4818,
+    "forks_count": 264,
+    "open_issues_count": 516,
+    "language": "Rust",
+    "archived": false,
+    "created_at": "2023-01-04T15:03:32Z",
+    "pushed_at": "2026-12-11T15:28:37Z",
+    "default_branch": "main",
+    "homepage": "https://docs.restate.dev",
+    "license": "NOASSERTION",
+    "topics": [
+      "async-await",
+      "cli",
+      "consistent-state",
+      "distributed-systems",
+      "durable-execution",
+      "event-driven",
+      "microservices",
+      "reliable-communication",
+      "serverless",
+      "workflow-engine"
+    ],
+    "query": "restatedev/restate",
+    "latest_release": {
+      "tag": "v1.8.1",
+      "published_at": "2026-10-21T12:31:17Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/restatedev/restate/blob/main/README.md",
+      "blob_sha": "6ef156693eb3452f01e17d4e4e69d9b4fcfa22bb"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "PrefectHQ/prefect",
+    "html_url": "https://github.com/PrefectHQ/prefect",
+    "description": "Prefect is a workflow orchestration framework for building resilient data pipelines in Python.",
+    "stargazers_count": 24324,
+    "forks_count": 2733,
+    "open_issues_count": 827,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2018-06-29T21:59:26Z",
+    "pushed_at": "2026-12-13T08:12:26Z",
+    "default_branch": "main",
+    "homepage": "https://prefect.io",
+    "license": "Apache-2.0",
+    "topics": [
+      "automation",
+      "data",
+      "data-engineering",
+      "data-ops",
+      "data-science",
+      "infrastructure",
+      "ml-ops",
+      "observability",
+      "orchestration",
+      "pipeline",
+      "prefect",
+      "python"
+    ],
+    "query": "PrefectHQ/prefect",
+    "latest_release": {
+      "tag": "3.9.8",
+      "published_at": "2026-12-10T21:46:37Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/PrefectHQ/prefect/blob/main/README.md",
+      "blob_sha": "95f2bfa8a02f6bf45ed4ee32e1db57dba73b035d"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "dagster-io/dagster",
+    "html_url": "https://github.com/dagster-io/dagster",
+    "description": "An orchestration platform for the development, production, and observation of data assets.",
+    "stargazers_count": 16543,
+    "forks_count": 2477,
+    "open_issues_count": 2631,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2018-04-30T16:30:04Z",
+    "pushed_at": "2026-12-12T18:06:04Z",
+    "default_branch": "master",
+    "homepage": "https://dagster.io",
+    "license": "Apache-2.0",
+    "topics": [
+      "analytics",
+      "dagster",
+      "data-engineering",
+      "data-integration",
+      "data-orchestrator",
+      "data-pipelines",
+      "data-science",
+      "etl",
+      "metadata",
+      "mlops",
+      "orchestration",
+      "python"
+    ],
+    "query": "dagster-io/dagster",
+    "latest_release": {
+      "tag": "1.13.33",
+      "published_at": "2026-12-10T17:41:41Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/dagster-io/dagster/blob/master/README.md",
+      "blob_sha": "93aed1dec84d15801939d969d284f84ccd145143"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "apache/airflow",
+    "html_url": "https://github.com/apache/airflow",
+    "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+    "stargazers_count": 47916,
+    "forks_count": 18577,
+    "open_issues_count": 2229,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2015-04-13T18:04:58Z",
+    "pushed_at": "2026-12-13T06:34:53Z",
+    "default_branch": "main",
+    "homepage": "https://airflow.apache.org/",
+    "license": "Apache-2.0",
+    "topics": [
+      "airflow",
+      "apache",
+      "apache-airflow",
+      "automation",
+      "dag",
+      "data-engineering",
+      "data-integration",
+      "data-orchestrator",
+      "data-pipelines",
+      "data-science",
+      "elt",
+      "etl"
+    ],
+    "query": "apache/airflow",
+    "latest_release": {
+      "tag": "3.4.0",
+      "published_at": "2026-11-06T13:08:22Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/apache/airflow/blob/main/README.md",
+      "blob_sha": "c3ba5419ec12f7ae4bfe76bfa38dd5d7dd775844"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "statelyai/xstate",
+    "html_url": "https://github.com/statelyai/xstate",
+    "description": "State machines, statecharts, and actors for complex logic",
+    "stargazers_count": 30643,
+    "forks_count": 1441,
+    "open_issues_count": 87,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2015-09-14T15:04:15Z",
+    "pushed_at": "2026-12-13T07:16:44Z",
+    "default_branch": "next",
+    "homepage": "https://stately.ai/docs",
+    "license": "MIT",
+    "topics": [
+      "actor-model",
+      "background-jobs",
+      "finite-state-machine",
+      "fsm",
+      "interpreter",
+      "javascript",
+      "orchestration",
+      "reactive",
+      "scxml",
+      "state",
+      "state-machine",
+      "state-machines"
+    ],
+    "query": "statelyai/xstate",
+    "latest_release": {
+      "tag": "xstate@5.33.5",
+      "published_at": "2026-12-06T10:33:42Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/statelyai/xstate/blob/next/README.md",
+      "blob_sha": "41f704518bb6d42c6e5eaf1fe472c76c63a8933c"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "open-webui/open-webui",
+    "html_url": "https://github.com/open-webui/open-webui",
+    "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
+    "stargazers_count": 160945,
+    "forks_count": 23329,
+    "open_issues_count": 244,
+    "language": "Svelte",
+    "archived": false,
+    "created_at": "2023-10-06T22:08:27Z",
+    "pushed_at": "2026-12-13T10:12:06Z",
+    "default_branch": "main",
+    "homepage": "https://openwebui.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai",
+      "llm",
+      "llm-ui",
+      "llm-webui",
+      "llms",
+      "mcp",
+      "ollama",
+      "ollama-webui",
+      "open-webui",
+      "openai",
+      "openapi",
+      "rag"
+    ],
+    "query": "open-webui/open-webui",
+    "latest_release": {
+      "tag": "v0.14.0",
+      "published_at": "2026-12-07T23:23:39Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/open-webui/open-webui/blob/main/README.md",
+      "blob_sha": "f2262f90c1de38190e3399919f162d53527a576a"
+    },
+    "group": "workbench"
+  },
+  {
+    "query": "lobe-chat/lobe-chat",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "workbench"
+  },
+  {
+    "full_name": "Mintplex-Labs/anything-llm",
+    "html_url": "https://github.com/Mintplex-Labs/anything-llm",
+    "description": "Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience ",
+    "stargazers_count": 69169,
+    "forks_count": 7849,
+    "open_issues_count": 316,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2023-06-04T02:29:14Z",
+    "pushed_at": "2026-12-11T23:49:48Z",
+    "default_branch": "master",
+    "homepage": "https://anythingllm.com",
+    "license": "MIT",
+    "topics": [
+      "agent-computer",
+      "agent-harness",
+      "agent-orchestration",
+      "agentic-ai",
+      "agentic-workflow",
+      "ai-agents",
+      "computer-use",
+      "hermes-agent",
+      "llm",
+      "local-ai",
+      "localai",
+      "multimodal"
+    ],
+    "query": "Mintplex-Labs/anything-llm",
+    "latest_release": {
+      "tag": "v1.21.0",
+      "published_at": "2026-12-11T01:11:55Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/Mintplex-Labs/anything-llm/blob/master/README.md",
+      "blob_sha": "f157522ae41a6ecfc99a4fd7ed466c7bfebc04f5"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "janhq/jan",
+    "html_url": "https://github.com/janhq/jan",
+    "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+    "stargazers_count": 46631,
+    "forks_count": 3353,
+    "open_issues_count": 614,
+    "language": "Rust",
+    "archived": false,
+    "created_at": "2023-08-17T02:17:10Z",
+    "pushed_at": "2026-11-23T07:01:13Z",
+    "default_branch": "main",
+    "homepage": "https://jan.ai/",
+    "license": "NOASSERTION",
+    "topics": [
+      "chatgpt",
+      "gpt",
+      "llamacpp",
+      "llm",
+      "localai",
+      "open-source",
+      "self-hosted",
+      "tauri"
+    ],
+    "query": "janhq/jan",
+    "latest_release": {
+      "tag": "v0.8.8",
+      "published_at": "2026-10-28T03:31:54Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/janhq/jan/blob/main/README.md",
+      "blob_sha": "3df69d83a5c522ac6ff3b3ecedabca8186d12e4a"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "LibreChat-AI/LibreChat",
+    "html_url": "https://github.com/LibreChat-AI/LibreChat",
+    "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
+    "stargazers_count": 48155,
+    "forks_count": 9938,
+    "open_issues_count": 1048,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-02-12T01:06:52Z",
+    "pushed_at": "2026-12-13T10:42:54Z",
+    "default_branch": "main",
+    "homepage": "https://librechat.ai/",
+    "license": "MIT",
+    "topics": [
+      "agentic-ai",
+      "ai",
+      "ai-agents",
+      "anthropic",
+      "artificial-intelligence",
+      "claude",
+      "deepseek",
+      "gemini",
+      "generative-ai",
+      "librechat",
+      "llm",
+      "llm-ui"
+    ],
+    "query": "danny-avila/LibreChat",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/LibreChat-AI/LibreChat/blob/main/README.md",
+      "blob_sha": "a3a13963d8044a77ce81c4a55aa57420b691aff9"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "continuedev/continue",
+    "html_url": "https://github.com/continuedev/continue",
+    "description": "open-source coding agent",
+    "stargazers_count": 36666,
+    "forks_count": 5635,
+    "open_issues_count": 877,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-05-24T03:39:39Z",
+    "pushed_at": "2026-12-09T10:05:43Z",
+    "default_branch": "main",
+    "homepage": "https://continue.dev",
+    "license": "Apache-2.0",
+    "topics": [
+      "agent",
+      "ai",
+      "cli",
+      "developer-tools",
+      "open-source"
+    ],
+    "query": "continuedev/continue",
+    "latest_release": {
+      "tag": "v2.0.0-vscode",
+      "published_at": "2026-06-19T00:24:01Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/continuedev/continue/blob/main/README.md",
+      "blob_sha": "66477d92b4cdb8772a74e28852cef31cd37019e4"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "cline/cline",
+    "html_url": "https://github.com/cline/cline",
+    "description": "Autonomous coding agent as an SDK, IDE extension, or CLI assistant.",
+    "stargazers_count": 72220,
+    "forks_count": 8107,
+    "open_issues_count": 1893,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2024-07-06T07:28:10Z",
+    "pushed_at": "2026-12-13T10:31:22Z",
+    "default_branch": "main",
+    "homepage": "https://cline.bot",
+    "license": "Apache-2.0",
+    "topics": [],
+    "query": "cline/cline",
+    "latest_release": {
+      "tag": "v4.1.28",
+      "published_at": "2026-11-26T09:57:49Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/cline/cline/blob/main/README.md",
+      "blob_sha": "1b870599c7e12943b5a71b69c975744d61cbc25a"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "OpenHands/OpenHands",
+    "html_url": "https://github.com/OpenHands/OpenHands",
+    "description": "🙌 OpenHands: AI-Driven Development",
+    "stargazers_count": 95458,
+    "forks_count": 12828,
+    "open_issues_count": 1391,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2024-03-13T03:33:31Z",
+    "pushed_at": "2026-12-13T10:44:33Z",
+    "default_branch": "main",
+    "homepage": "https://openhands.dev",
+    "license": "MIT",
+    "topics": [
+      "agent",
+      "artificial-intelligence",
+      "chatgpt",
+      "claude-ai",
+      "cli",
+      "developer-tools",
+      "gpt",
+      "llm",
+      "openai"
+    ],
+    "query": "All-Hands-AI/OpenHands",
+    "latest_release": {
+      "tag": "v1.54.0",
+      "published_at": "2026-12-12T19:42:56Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/OpenHands/OpenHands/blob/main/README.md",
+      "blob_sha": "bae2ad91476706138bb927f3207d627cda42864c"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "BerriAI/litellm",
+    "html_url": "https://github.com/BerriAI/litellm",
+    "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+    "stargazers_count": 65020,
+    "forks_count": 14031,
+    "open_issues_count": 6346,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-07-27T00:09:52Z",
+    "pushed_at": "2026-12-13T10:44:31Z",
+    "default_branch": "main",
+    "homepage": "https://docs.litellm.ai/docs/",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-gateway",
+      "anthropic",
+      "azure-openai",
+      "bedrock",
+      "gateway",
+      "langchain",
+      "litellm",
+      "llm",
+      "llm-gateway",
+      "llmops",
+      "mcp-gateway",
+      "openai"
+    ],
+    "query": "BerriAI/litellm",
+    "latest_release": {
+      "tag": "v1.113.4",
+      "published_at": "2026-12-13T04:22:53Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/BerriAI/litellm/blob/main/README.md",
+      "blob_sha": "8ca2982e3c54e93592b337e0763711bcd48834ed"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "ollama/ollama",
+    "html_url": "https://github.com/ollama/ollama",
+    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+    "stargazers_count": 190043,
+    "forks_count": 19587,
+    "open_issues_count": 5135,
+    "language": "Go",
+    "archived": false,
+    "created_at": "2023-06-26T19:39:32Z",
+    "pushed_at": "2026-12-13T08:14:30Z",
+    "default_branch": "main",
+    "homepage": "https://ollama.com",
+    "license": "MIT",
+    "topics": [
+      "deepseek",
+      "gemma",
+      "glm",
+      "go",
+      "golang",
+      "gpt-oss",
+      "llama",
+      "llm",
+      "llms",
+      "minimax",
+      "mistral",
+      "muse"
+    ],
+    "query": "ollama/ollama",
+    "latest_release": {
+      "tag": "v0.40.22",
+      "published_at": "2026-12-05T16:41:42Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/ollama/ollama/blob/main/README.md",
+      "blob_sha": "2a7dd787dc04fad1536797c7a64f9c3d85fa0782"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "ggml-org/llama.cpp",
+    "html_url": "https://github.com/ggml-org/llama.cpp",
+    "description": "LLM inference in C/C++",
+    "stargazers_count": 139065,
+    "forks_count": 27113,
+    "open_issues_count": 3076,
+    "language": "C++",
+    "archived": false,
+    "created_at": "2023-03-10T18:58:00Z",
+    "pushed_at": "2026-12-13T09:58:14Z",
+    "default_branch": "master",
+    "homepage": "https://llama.app",
+    "license": "MIT",
+    "topics": [
+      "ggml"
+    ],
+    "query": "ggml-org/llama.cpp",
+    "latest_release": {
+      "tag": "v1.1.1",
+      "published_at": "2026-12-04T08:21:49Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
+      "blob_sha": "226854cd2cd0aeed389ad71a0acea5083362e0ab"
+    },
+    "group": "workbench"
+  },
+  {
+    "query": "mlx-explore/mlx-lm",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "workbench"
+  },
+  {
+    "full_name": "vllm-project/vllm",
+    "html_url": "https://github.com/vllm-project/vllm",
+    "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+    "stargazers_count": 98766,
+    "forks_count": 26127,
+    "open_issues_count": 12341,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-02-09T11:23:20Z",
+    "pushed_at": "2026-12-13T10:38:37Z",
+    "default_branch": "main",
+    "homepage": "https://vllm.ai",
+    "license": "Apache-2.0",
+    "topics": [
+      "amd",
+      "blackwell",
+      "cuda",
+      "deepseek",
+      "deepseek-v3",
+      "gpt",
+      "gpt-oss",
+      "inference",
+      "kimi",
+      "llama",
+      "llm",
+      "llm-serving"
+    ],
+    "query": "vllm-project/vllm",
+    "latest_release": {
+      "tag": "v0.35.0",
+      "published_at": "2026-12-08T11:07:57Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/vllm-project/vllm/blob/main/README.md",
+      "blob_sha": "d01261427d0535d9e8f2494f1fc6704e6488bbf4"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "langfuse/langfuse",
+    "html_url": "https://github.com/langfuse/langfuse",
+    "description": "🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open platform for every AI call and every agent. Self-host or use Langfuse Cloud.",
+    "stargazers_count": 38535,
+    "forks_count": 4458,
+    "open_issues_count": 1359,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-05-18T17:47:09Z",
+    "pushed_at": "2026-12-13T06:09:02Z",
+    "default_branch": "main",
+    "homepage": "https://langfuse.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-gateway",
+      "analytics",
+      "evaluation",
+      "gateway",
+      "langchain",
+      "large-language-models",
+      "llama-index",
+      "llm",
+      "llm-evaluation",
+      "llm-gateway",
+      "llm-observability",
+      "llmops"
+    ],
+    "query": "langfuse/langfuse",
+    "latest_release": {
+      "tag": "v4.98.0",
+      "published_at": "2026-12-11T21:49:19Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/langfuse/langfuse/blob/main/README.md",
+      "blob_sha": "69740e1cd84ec0c7790187a27483eee406c975a2"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "Arize-ai/phoenix",
+    "html_url": "https://github.com/Arize-ai/phoenix",
+    "description": "AI Observability & Evaluation",
+    "stargazers_count": 12639,
+    "forks_count": 1385,
+    "open_issues_count": 1262,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2022-11-09T23:44:35Z",
+    "pushed_at": "2026-12-12T12:10:22Z",
+    "default_branch": "main",
+    "homepage": "https://arize.com/docs/phoenix",
+    "license": "NOASSERTION",
+    "topics": [
+      "agents",
+      "ai-monitoring",
+      "ai-observability",
+      "aiengineering",
+      "anthropic",
+      "datasets",
+      "evals",
+      "langchain",
+      "llamaindex",
+      "llm-eval",
+      "llm-evaluation",
+      "llmops"
+    ],
+    "query": "Arize-ai/phoenix",
+    "latest_release": {
+      "tag": "arize-phoenix-evals-v5.0.0",
+      "published_at": "2026-12-12T10:47:19Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/Arize-ai/phoenix/blob/main/README.md",
+      "blob_sha": "1c1fdb32123b2bbe342ffcb5ee349c4177df16b4"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "promptfoo/promptfoo",
+    "html_url": "https://github.com/promptfoo/promptfoo",
+    "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+    "stargazers_count": 28309,
+    "forks_count": 3015,
+    "open_issues_count": 1121,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-04-28T15:48:49Z",
+    "pushed_at": "2026-12-13T10:45:41Z",
+    "default_branch": "main",
+    "homepage": "https://promptfoo.dev",
+    "license": "MIT",
+    "topics": [
+      "ci",
+      "ci-cd",
+      "cicd",
+      "evaluation",
+      "evaluation-framework",
+      "llm",
+      "llm-eval",
+      "llm-evaluation",
+      "llm-evaluation-framework",
+      "llmops",
+      "pentesting",
+      "prompt-engineering"
+    ],
+    "query": "promptfoo/promptfoo",
+    "latest_release": {
+      "tag": "0.128.0",
+      "published_at": "2026-12-13T07:33:50Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/promptfoo/promptfoo/blob/main/README.md",
+      "blob_sha": "2a56017c2609e3a92d7d5539147c9c7e620a3420"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "mlflow/mlflow",
+    "html_url": "https://github.com/mlflow/mlflow",
+    "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+    "stargazers_count": 29208,
+    "forks_count": 6738,
+    "open_issues_count": 1930,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2018-06-05T16:05:58Z",
+    "pushed_at": "2026-12-13T10:36:56Z",
+    "default_branch": "master",
+    "homepage": "https://mlflow.org",
+    "license": "Apache-2.0",
+    "topics": [
+      "agentops",
+      "agents",
+      "ai",
+      "ai-governance",
+      "apache-spark",
+      "evaluation",
+      "langchain",
+      "llm-evaluation",
+      "llm-observability",
+      "llmops",
+      "machine-learning",
+      "mlflow"
+    ],
+    "query": "mlflow/mlflow",
+    "latest_release": {
+      "tag": "v3.18.1",
+      "published_at": "2026-12-09T06:45:37Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/mlflow/mlflow/blob/master/README.md",
+      "blob_sha": "06ee84213350ca0d24d71b0df65ac547e290679c"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "confident-ai/deepeval",
+    "html_url": "https://github.com/confident-ai/deepeval",
+    "description": "The LLM Evaluation Framework",
+    "stargazers_count": 20214,
+    "forks_count": 2414,
+    "open_issues_count": 1082,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2023-08-10T05:35:04Z",
+    "pushed_at": "2026-12-12T00:46:03Z",
+    "default_branch": "main",
+    "homepage": "https://deepeval.com",
+    "license": "Apache-2.0",
+    "topics": [
+      "evaluation-framework",
+      "evaluation-metrics",
+      "llm-evaluation",
+      "llm-evaluation-framework",
+      "llm-evaluation-metrics",
+      "python"
+    ],
+    "query": "confident-ai/deepeval",
+    "latest_release": {
+      "tag": "python-v4.2.4",
+      "published_at": "2026-09-22T16:36:00Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/confident-ai/deepeval/blob/main/README.md",
+      "blob_sha": "f2efc9d0c81cb34bbe92a40d4d0dd1462e2c6e48"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "modelcontextprotocol/python-sdk",
+    "html_url": "https://github.com/modelcontextprotocol/python-sdk",
+    "description": "The official Python SDK for Model Context Protocol servers and clients",
+    "stargazers_count": 25142,
+    "forks_count": 4239,
+    "open_issues_count": 207,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2024-09-24T21:01:35Z",
+    "pushed_at": "2026-12-12T11:10:49Z",
+    "default_branch": "main",
+    "homepage": "https://py.sdk.modelcontextprotocol.io/",
+    "license": "MIT",
+    "topics": [
+      "mcp",
+      "mcp-client",
+      "mcp-server",
+      "python"
+    ],
+    "query": "modelcontextprotocol/python-sdk",
+    "latest_release": {
+      "tag": "v2.3.0",
+      "published_at": "2026-10-02T22:02:27Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/modelcontextprotocol/python-sdk/blob/main/README.md",
+      "blob_sha": "50ea0ed227b72de82917d67d678d1d24783ab2e9"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "modelcontextprotocol/servers",
+    "html_url": "https://github.com/modelcontextprotocol/servers",
+    "description": "Model Context Protocol Reference Servers",
+    "stargazers_count": 92809,
+    "forks_count": 12065,
+    "open_issues_count": 13,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2024-11-19T01:10:17Z",
+    "pushed_at": "2026-12-13T09:08:17Z",
+    "default_branch": "main",
+    "homepage": "https://modelcontextprotocol.io",
+    "license": "NOASSERTION",
+    "topics": [],
+    "query": "modelcontextprotocol/servers",
+    "latest_release": {
+      "tag": "v2.8.0",
+      "published_at": "2026-12-11T08:00:33Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/modelcontextprotocol/servers/blob/main/README.md",
+      "blob_sha": "93219eea1b689f9214fd79876946042635ee7ab8"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "humanlayer/humanlayer",
+    "html_url": "https://github.com/humanlayer/humanlayer",
+    "description": "multiplayer coding agent workspace",
+    "stargazers_count": 13037,
+    "forks_count": 1114,
+    "open_issues_count": 38,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2024-08-05T21:26:44Z",
+    "pushed_at": "2026-12-06T20:36:41Z",
+    "default_branch": "main",
+    "homepage": "https://humanlayer.dev/code",
+    "license": "Apache-2.0",
+    "topics": [
+      "agents",
+      "ai",
+      "amp",
+      "claude-code",
+      "codex",
+      "human-in-the-loop",
+      "humanlayer",
+      "llm",
+      "llms",
+      "opencode"
+    ],
+    "query": "humanlayer/humanlayer",
+    "latest_release": {
+      "tag": "pro-0.20.0",
+      "published_at": "2025-12-23T05:08:05Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/humanlayer/humanlayer/blob/main/README.md",
+      "blob_sha": "21d8a2be07867eb1f49b61b005dabb6ac0c933aa"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "google-ai-edge/mediapipe",
+    "html_url": "https://github.com/google-ai-edge/mediapipe",
+    "description": "Cross-platform, customizable ML solutions for live and streaming media.",
+    "stargazers_count": 38140,
+    "forks_count": 6275,
+    "open_issues_count": 227,
+    "language": "C++",
+    "archived": false,
+    "created_at": "2019-06-13T19:16:41Z",
+    "pushed_at": "2026-12-12T01:32:32Z",
+    "default_branch": "master",
+    "homepage": "https://ai.google.dev/edge/mediapipe",
+    "license": "Apache-2.0",
+    "topics": [
+      "android",
+      "audio-processing",
+      "c-plus-plus",
+      "calculator",
+      "computer-vision",
+      "deep-learning",
+      "framework",
+      "graph-based",
+      "graph-framework",
+      "inference",
+      "machine-learning",
+      "mediapipe"
+    ],
+    "query": "google-ai-edge/mediapipe",
+    "latest_release": {
+      "tag": "v1.4.0",
+      "published_at": "2026-12-11T22:40:42Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/google-ai-edge/mediapipe/blob/master/README.md",
+      "blob_sha": "746f32d0d9d77200be506f50a8afcb812b1314ec"
+    },
+    "group": "workbench"
+  },
+  {
+    "query": "stanfordnmbl/opencap-app",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "workbench"
+  },
+  {
+    "full_name": "opensim-org/opensim-core",
+    "html_url": "https://github.com/opensim-org/opensim-core",
+    "description": "SimTK OpenSim C++ libraries and command-line applications, and Java/Python wrapping.",
+    "stargazers_count": 1179,
+    "forks_count": 420,
+    "open_issues_count": 387,
+    "language": "C++",
+    "archived": false,
+    "created_at": "2014-06-12T16:57:56Z",
+    "pushed_at": "2026-12-13T06:38:54Z",
+    "default_branch": "main",
+    "homepage": "https://opensim.stanford.edu",
+    "license": "Apache-2.0",
+    "topics": [
+      "biological-simulations",
+      "biomechanics",
+      "computational-biology",
+      "computational-science",
+      "engineering",
+      "musculoskeletal-models",
+      "science",
+      "simulation"
+    ],
+    "query": "opensim-org/opensim-core",
+    "latest_release": {
+      "tag": "4.6",
+      "published_at": "2026-07-09T16:13:14Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/opensim-org/opensim-core/blob/main/README.md",
+      "blob_sha": "bd4f7487ba457bf009fe7b1ef8143e118b6e6619"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "MyoHub/myosuite",
+    "html_url": "https://github.com/MyoHub/myosuite",
+    "description": "MyoSuite is a collection of environments/tasks to be solved by musculoskeletal models simulated with the MuJoCo physics engine and wrapped in the OpenAI gym API. ",
+    "stargazers_count": 1322,
+    "forks_count": 191,
+    "open_issues_count": 89,
+    "language": "Python",
+    "archived": false,
+    "created_at": "2021-11-17T14:34:44Z",
+    "pushed_at": "2026-12-13T01:32:17Z",
+    "default_branch": "main",
+    "homepage": "https://www.myosuite.org",
+    "license": "Apache-2.0",
+    "topics": [
+      "machine-learning",
+      "motor-control",
+      "mujoco",
+      "musculoskeletal"
+    ],
+    "query": "facebookresearch/myosuite",
+    "latest_release": {
+      "tag": "v3.1.0",
+      "published_at": "2026-11-11T12:56:34Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/MyoHub/myosuite/blob/main/README.md",
+      "blob_sha": "7d2bd127541168076dc5472959d06a02c885c65d"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "google-deepmind/mujoco",
+    "html_url": "https://github.com/google-deepmind/mujoco",
+    "description": "Multi-Joint dynamics with Contact. A general purpose physics simulator.",
+    "stargazers_count": 18949,
+    "forks_count": 2290,
+    "open_issues_count": 483,
+    "language": "C++",
+    "archived": false,
+    "created_at": "2021-08-27T12:25:48Z",
+    "pushed_at": "2026-12-12T17:59:42Z",
+    "default_branch": "main",
+    "homepage": "https://mujoco.org",
+    "license": "Apache-2.0",
+    "topics": [
+      "mujoco",
+      "physics",
+      "robotics"
+    ],
+    "query": "google-deepmind/mujoco",
+    "latest_release": {
+      "tag": "4.1.0",
+      "published_at": "2026-12-01T16:22:28Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/google-deepmind/mujoco/blob/main/README.md",
+      "blob_sha": "b7db970abdee94aa60d4f9c171b6f982e100ea48"
+    },
+    "group": "workbench"
+  },
+  {
+    "full_name": "shadcn-ui/ui",
+    "html_url": "https://github.com/shadcn-ui/ui",
+    "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+    "stargazers_count": 130519,
+    "forks_count": 11418,
+    "open_issues_count": 1802,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-01-04T12:43:27Z",
+    "pushed_at": "2026-12-10T16:15:37Z",
+    "default_branch": "main",
+    "homepage": "https://ui.shadcn.com",
+    "license": "MIT",
+    "topics": [
+      "ai",
+      "base-ui",
+      "components",
+      "gen-ui",
+      "generative-ai",
+      "generative-ui",
+      "laravel",
+      "nextjs",
+      "radix-ui",
+      "react",
+      "react-aria",
+      "react-aria-components"
+    ],
+    "query": "shadcn-ui/ui",
+    "latest_release": {
+      "tag": "shadcn@4.24.1",
+      "published_at": "2026-12-04T12:07:21Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/shadcn-ui/ui/blob/main/README.md",
+      "blob_sha": "35657b37e0ef00aa7b477896d51a8fd0d5af8f49"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "radix-ui/primitives",
+    "html_url": "https://github.com/radix-ui/primitives",
+    "description": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+    "stargazers_count": 19782,
+    "forks_count": 1377,
+    "open_issues_count": 245,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2020-06-19T13:23:22Z",
+    "pushed_at": "2026-12-13T04:37:27Z",
+    "default_branch": "main",
+    "homepage": "https://radix-ui.com/primitives",
+    "license": "MIT",
+    "topics": [
+      "accessibility",
+      "colors",
+      "component-library",
+      "design-systems",
+      "radix-ui",
+      "react",
+      "ui",
+      "ui-components",
+      "ui-kit"
+    ],
+    "query": "radix-ui/primitives",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/radix-ui/primitives/blob/main/README.md",
+      "blob_sha": "1c9ac6cbfea839808d9bd0390389b09ffafb82d2"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "radix-ui/themes",
+    "html_url": "https://github.com/radix-ui/themes",
+    "description": "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.",
+    "stargazers_count": 8925,
+    "forks_count": 351,
+    "open_issues_count": 168,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2023-06-15T12:21:08Z",
+    "pushed_at": "2026-04-11T18:39:15Z",
+    "default_branch": "main",
+    "homepage": "https://radix-ui.com/themes",
+    "license": "MIT",
+    "topics": [
+      "accessibility",
+      "colors",
+      "component-library",
+      "design-systems",
+      "radix-ui",
+      "react",
+      "theme-development",
+      "themes",
+      "ui",
+      "ui-components",
+      "ui-kit"
+    ],
+    "query": "radix-ui/themes",
+    "latest_release": {
+      "tag": "3.3.0",
+      "published_at": "2026-01-31T01:07:06Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/radix-ui/themes/blob/main/README.md",
+      "blob_sha": "38b190705ecf09bd3a7aa04915a9e2a9c1c7b6ef"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "mui/material-ui",
+    "html_url": "https://github.com/mui/material-ui",
+    "description": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+    "stargazers_count": 99484,
+    "forks_count": 32435,
+    "open_issues_count": 1529,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2014-08-18T19:11:54Z",
+    "pushed_at": "2026-12-13T09:16:19Z",
+    "default_branch": "master",
+    "homepage": "https://mui.com/material-ui/",
+    "license": "MIT",
+    "topics": [
+      "design-system",
+      "material-design",
+      "material-ui",
+      "react",
+      "react-components"
+    ],
+    "query": "mui/material-ui",
+    "latest_release": {
+      "tag": "v9.6.0",
+      "published_at": "2026-11-23T09:34:56Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/mui/material-ui/blob/master/README.md",
+      "blob_sha": "1f8bbeb08757fe16022073765837af875c903fcd"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "ant-design/ant-design",
+    "html_url": "https://github.com/ant-design/ant-design",
+    "description": "An enterprise-class UI design language and React UI library",
+    "stargazers_count": 100572,
+    "forks_count": 54600,
+    "open_issues_count": 1182,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2015-04-24T15:37:24Z",
+    "pushed_at": "2026-12-13T07:11:25Z",
+    "default_branch": "master",
+    "homepage": "https://ant.design",
+    "license": "MIT",
+    "topics": [
+      "ant-design",
+      "antd",
+      "design-systems",
+      "react",
+      "typescript",
+      "ui-kit",
+      "ui-library"
+    ],
+    "query": "ant-design/ant-design",
+    "latest_release": {
+      "tag": "6.7.3",
+      "published_at": "2026-12-07T08:22:53Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/ant-design/ant-design/blob/master/README.md",
+      "blob_sha": "ee4de47750d788dd1e720a5d5967f6580b314116"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "microsoft/fluentui",
+    "html_url": "https://github.com/microsoft/fluentui",
+    "description": "Fluent UI web represents a collection of utilities, React components, and web components for building web applications.",
+    "stargazers_count": 20473,
+    "forks_count": 2982,
+    "open_issues_count": 772,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2016-06-06T15:03:44Z",
+    "pushed_at": "2026-12-13T09:33:47Z",
+    "default_branch": "master",
+    "homepage": "https://react.fluentui.dev",
+    "license": "NOASSERTION",
+    "topics": [
+      "components",
+      "fluent",
+      "microsoft",
+      "office-ui-fabric",
+      "react",
+      "react-components"
+    ],
+    "query": "microsoft/fluentui",
+    "latest_release": {
+      "tag": "@fluentui/web-components_v3.2.2",
+      "published_at": "2026-11-25T01:42:12Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/microsoft/fluentui/blob/master/README.md",
+      "blob_sha": "f57e18143be43e7b82242b129b9cc7597046f272"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "carbon-design-system/carbon",
+    "html_url": "https://github.com/carbon-design-system/carbon",
+    "description": "A design system built by IBM",
+    "stargazers_count": 9691,
+    "forks_count": 2333,
+    "open_issues_count": 1170,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2017-03-13T14:23:59Z",
+    "pushed_at": "2026-12-12T14:13:44Z",
+    "default_branch": "main",
+    "homepage": "https://www.carbondesignsystem.com",
+    "license": "Apache-2.0",
+    "topics": [
+      "design-system",
+      "hacktoberfest",
+      "javascript",
+      "react",
+      "scss"
+    ],
+    "query": "carbon-design-system/carbon",
+    "latest_release": {
+      "tag": "v11.122.1",
+      "published_at": "2026-12-03T22:37:49Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/carbon-design-system/carbon/blob/main/README.md",
+      "blob_sha": "f8db2b80a8e14257ce61715822b141d81049f3ad"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "Shopify/polaris-react-archive",
+    "html_url": "https://github.com/Shopify/polaris-react-archive",
+    "description": "Shopify's Polaris Design System - React implementation (Deprecated)",
+    "stargazers_count": 6144,
+    "forks_count": 1243,
+    "open_issues_count": 46,
+    "language": "TypeScript",
+    "archived": true,
+    "created_at": "2017-04-20T18:26:34Z",
+    "pushed_at": "2026-09-11T19:54:08Z",
+    "default_branch": "main",
+    "homepage": "https://shopify.github.io/polaris-react-archive/",
+    "license": "NOASSERTION",
+    "topics": [
+      "component-library",
+      "design-system",
+      "design-systems",
+      "design-tokens",
+      "figma-plugin",
+      "icons",
+      "react",
+      "shopify-polaris",
+      "typescript",
+      "vscode-extension"
+    ],
+    "query": "Shopify/polaris",
+    "latest_release": {
+      "tag": "@shopify/polaris@13.9.5",
+      "published_at": "2025-03-26T17:16:31Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/Shopify/polaris-react-archive/blob/main/README.md",
+      "blob_sha": "36c92545fa4b99642e9987769e33b2e694ab7e0a"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "primer/css",
+    "html_url": "https://github.com/primer/css",
+    "description": "Primer is GitHub's design system. This is the CSS implementation",
+    "stargazers_count": 13068,
+    "forks_count": 1291,
+    "open_issues_count": 10,
+    "language": "SCSS",
+    "archived": false,
+    "created_at": "2015-03-19T23:31:21Z",
+    "pushed_at": "2026-12-13T05:34:47Z",
+    "default_branch": "main",
+    "homepage": "https://primer.style/css",
+    "license": "MIT",
+    "topics": [
+      "css",
+      "design-system",
+      "design-systems",
+      "framework",
+      "meta",
+      "primer",
+      "primer-css",
+      "sass",
+      "styleguide",
+      "ui-components"
+    ],
+    "query": "primer/css",
+    "latest_release": {
+      "tag": "v22.3.0",
+      "published_at": "2026-06-17T18:45:15Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/primer/css/blob/main/README.md",
+      "blob_sha": "d518d1a09f3ba8cce9a5c13347c0e3dc1f5e3a55"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "primer/primitives",
+    "html_url": "https://github.com/primer/primitives",
+    "description": "Color, typography, and spacing primitives in json.",
+    "stargazers_count": 425,
+    "forks_count": 69,
+    "open_issues_count": 14,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2018-04-05T22:25:02Z",
+    "pushed_at": "2026-12-10T07:09:00Z",
+    "default_branch": "main",
+    "homepage": "https://primer.style/primitives",
+    "license": "MIT",
+    "topics": [
+      "design-system",
+      "design-tokens",
+      "style-dictionary"
+    ],
+    "query": "primer/primitives",
+    "latest_release": {
+      "tag": "@primer/primitives@11.10.1",
+      "published_at": "2026-12-07T15:27:04Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/primer/primitives/blob/main/README.md",
+      "blob_sha": "04cefecdefca4d37e74485172bc6648259cd80cb"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "primer/react",
+    "html_url": "https://github.com/primer/react",
+    "description": "An implementation of GitHub's Primer Design System using React",
+    "stargazers_count": 3954,
+    "forks_count": 747,
+    "open_issues_count": 249,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2018-02-17T00:09:05Z",
+    "pushed_at": "2026-12-12T19:07:26Z",
+    "default_branch": "main",
+    "homepage": "https://primer.style/product/getting-started/react/",
+    "license": "MIT",
+    "topics": [
+      "component-library",
+      "design-system",
+      "primer",
+      "react"
+    ],
+    "query": "primer/react",
+    "latest_release": {
+      "tag": "@primer/react@38.49.0",
+      "published_at": "2026-12-10T11:57:20Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/primer/react/blob/main/README.md",
+      "blob_sha": "946a3d98763008ec2976204de5f3540ab024d90e"
+    },
+    "group": "design"
+  },
+  {
+    "query": "atlassian-labs/atlaskit-mk-2",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "design"
+  },
+  {
+    "full_name": "tailwindlabs/tailwindcss",
+    "html_url": "https://github.com/tailwindlabs/tailwindcss",
+    "description": "A utility-first CSS framework for rapid UI development.",
+    "stargazers_count": 99153,
+    "forks_count": 6182,
+    "open_issues_count": 148,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2017-10-06T14:59:14Z",
+    "pushed_at": "2026-12-09T17:44:28Z",
+    "default_branch": "main",
+    "homepage": "https://tailwindcss.com/",
+    "license": "MIT",
+    "topics": [
+      "css",
+      "css-framework",
+      "functional-css",
+      "postcss",
+      "responsive",
+      "tailwindcss",
+      "utility-classes"
+    ],
+    "query": "tailwindlabs/tailwindcss",
+    "latest_release": {
+      "tag": "v4.3.5",
+      "published_at": "2026-11-06T15:05:05Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/tailwindlabs/tailwindcss/blob/main/README.md",
+      "blob_sha": "5f532607d00a72faf633c2c1d613c9369fe27c35"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "tailwindlabs/headlessui",
+    "html_url": "https://github.com/tailwindlabs/headlessui",
+    "description": "Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.",
+    "stargazers_count": 28863,
+    "forks_count": 1226,
+    "open_issues_count": 133,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2020-09-16T09:53:09Z",
+    "pushed_at": "2026-04-13T16:12:31Z",
+    "default_branch": "main",
+    "homepage": "https://headlessui.com",
+    "license": "MIT",
+    "topics": [
+      "a11y",
+      "accessibility",
+      "components",
+      "headless-ui",
+      "headlessui",
+      "react",
+      "tailwindcss",
+      "vue"
+    ],
+    "query": "tailwindlabs/headlessui",
+    "latest_release": {
+      "tag": "@headlessui/react@v2.2.10",
+      "published_at": "2026-04-07T17:11:30Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/tailwindlabs/headlessui/blob/main/README.md",
+      "blob_sha": "4d8575d7370dd619d6ad6008a67eb9f07baa9290"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "adobe/react-spectrum",
+    "html_url": "https://github.com/adobe/react-spectrum",
+    "description": "A collection of libraries and tools that help you build adaptive, accessible, and robust user experiences.",
+    "stargazers_count": 16134,
+    "forks_count": 1687,
+    "open_issues_count": 741,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2019-09-13T23:32:51Z",
+    "pushed_at": "2026-12-12T02:08:15Z",
+    "default_branch": "main",
+    "homepage": "https://react-spectrum.adobe.com",
+    "license": "Apache-2.0",
+    "topics": [
+      "accessibility",
+      "design-systems",
+      "react",
+      "react-components",
+      "ui-components",
+      "wai-aria"
+    ],
+    "query": "adobe/react-spectrum",
+    "latest_release": {
+      "tag": "react-aria-components@1.23.0",
+      "published_at": "2026-12-02T17:20:59Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/adobe/react-spectrum/blob/main/README.md",
+      "blob_sha": "3e165434ad64dd3444f69ad8690151eb2ba0f151"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "microsoft/fast",
+    "html_url": "https://github.com/microsoft/fast",
+    "description": "The adaptive interface system for modern web experiences.",
+    "stargazers_count": 9698,
+    "forks_count": 645,
+    "open_issues_count": 110,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2018-03-02T20:10:30Z",
+    "pushed_at": "2026-12-13T06:39:15Z",
+    "default_branch": "main",
+    "homepage": "https://www.fast.design",
+    "license": "NOASSERTION",
+    "topics": [
+      "adaptive-ui",
+      "animation-library",
+      "color-library",
+      "component-architecture",
+      "component-library",
+      "components",
+      "design-architecture",
+      "design-systems",
+      "development-tools",
+      "front-end-framework",
+      "react",
+      "typescript"
+    ],
+    "query": "microsoft/fast",
+    "latest_release": {
+      "tag": "@microsoft/fast-build_v0.24.1",
+      "published_at": "2026-12-13T04:57:56Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/microsoft/fast/blob/main/README.md",
+      "blob_sha": "9e99889ae9bd9bf223eac2e81cf5e815ed564a6a"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "material-components/material-components-web",
+    "html_url": "https://github.com/material-components/material-components-web",
+    "description": "Modular and customizable Material Design UI components for the web",
+    "stargazers_count": 17020,
+    "forks_count": 2115,
+    "open_issues_count": 0,
+    "language": "TypeScript",
+    "archived": true,
+    "created_at": "2016-12-05T16:04:09Z",
+    "pushed_at": "2025-01-13T20:42:50Z",
+    "default_branch": "master",
+    "homepage": "https://material.io/develop/web",
+    "license": "MIT",
+    "topics": [
+      "css",
+      "javascript",
+      "material-components",
+      "material-design",
+      "web"
+    ],
+    "query": "material-components/material-components-web",
+    "latest_release": {
+      "tag": "v14.0.0",
+      "published_at": "2022-04-28T16:54:33Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/material-components/material-components-web/blob/master/README.md",
+      "blob_sha": "e801477a637fbafe49de1cf9a5d68397b62261e5"
+    },
+    "group": "design"
+  },
+  {
+    "query": "mantine/mantinedev",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "design"
+  },
+  {
+    "full_name": "chakra-ui/chakra-ui",
+    "html_url": "https://github.com/chakra-ui/chakra-ui",
+    "description": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+    "stargazers_count": 40796,
+    "forks_count": 3659,
+    "open_issues_count": 6,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2019-08-17T14:27:54Z",
+    "pushed_at": "2026-12-13T09:36:03Z",
+    "default_branch": "main",
+    "homepage": "https://chakra-ui.com",
+    "license": "MIT",
+    "topics": [
+      "a11y",
+      "accessible",
+      "ark-ui",
+      "chakra-ui",
+      "component",
+      "css-in-js",
+      "dark-mode",
+      "design-system",
+      "react",
+      "react-components",
+      "reactjs",
+      "styled"
+    ],
+    "query": "chakra-ui/chakra-ui",
+    "latest_release": {
+      "tag": "@chakra-ui/panda-preset@3.38.0",
+      "published_at": "2026-11-03T15:58:32Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/chakra-ui/chakra-ui/blob/main/README.md",
+      "blob_sha": "693a61a6a94bab0eea0e7e1a5adae42e1e85b896"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "tremorlabs/tremor",
+    "html_url": "https://github.com/tremorlabs/tremor",
+    "description": "Copy & Paste React components to build modern web applications. ",
+    "stargazers_count": 3782,
+    "forks_count": 203,
+    "open_issues_count": 27,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2024-03-26T02:38:57Z",
+    "pushed_at": "2025-10-10T13:08:24Z",
+    "default_branch": "main",
+    "homepage": "https://tremor.so",
+    "license": "Apache-2.0",
+    "topics": [
+      "components",
+      "dashboard",
+      "radix-ui",
+      "react",
+      "tailwindcss",
+      "typescript",
+      "ui"
+    ],
+    "query": "tremorlabs/tremor",
+    "latest_release": null,
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/tremorlabs/tremor/blob/main/README.md",
+      "blob_sha": "e0acec6284119aee136f8518d8cb8004090e83f1"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "vuetifyjs/vuetify",
+    "html_url": "https://github.com/vuetifyjs/vuetify",
+    "description": "🐉 Vue Component Framework",
+    "stargazers_count": 41064,
+    "forks_count": 7109,
+    "open_issues_count": 285,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2016-09-12T00:39:35Z",
+    "pushed_at": "2026-12-13T02:39:17Z",
+    "default_branch": "master",
+    "homepage": "https://vuetifyjs.com",
+    "license": "NOASSERTION",
+    "topics": [
+      "javascript",
+      "material",
+      "material-components",
+      "material-design",
+      "material-theme",
+      "semantic",
+      "typescript",
+      "ui",
+      "ui-components",
+      "ui-design",
+      "ui-kit",
+      "ui-library"
+    ],
+    "query": "vuetifyjs/vuetify",
+    "latest_release": {
+      "tag": "v4.4.0",
+      "published_at": "2026-12-08T22:29:22Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/vuetifyjs/vuetify/blob/master/README.md",
+      "blob_sha": "5b9b5a8136391ee5d62cc3ba1e500ee60ead7da9"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "quasarframework/quasar",
+    "html_url": "https://github.com/quasarframework/quasar",
+    "description": "Quasar Framework - Build high-performance VueJS user interfaces in record time",
+    "stargazers_count": 27198,
+    "forks_count": 3667,
+    "open_issues_count": 67,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2015-10-05T15:45:36Z",
+    "pushed_at": "2026-12-12T13:20:43Z",
+    "default_branch": "dev",
+    "homepage": "https://quasar.dev",
+    "license": "MIT",
+    "topics": [
+      "android",
+      "browser-extension",
+      "electron",
+      "ios",
+      "javascript",
+      "material",
+      "material-components",
+      "material-design",
+      "material-theme",
+      "pwa",
+      "quasar-framework",
+      "server-side-rendering"
+    ],
+    "query": "quasarframework/quasar",
+    "latest_release": {
+      "tag": "quasar-v2.36.0",
+      "published_at": "2026-11-26T11:46:31Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/quasarframework/quasar/blob/dev/README.md",
+      "blob_sha": "b0e588c0f1e2044fb6ec5c5f558e2185f3d8cde0"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "daisyui/daisyui.github.io",
+    "html_url": "https://github.com/daisyui/daisyui.github.io",
+    "description": "Staging and test for daisyUI docs",
+    "stargazers_count": 8,
+    "forks_count": 0,
+    "open_issues_count": 0,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2022-02-13T08:55:59Z",
+    "pushed_at": "2026-08-02T06:00:43Z",
+    "default_branch": "master",
+    "homepage": "https://github.com/saadeghi/daisyui",
+    "license": "MIT",
+    "topics": [],
+    "query": "daisyui/daisyui",
+    "latest_release": {
+      "tag": "v5.7.11",
+      "published_at": "2026-08-02T05:21:04Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/daisyui/daisyui.github.io/blob/master/README.md",
+      "blob_sha": "cad466e72e9b47ab39d75f34ac0c130a4d44fdc4"
+    },
+    "group": "design"
+  },
+  {
+    "query": "Saas-U/Ionic-Framework",
+    "error": "gh: Not Found (HTTP 404)",
+    "group": "design"
+  },
+  {
+    "full_name": "framework7io/framework7",
+    "html_url": "https://github.com/framework7io/framework7",
+    "description": "Full featured HTML framework for building iOS & Android apps",
+    "stargazers_count": 18803,
+    "forks_count": 3178,
+    "open_issues_count": 242,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2014-02-23T12:15:53Z",
+    "pushed_at": "2026-12-02T16:48:59Z",
+    "default_branch": "master",
+    "homepage": "http://framework7.io",
+    "license": "MIT",
+    "topics": [
+      "android",
+      "components",
+      "cordova",
+      "framework",
+      "ios",
+      "library",
+      "material",
+      "material-design",
+      "mobile",
+      "phonegap",
+      "touch"
+    ],
+    "query": "framework7io/framework7",
+    "latest_release": {
+      "tag": "v9.4.0",
+      "published_at": "2026-11-27T16:44:34Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/framework7io/framework7/blob/master/README.md",
+      "blob_sha": "18171c69b8a9c021f5249ffa1a6dea47a9022abc"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "konstaui/konsta",
+    "html_url": "https://github.com/konstaui/konsta",
+    "description": "Mobile UI components made with Tailwind CSS",
+    "stargazers_count": 4309,
+    "forks_count": 160,
+    "open_issues_count": 11,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2021-01-18T19:52:48Z",
+    "pushed_at": "2026-12-02T16:49:14Z",
+    "default_branch": "master",
+    "homepage": "https://konstaui.com",
+    "license": "MIT",
+    "topics": [
+      "android",
+      "ios",
+      "material-design",
+      "mobile",
+      "react",
+      "svelte",
+      "tailwindcss",
+      "ui-components",
+      "vue"
+    ],
+    "query": "konstaui/konsta",
+    "latest_release": {
+      "tag": "v5.6.0",
+      "published_at": "2026-11-27T16:46:02Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/konstaui/konsta/blob/master/README.md",
+      "blob_sha": "f793ab481796d09e1f42e68dc0e1ccf418961512"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "vercel/geist-font",
+    "html_url": "https://github.com/vercel/geist-font",
+    "description": null,
+    "stargazers_count": 3832,
+    "forks_count": 127,
+    "open_issues_count": 60,
+    "language": "HTML",
+    "archived": false,
+    "created_at": "2023-10-16T17:02:23Z",
+    "pushed_at": "2026-12-10T20:29:41Z",
+    "default_branch": "main",
+    "homepage": "https://vercel.com/font",
+    "license": "OFL-1.1",
+    "topics": [
+      "font",
+      "variable-fonts"
+    ],
+    "query": "vercel/geist-font",
+    "latest_release": {
+      "tag": "v1.10.0",
+      "published_at": "2026-12-10T14:20:59Z"
+    },
+    "readme": {
+      "path": "readme.md",
+      "html_url": "https://github.com/vercel/geist-font/blob/main/readme.md",
+      "blob_sha": "2ec050418d8a164267942e4e0286efbe9f531a6c"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "vercel/next.js",
+    "html_url": "https://github.com/vercel/next.js",
+    "description": "The React Framework",
+    "stargazers_count": 144012,
+    "forks_count": 32556,
+    "open_issues_count": 4229,
+    "language": "JavaScript",
+    "archived": false,
+    "created_at": "2016-10-05T23:32:51Z",
+    "pushed_at": "2026-12-13T10:03:35Z",
+    "default_branch": "canary",
+    "homepage": "https://nextjs.org",
+    "license": "MIT",
+    "topics": [
+      "blog",
+      "browser",
+      "compiler",
+      "components",
+      "hybrid",
+      "nextjs",
+      "node",
+      "react",
+      "server-rendering",
+      "ssg",
+      "static",
+      "static-site-generator"
+    ],
+    "query": "vercel/next.js",
+    "latest_release": {
+      "tag": "v16.5.1",
+      "published_at": "2026-12-10T14:06:53Z"
+    },
+    "readme": {
+      "path": "readme.md",
+      "html_url": "https://github.com/vercel/next.js/blob/canary/readme.md",
+      "blob_sha": "5784281f81edbceb46d272ce48186e4eec9914f2"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "youzan/vant",
+    "html_url": "https://github.com/youzan/vant",
+    "description": "A lightweight, customizable Vue UI library for mobile web apps.",
+    "stargazers_count": 24438,
+    "forks_count": 9334,
+    "open_issues_count": 253,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2017-04-19T07:55:31Z",
+    "pushed_at": "2026-12-11T23:16:29Z",
+    "default_branch": "main",
+    "homepage": "https://vant.pro/vant/",
+    "license": "MIT",
+    "topics": [
+      "components",
+      "mobile",
+      "ui-kit",
+      "ui-library",
+      "vant",
+      "vue",
+      "vue3"
+    ],
+    "query": "youzan/vant",
+    "latest_release": {
+      "tag": "v4.10.2",
+      "published_at": "2026-08-31T04:51:37Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/youzan/vant/blob/main/README.md",
+      "blob_sha": "933dce6832593729ce37d3a2ac8d28154814b6f5"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "arco-design/arco-design",
+    "html_url": "https://github.com/arco-design/arco-design",
+    "description": "A comprehensive React UI components library based on Arco Design",
+    "stargazers_count": 5789,
+    "forks_count": 726,
+    "open_issues_count": 385,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2021-10-25T03:41:14Z",
+    "pushed_at": "2026-11-26T10:07:50Z",
+    "default_branch": "main",
+    "homepage": "https://arco.design",
+    "license": "MIT",
+    "topics": [
+      "arco-design",
+      "component-library",
+      "customize",
+      "design-system",
+      "react",
+      "ui",
+      "ui-library"
+    ],
+    "query": "arco-design/arco-design",
+    "latest_release": {
+      "tag": "2.66.19",
+      "published_at": "2026-11-26T10:07:59Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/arco-design/arco-design/blob/main/README.md",
+      "blob_sha": "56ac853a01246a77100e321e8c55bdc8cd0f45b7"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "DouyinFE/semi-design",
+    "html_url": "https://github.com/DouyinFE/semi-design",
+    "description": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your design system. Make Semi Design to Any Design.🧑🏻‍💻 Design to Code in one click",
+    "stargazers_count": 10715,
+    "forks_count": 884,
+    "open_issues_count": 151,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2021-10-25T11:47:38Z",
+    "pushed_at": "2026-11-24T03:56:12Z",
+    "default_branch": "main",
+    "homepage": "https://semi.design",
+    "license": "NOASSERTION",
+    "topics": [
+      "ai-friendly",
+      "code2design",
+      "dark-mode",
+      "design-system",
+      "design2code",
+      "designops",
+      "designtocode",
+      "figma-plugin",
+      "react",
+      "theme",
+      "ui-libary"
+    ],
+    "query": "DouyinFE/semi-design",
+    "latest_release": {
+      "tag": "v2.88.2",
+      "published_at": "2025-11-18T09:36:58Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/DouyinFE/semi-design/blob/main/README.md",
+      "blob_sha": "ede571a3a7474e28a9654abb62e7c9321f42ed7d"
+    },
+    "group": "design"
+  },
+  {
+    "full_name": "Tencent/tdesign-vue-next",
+    "html_url": "https://github.com/Tencent/tdesign-vue-next",
+    "description": "A Vue3.x UI components lib for TDesign.",
+    "stargazers_count": 2215,
+    "forks_count": 658,
+    "open_issues_count": 674,
+    "language": "TypeScript",
+    "archived": false,
+    "created_at": "2021-12-16T06:42:10Z",
+    "pushed_at": "2026-12-11T06:10:31Z",
+    "default_branch": "develop",
+    "homepage": "https://tdesign.tencent.com/vue-next",
+    "license": "MIT",
+    "topics": [
+      "less",
+      "pc",
+      "tdesign",
+      "typescript",
+      "vue",
+      "vue3"
+    ],
+    "query": "Tencent/tdesign-vue-next",
+    "latest_release": {
+      "tag": "tdesign-vue-next@1.21.1",
+      "published_at": "2026-12-08T06:57:06Z"
+    },
+    "readme": {
+      "path": "README.md",
+      "html_url": "https://github.com/Tencent/tdesign-vue-next/blob/develop/README.md",
+      "blob_sha": "6fe00021057836c187e027a43f481f98050f35e8"
+    },
+    "group": "design"
+  }
+]

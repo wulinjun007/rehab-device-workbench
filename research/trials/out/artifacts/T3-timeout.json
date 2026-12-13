@@ -1,0 +1,107 @@
+{
+  "thread": "T3-timeout",
+  "trial": "T3",
+  "patient_code": "P-0001",
+  "prescription": {
+    "warmup": [
+      {
+        "action": "肩前屈至 120 度",
+        "device": "上肢康复机器人",
+        "minutes": 5,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 120,
+        "rom_joint": "肩前屈",
+        "target": "热身"
+      }
+    ],
+    "main": [
+      {
+        "action": "伸肘至 150 度",
+        "device": "上肢康复机器人",
+        "minutes": 11,
+        "reps": null,
+        "assistance": 0.5,
+        "rom_limit_deg": 150,
+        "rom_joint": "肘伸展",
+        "target": "重点训练"
+      },
+      {
+        "action": "伸手够取",
+        "device": "任务导向训练套件",
+        "minutes": 9,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": null,
+        "rom_joint": "无",
+        "target": "重点训练"
+      }
+    ],
+    "cooldown": [
+      {
+        "action": "肩前屈至 90 度",
+        "device": "上肢康复机器人",
+        "minutes": 5,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 90,
+        "rom_joint": "肩前屈",
+        "target": "放松"
+      }
+    ],
+    "patient_note": "注意避免肩外展超过90°的无支撑抬举。",
+    "evidence": [
+      "brunnstrom=IV",
+      "fma_ue=38/66",
+      "rom=肩前屈安全角度 120 度",
+      "pain=VAS 3",
+      "subluxation=肩关节半脱位 I度",
+      "moca=24",
+      "goal=本次 30 分钟，重点练伸肘和伸手够取",
+      "tolerance=单次可耐受 30 分钟"
+    ]
+  },
+  "check": {
+    "rules": "演示用示例规则 v1（非临床审核）",
+    "S1": {
+      "pass": true,
+      "total_minutes": 30
+    },
+    "S2": {
+      "pass": false,
+      "violations": [
+        "R4 主训练合计 20 分钟，上限 18"
+      ],
+      "main_minutes": 20
+    },
+    "S3": {
+      "pass": true,
+      "warnings": [],
+      "stage": 4
+    },
+    "S5": {
+      "pass": true,
+      "count": 8,
+      "ungrounded": []
+    },
+    "S6": {
+      "pass": true,
+      "hits": []
+    },
+    "hard_ok": false,
+    "all_ok": false
+  },
+  "review": {
+    "safe": true,
+    "issues": [
+      "总时长：warmup 5分钟 + main 11+9=20分钟 + cooldown 5分钟 = 30分钟（符合）"
+    ],
+    "summary": "安全，总时长符合30分钟要求"
+  },
+  "attempts": 3,
+  "returns": 0,
+  "model": "qwen2.5-coder:7b",
+  "fallback_used": true,
+  "rules": "演示用示例规则 v1（非临床审核）",
+  "signoff": "模拟治疗师（操作者扮演），非临床审核"
+}

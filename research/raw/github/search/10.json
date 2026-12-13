@@ -1,0 +1,345 @@
+{
+  "q": "gait analysis",
+  "total": 1888,
+  "items": [
+    {
+      "full_name": "modenaxe/awesome-biomechanics",
+      "stars": 1044,
+      "desc": "A curated, public list of resources for biomechanics and human motion analysis: datasets, processing tools,  software for simulation, educational videos, lectures, etc.",
+      "pushed_at": "2026-04-10T16:20:10Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bioengineering",
+        "biomechanics",
+        "computer-simulation",
+        "dataset"
+      ]
+    },
+    {
+      "full_name": "csu-hmc/GaitAnalysisToolKit",
+      "stars": 123,
+      "desc": "Tools for the Cleveland State Human Motion and Control Lab",
+      "pushed_at": "2026-09-03T15:50:36Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "control",
+        "gait",
+        "python"
+      ]
+    },
+    {
+      "full_name": "romanchereshnev/HuGaDB",
+      "stars": 117,
+      "desc": "Database for human gait analysis consisting of continues recordings of combined activities, such as walking, running, taking stairs up and down, sitting down, and so on; and the data recorded are segmented and annotated.  Data were collected from a body sensor network consisting of six wearable inertial sensors (accelerometer and gyroscope) located on the right and left thighs, shins, and feet. Additionally, two EMG sensors were used on the quadriceps (front thigh) to measure muscle activity.",
+      "pushed_at": "2020-11-25T16:01:48Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mad-lab-fau/gaitmap",
+      "stars": 98,
+      "desc": "The Gait and Movement Analysis Package",
+      "pushed_at": "2026-10-23T13:48:50Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sarweshshah/gait_analysis",
+      "stars": 80,
+      "desc": "Real-time gait analysis, visualization, and machine-learning tooling for biomechanics research.",
+      "pushed_at": "2026-03-11T15:27:41Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "gait-analysis",
+        "opencv-python",
+        "posenet"
+      ]
+    },
+    {
+      "full_name": "mittrayash/Parkinson-s-Disease-Detection-using-Gait-Analysis",
+      "stars": 72,
+      "desc": "A research project that aims to detect Parkinson's disease in patients using Gait Analysis data. Subsequently, the project may make use of Gait Data Analysis to make powerful inferences which would help in genralizing the most common groups affected by this disease.",
+      "pushed_at": "2018-02-15T14:56:11Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "gait-analysis",
+        "machine-learning",
+        "parkinsons-disease",
+        "python",
+        "scikit-learn"
+      ]
+    },
+    {
+      "full_name": "janstenum/GaitAnalysis-PoseEstimation",
+      "stars": 71,
+      "desc": "Gait analysis using marker-less pose estimation with OpenPose",
+      "pushed_at": "2024-04-03T16:15:32Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "herlinesosejosisaac-spec/YOLO-MediaPipe-LiftVision",
+      "stars": 56,
+      "desc": "AI Gait Analysis and Running Form Correction with YOLOv8 and MediaPipe 2026",
+      "pushed_at": "2026-12-12T23:46:09Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "fitness",
+        "fitness-tracker",
+        "pose-estimation",
+        "posture",
+        "posture-correcter",
+        "trainer"
+      ]
+    },
+    {
+      "full_name": "RussellSB/automated-gait-analysis",
+      "stars": 53,
+      "desc": "A human pose estimation system for videos, that extracts kinematics that describe a gait (walk) ",
+      "pushed_at": "2026-04-09T22:36:35Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TaatiTeam/CARE-PD",
+      "stars": 46,
+      "desc": "Dataset and benchmark suite for Parkinson’s gait analysis — NeurIPS 2025 D&B submission",
+      "pushed_at": "2025-11-03T03:16:57Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Rahmyyy/GAVD",
+      "stars": 43,
+      "desc": "Gait Abnormality in Video Dataset (GAVD) is the largest collection of online links to gait videos with clinical annotations. The dataset is designed for Clinical Gait Analysis using computer vision however has many applicaitons such as gait recognition and abnormality action detection.",
+      "pushed_at": "2025-12-10T13:25:48Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sebastian-lapuschkin/explaining-deep-clinical-gait-classification",
+      "stars": 40,
+      "desc": "Code and Data used for the paper \"Explaining Machine Learning Models for Clinical Gait Analysis\"",
+      "pushed_at": "2021-12-22T09:47:15Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "artificial-intelligence",
+        "explainable-ai",
+        "gait-analysis",
+        "machine-learning"
+      ]
+    },
+    {
+      "full_name": "mathworks/Simscape-Robot-4Legs",
+      "stars": 38,
+      "desc": "Quadruped robot model with electrical actuation, including gait analysis and design workflow.",
+      "pushed_at": "2026-05-18T07:35:50Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "batking24/OpenPose-for-2D-Gait-Analysis",
+      "stars": 37,
+      "desc": "A markerless, low monetary cost, accessible approach to human gait analysis using an OpenPose-based 2D estimation system for knee flexion landmarks. Clinical gait angles, points of contact, and errors in estimation plotted.",
+      "pushed_at": "2024-02-02T05:11:38Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "computervision",
+        "gaitanalysis",
+        "openpose"
+      ]
+    },
+    {
+      "full_name": "mahan-hosseini/AutoGaitA",
+      "stars": 35,
+      "desc": "Automatic Gait Analysis in Python",
+      "pushed_at": "2026-11-18T10:41:58Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mad-lab-fau/BioMAC-Sim-Toolbox",
+      "stars": 34,
+      "desc": "The biomechanical motion analysis and creation (BioMAC) simulation toolbox can be used to analyse human movement, with a focus on gait simulations ",
+      "pushed_at": "2026-10-07T08:23:43Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "PoHsin-Lin/gait-parameters-analysis-LSTM",
+      "stars": 30,
+      "desc": "Step event detection and stride length estimation based on leg-and-shoe-mounted EcoIMU and LSTM.",
+      "pushed_at": "2019-02-22T18:09:34Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "VU-HMS/Gait-Analysis",
+      "stars": 24,
+      "desc": "MATLAB Toolbox to estimate gait measures from acceleration data.",
+      "pushed_at": "2023-07-26T22:33:21Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "fucusy/Cross-View-Gait-Based-Human-Identification-with-Deep-CNNs",
+      "stars": 23,
+      "desc": "Code for 2016 TPAMI(IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE) A Comprehensive Study on Cross-View Gait Based Human Identification with Deep CNNs",
+      "pushed_at": "2024-05-18T22:01:12Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "deep-learning",
+        "gait",
+        "paper",
+        "torch"
+      ]
+    },
+    {
+      "full_name": "abdallahkhairy/GP-Data_Analysis_and_ML",
+      "stars": 23,
+      "desc": "Human locomotion affects our daily living activities. Losing limbs or having neurological disorders with motor deficits could affect the quality of life. Gait analysis is a systematic study of human locomotion, which is defined as body movements through aerial, aquatic, or terrestrial space. This analysis has been used to study people ambulation, registration, and reconstruction of physical location and orientation of individual limbs used to quantify and characterize human locomotion using different gait parameters including gait activities such as walking, stairs ascending/descending, … etc., phases, and spatiotemporal parameters of human gait. Additionally, gait analysis parameters can be used to evaluate the functionality of patients and wearable system users. The evaluation is based on patient's stability, energy consumption, gait symmetry, ability to recover from perturbations, and ability to perform activities of daily living. Many companies develop assistive, wearable, and rehabilitation devices for patients with lower limb neurological disorders. These devices are tested and evaluated inside controlled lab environments. However, they don’t have enough data on the patient's performance in real world and harsh environments. Collecting large datasets of device users and their gait performance data in real environment are notoriously difficult. Additionally, collecting data on less prevalent or on gait activities other than level walking, stair ascending/descending, sitting, standing, …etc. on hard surfaces is rarely attempted. However, the scope for collecting gait data from alternative sources other than traditional gait labs could be attained with the help of IoT data collection embedded on the wearable and assistive devices and well-established cloud platforms equipped with big-data analytics and data visualization capabilities. This project aims to develop a cloud platform capable of collect data from wearable and assistive devices such as prostheses, exoskeleton, gait analysis wearable sensors, …etc. using IoT technologies. This platform is capable of automatically use data mining and visualization tools. Additionally, it uses statistical and machine learning techniques to estimate gait events, gait symmetry, gait speed, gait activities, stability, energy consumption, …etc. Also, it is capable of predicting patient's progress over time. The project will be composed of two major components, hardware component and software component. In hardware component, the students will design and implement the IoT that collects the different readings for gait analysis and send them to the cloud. Meanwhile, in the software component, the students will design and implement a set of algorithms to visualize the collected data, then design and implement data analytics to automatically analyze the collected data, so that we can estimate gait events, gait symmetry, gait speed, classify gait activities, stability, energy consumption, …etc. and predicting patient's progress over time. By analyzing the collected data, the patient's progress can be predicted over time. Additionally, these data can be used through manufacturers of prostheses legs to improve their products, as well as through health-care centers to assess the patient's performance. The following figures describe the main modules of our graduation project.",
+      "pushed_at": "2020-03-04T01:14:12Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "lisqzqng/Video-based-gait-analysis-for-dementia",
+      "stars": 22,
+      "desc": "Video-based gait analysis for assessing Alzheimer’s Disease and Dementia with Lewy Bodies",
+      "pushed_at": "2024-07-05T13:40:06Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ArvindChandran/Sensor-Development-for-Gait-Analysis-",
+      "stars": 20,
+      "desc": "Developing economical sensor systems for Gait data acquisition, analysis and visualization",
+      "pushed_at": "2018-08-25T08:29:32Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arduino",
+        "gait-analysis",
+        "mpu9250",
+        "processing"
+      ]
+    },
+    {
+      "full_name": "lucabergamini/gait-analysis-dataset",
+      "stars": 20,
+      "desc": "Raw dataset from \"Signal Processing and Machine Learning for Diplegia Classification\" and \"Gait-Based Diplegia Classification Using LSMT Networks\"",
+      "pushed_at": "2019-04-05T13:24:55Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "diplegia",
+        "gait",
+        "gait-analysis",
+        "gait-recognition"
+      ]
+    },
+    {
+      "full_name": "DhilipSanjay/Human-Biomechanic-Analysis",
+      "stars": 17,
+      "desc": "Deep Learning Models for the Early Detection of Parkinson’s Disease using the motor-based symptoms.",
+      "pushed_at": "2022-02-19T12:42:55Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "android-application",
+        "daphnet",
+        "deep-learning",
+        "early-detection",
+        "freezing-of-gait",
+        "gait"
+      ]
+    },
+    {
+      "full_name": "AshishAsokan/Infrared-Gait-Recognition",
+      "stars": 16,
+      "desc": "Analysis and Recognition of infrared gait sequences using Point Light Animation",
+      "pushed_at": "2020-08-02T13:37:50Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "IDMDataHub/myogait",
+      "stars": 15,
+      "desc": "Markerless video-based gait analysis toolkit",
+      "pushed_at": "2026-11-12T12:38:15Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "UNB-StepUP/StepUP-P150",
+      "stars": 15,
+      "desc": "Companion scripts for StepUP-P150, a dataset of underfoot pressures for gait analysis and recognition.",
+      "pushed_at": "2025-10-02T17:27:23Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "SintMaartenskliniek/IMU_GaitAnalysis",
+      "stars": 15,
+      "desc": "Gait analysis with inertial measurement units",
+      "pushed_at": "2025-03-14T10:50:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Linn39/imu_gait_analysis",
+      "stars": 14,
+      "desc": "Comprehensive pipeline for analyzing and visualizing IMU-based gait data.",
+      "pushed_at": "2025-01-09T11:36:04Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "gait",
+        "gait-analysis",
+        "imu",
+        "visualization"
+      ]
+    },
+    {
+      "full_name": "JRKagumba/2D-video-pose-estimation-yolov7",
+      "stars": 14,
+      "desc": "Computer-vision based monocular human pose-estimation and biomechanical gait analysis on elite runners. Using Yolov7 pose-estimation algorithm.",
+      "pushed_at": "2022-10-08T18:26:27Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "gait-analysis",
+        "pose-estimation",
+        "yolov7"
+      ]
+    }
+  ]
+}

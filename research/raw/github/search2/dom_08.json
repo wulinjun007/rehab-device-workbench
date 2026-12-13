@@ -1,0 +1,178 @@
+{
+  "q": "medical agent workflow LLM clinical",
+  "total": 16,
+  "items": [
+    {
+      "full_name": "A-e70/AI-Clinical-Audit-Workflow",
+      "stars": 3,
+      "desc": "This system addresses the \"hallucination\" risk in medical AI by implementing an automated Multi Agent Triple Check architecture. Rather than relying on a single",
+      "pushed_at": "2026-08-04",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "ai-safety",
+        "healthcare",
+        "llm",
+        "multi-agent",
+        "prompt-engineering"
+      ]
+    },
+    {
+      "full_name": "bharath2957s/MedTriage-Agentic-AI",
+      "stars": 2,
+      "desc": "Agentic AI clinical triage system combining deterministic medical safety rules with transformer-based LLM reasoning using a multi-agent workflow architecture.",
+      "pushed_at": "2026-03-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agentic-ai",
+        "clinical-decision-support",
+        "fastapi",
+        "healthcare-ai",
+        "langgraph",
+        "llm"
+      ]
+    },
+    {
+      "full_name": "sattyamjjain/mediconvo",
+      "stars": 2,
+      "desc": "Voice-activated AI medical records assistant using Agno multi-agent framework. Natural language EMR interaction with speech recognition, FHIR-compatible patient",
+      "pushed_at": "2025-06-07",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agno-framework",
+        "clinical-workflow",
+        "electronic-medical-records",
+        "emr",
+        "fastapi",
+        "fhir"
+      ]
+    },
+    {
+      "full_name": "kaziNymul/Medical_Assistant",
+      "stars": 1,
+      "desc": "AI Clinical Documentation Assistant - Extract structured clinical data from any document format using local LLM, CrewAI multi-agent workflow, AWS Bedrock, FAISS",
+      "pushed_at": "2026-01-06",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "aws-bedrock",
+        "clinical-nlp",
+        "crewai",
+        "databricks",
+        "faiss",
+        "fastapi"
+      ]
+    },
+    {
+      "full_name": "LearnMernProjects/MedNexus",
+      "stars": 1,
+      "desc": "An AI agent focused on clinical support, patient triage, medical data analysis, and healthcare workflow automation.You connect apps, APIs,or tools into automate",
+      "pushed_at": "2026-03-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tianshuai-gao/E6895-AIM",
+      "stars": 0,
+      "desc": "Adaptive Intelligent Medical Multi-Agents: a dynamic multi-agent LLM framework simulating clinical MDT workflows for medical decision-making",
+      "pushed_at": "2025-11-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TandraDebarati/Agentic-AI-Medical-Report-Generation",
+      "stars": 0,
+      "desc": "Developed an Agentic AI system that automates medical report generation using LLM-powered reasoning agents. The workflow integrates data preprocessing, intellig",
+      "pushed_at": "2026-07-05",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TanujaNair03/Medical-Claims-Adjudication-Agent",
+      "stars": 0,
+      "desc": "An enterprise-grade AI agent for medical claims adjudication. Built with FastAPI, LangGraph, and Streamlit, this workflow utilizes native LLM tool-calling to ev",
+      "pushed_at": "2026-03-18",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "avigithub6/Dr-AI-Agent",
+      "stars": 0,
+      "desc": "Dr Agent  is an advanced medical AI agent designed to simulate structured, doctor-like conversations with patients. The system combines LLM reasoning, medical k",
+      "pushed_at": "2026-10-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ChiragBinwani7/discharge_summary_agent",
+      "stars": 0,
+      "desc": "An agentic AI workflow that reads medical PDFs and drafts clinical discharge summaries using an LLM ReAct loop. Built with strict fact-preservation guardrails, ",
+      "pushed_at": "2026-06-04",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "RezaSaboori/CardioVerse",
+      "stars": 0,
+      "desc": "CardioVerse is a user-friendly AI platform that integrates multiple LLMs and specialized agents for cardiology, clinical, and medical research workflows in one ",
+      "pushed_at": "2026-02-25",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "alonsofernandezz/agentic-med-rag",
+      "stars": 0,
+      "desc": "Production-grade multi-agent medical assistant using RAG, computer vision, and LLM orchestration via a graph-based workflow engine. Features hybrid retrieval, s",
+      "pushed_at": "2026-09-25",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ikechukwuUE/voguevital",
+      "stars": 0,
+      "desc": "VogueVital is an advanced clinical decision support and medical Q&A platform that combines domain-specific LLMs, retrieval-augmented generation over curated cli",
+      "pushed_at": "2026-12-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rjh-bot/new",
+      "stars": 0,
+      "desc": "Medical Agent System — A multi-agent clinical decision support platform that simulates a medical team workflow: Reception → Diagnosis → Treatment → Coding → Aud",
+      "pushed_at": "2026-07-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Mangga06/Ai_Tumor_Board_Assistant",
+      "stars": 0,
+      "desc": "AI-powered Tumor Board Assistant built with FastAPI, LangGraph, RAG, Qdrant, and LLMs to analyze clinical documents, retrieve medical guidelines, and generate e",
+      "pushed_at": "2026-08-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Waheeed09/RAG-Based-Intelligent-Pharmaceutical-Information-System-",
+      "stars": 0,
+      "desc": "An intelligent Multi-Agent Pharmacy Assistant powered by LLMs, RAG (embedding & vector indexing), and workflow orchestration. Features automated medical data re",
+      "pushed_at": "2026-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

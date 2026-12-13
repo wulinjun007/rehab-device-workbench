@@ -1,0 +1,39 @@
+{
+  "full_name": "dbos-inc/dbos-transact-py",
+  "html_url": "https://github.com/dbos-inc/dbos-transact-py",
+  "description": "Database-Backed Durable Python Workflows",
+  "stargazers_count": 1741,
+  "forks_count": 140,
+  "open_issues_count": 13,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2024-07-19T15:53:44Z",
+  "pushed_at": "2026-12-11T23:50:33Z",
+  "default_branch": "main",
+  "homepage": "https://docs.dbos.dev",
+  "license": "MIT",
+  "topics": [
+    "agentic-workflow",
+    "cronjob-scheduler",
+    "dbos",
+    "durable-execution",
+    "microservice-orchestration",
+    "microservices-orchestration",
+    "orchestration",
+    "postgresql",
+    "python",
+    "sqlite",
+    "workflow-engine",
+    "workflows"
+  ],
+  "query": "dbos-inc/dbos-transact-py",
+  "latest_release": {
+    "tag": "3.7.0",
+    "published_at": "2026-11-24T16:12:12Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/dbos-inc/dbos-transact-py/blob/main/README.md",
+    "blob_sha": "0673b0f91d427905e684b436d8edac0b100e66f1"
+  }
+}

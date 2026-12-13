@@ -1,0 +1,33 @@
+{
+  "full_name": "confident-ai/deepeval",
+  "html_url": "https://github.com/confident-ai/deepeval",
+  "description": "The LLM Evaluation Framework",
+  "stargazers_count": 20214,
+  "forks_count": 2414,
+  "open_issues_count": 1082,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2023-08-10T05:35:04Z",
+  "pushed_at": "2026-12-12T00:46:03Z",
+  "default_branch": "main",
+  "homepage": "https://deepeval.com",
+  "license": "Apache-2.0",
+  "topics": [
+    "evaluation-framework",
+    "evaluation-metrics",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llm-evaluation-metrics",
+    "python"
+  ],
+  "query": "confident-ai/deepeval",
+  "latest_release": {
+    "tag": "python-v4.2.4",
+    "published_at": "2026-09-22T16:36:00Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/confident-ai/deepeval/blob/main/README.md",
+    "blob_sha": "f2efc9d0c81cb34bbe92a40d4d0dd1462e2c6e48"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "condition": "往返 150ms、下行 1.6Mbps、CPU 4 倍降速，本地静态服务，各跑 3 次取中位数",
+  "baseline": {
+    "index.html": {
+      "lcp_ms": [
+        800,
+        824,
+        808
+      ],
+      "fcp_ms": [
+        800,
+        824,
+        808
+      ],
+      "requests": 4,
+      "html_bytes": 26156,
+      "longtasks": []
+    },
+    "workflows.html": {
+      "lcp_ms": [
+        748,
+        708,
+        724
+      ],
+      "fcp_ms": [
+        748,
+        708,
+        724
+      ],
+      "requests": 3,
+      "html_bytes": 108172,
+      "longtasks": []
+    }
+  },
+  "inline_css": {
+    "index.html": {
+      "lcp_ms": [
+        400,
+        384,
+        352
+      ],
+      "fcp_ms": [
+        400,
+        384,
+        352
+      ],
+      "requests": 3,
+      "html_bytes": 52357,
+      "longtasks": []
+    },
+    "workflows.html": {
+      "lcp_ms": [
+        520,
+        384,
+        392
+      ],
+      "fcp_ms": [
+        416,
+        352,
+        348
+      ],
+      "requests": 2,
+      "html_bytes": 134373,
+      "longtasks": []
+    }
+  }
+}

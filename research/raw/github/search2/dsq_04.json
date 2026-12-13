@@ -1,0 +1,222 @@
+{
+  "q": "topic:design-guidelines",
+  "total": 27,
+  "items": [
+    {
+      "full_name": "johnzfitch/human-interface-markdown",
+      "stars": 21,
+      "desc": "Apple Human Interface Guidelines archive (1980-2014) - 35 documents optimized for LLM consumption and human exploration. Spanning Lisa, Mac,",
+      "pushed_at": "2026-03-27",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "huzaifaa-dev-vibe/Ultimate-Ui-Ux-pro-max-2.O",
+      "stars": 8,
+      "desc": "🎨 A design skill for AI coding agents (Claude Code, Manus, Cursor) that forces research, debate, and justification before code. Kills the \"A",
+      "pushed_at": "2026-06-29",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "YoungSx/omnipotent-youth-society-design",
+      "stars": 7,
+      "desc": "Design skill, medium-agnostic visual system, and offline archive inspired by Omnipotent Youth Society.",
+      "pushed_at": "2026-10-30",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "tzzs/apple-design-skill",
+      "stars": 6,
+      "desc": "Agent Skill for Apple's Human Interface Guidelines — design reference for iOS/iPadOS/macOS/watchOS/visionOS. Works with Claude Code, Codex, ",
+      "pushed_at": "2026-12-08",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "sezaakgun/human-interface-guidelines",
+      "stars": 2,
+      "desc": "Platform-neutral interface design guide distilled from Apple's Human Interface Guidelines, packaged as a Claude Code skill",
+      "pushed_at": "2026-10-13",
+      "license": "CC-BY-4.0",
+      "archived": false
+    },
+    {
+      "full_name": "LHRCarrier/ui-concept-design",
+      "stars": 1,
+      "desc": "",
+      "pushed_at": "2026-09-04",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "madewithfelix/adhd-ui-ux",
+      "stars": 1,
+      "desc": "ADHD-friendly UI/UX rules for apps, bots, onboarding and printed instructions. Works as a Claude Code skill or a plain guide.",
+      "pushed_at": "2026-11-24",
+      "license": "CC-BY-4.0",
+      "archived": false
+    },
+    {
+      "full_name": "haseebalam/App-Design-Skills",
+      "stars": 1,
+      "desc": "AI coding agent skills for building native apps — 450+ design rules across iOS, iPadOS, macOS, watchOS, visionOS, tvOS, Android & Web with c",
+      "pushed_at": "2026-07-29",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "govizlora/ui-design-rules",
+      "stars": 1,
+      "desc": "Simple UI design rules that are almost always true",
+      "pushed_at": "2026-11-08",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "tuzengji/neat-design-skill",
+      "stars": 1,
+      "desc": "A skill for clean, clear, and consistent web design, with responsive layouts and smooth interactions. | 干净、清晰、风格一致的网页设计 Skill，兼顾手机体验、交互稳定与加载",
+      "pushed_at": "2026-10-20",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "katoss/peer-production-in-citizen-science",
+      "stars": 1,
+      "desc": "Using peer production in citizen science to deepen volunteer engagement - Lessons from my PhD ",
+      "pushed_at": "2023-10-09",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "bejiihiu/white-diamond",
+      "stars": 1,
+      "desc": "A fundamental design specification for interfaces that defines the physics of space, geometry, objects, motion, and human interaction",
+      "pushed_at": "2026-07-16",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "SarmadRehman/Design",
+      "stars": 0,
+      "desc": "live 👉 : https://design-sarmadr.vercel.app/",
+      "pushed_at": "2024-05-10",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "ikeraguero/html-css-course-projects",
+      "stars": 0,
+      "desc": "This repo provides a place for uploading the projects from Jonas Schmedtmann's 'Build Responsive Real-World Websites with HTML and CSS' cour",
+      "pushed_at": "2023-10-18",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "AyoubElleuch/unslopify-ui",
+      "stars": 0,
+      "desc": "An open-source guide for AI coding assistants to build more thoughtful websites and web apps, with practical rules for layout, typography, c",
+      "pushed_at": "2026-10-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "studio-data-bingo/slides-template",
+      "stars": 0,
+      "desc": "Use this template to automatically format your content to the data.bingo design guidelines.",
+      "pushed_at": "2021-03-02",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "heyimjames/human-guidelines",
+      "stars": 0,
+      "desc": "Make AI outputs feel human - UI, writing & social guidelines. Install via skills.sh",
+      "pushed_at": "2026-02-27",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "shreyu311/UI-UX-Guidelines",
+      "stars": 0,
+      "desc": "Brand-agnostic UI/UX design guidelines and prototyping framework: core rules in DESIGN.md plus your own brand book.",
+      "pushed_at": "2026-10-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "dpolevoy1/design-system",
+      "stars": 0,
+      "desc": "Design system for A.Team Assemble. Reusable components, design tokens, and guidelines for building consistent interfaces",
+      "pushed_at": "2026-04-02",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "JaceProgramming/toss-inspired-ux",
+      "stars": 0,
+      "desc": "Agent skill for Claude Code and Codex: product UX guidance inspired by the design principles Toss has shared publicly. Unofficial.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "knorrsoupy/Guidelines-for-XR",
+      "stars": 0,
+      "desc": "XR guidelines-designs-development, whatever you call it.",
+      "pushed_at": "2024-10-18",
+      "license": "GPL-3.0",
+      "archived": false
+    },
+    {
+      "full_name": "stefanovayoanna-hub/ai-ux-patterns",
+      "stars": 0,
+      "desc": "A quick guide to designing an AI chat people can trust: nine rules, each with a live example from Nouri, the AI coach in Bite & Burn.",
+      "pushed_at": "2026-12-12",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "NianLog/uiux-refine-rules",
+      "stars": 0,
+      "desc": "按场景提供明确的 UIUX 设计规则，帮助 AI 优化界面并追踪设计规范更新。",
+      "pushed_at": "2026-10-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "bogaja/mobile-ux-conventions",
+      "stars": 0,
+      "desc": "Agent skill: 15 evidence-graded mobile UX conventions (Jakob's Law) for Claude Code, Codex and Cursor. Fact-checked against Apple HIG, Andro",
+      "pushed_at": "2026-11-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "aoisan/knowledge-base",
+      "stars": 0,
+      "desc": "Technical knowledge base for .NET, WPF, and database design guidelines",
+      "pushed_at": "2026-08-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "songalobung/ui-ux-design-skill",
+      "stars": 0,
+      "desc": "A portable, human-centered UI/UX design skill for AI coding assistants, with detailed design guidance, source notes, accessibility practices",
+      "pushed_at": "2026-11-05",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "hyeongmin90/editorial-mono-design",
+      "stars": 0,
+      "desc": "Editorial monochrome web design guidelines as a Claude Code skill and plugin — rules, Tailwind v4 tokens, a per-project custom template, and",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false
+    }
+  ]
+}

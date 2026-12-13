@@ -1,0 +1,32 @@
+{
+  "full_name": "FoundationAgents/MetaGPT",
+  "html_url": "https://github.com/FoundationAgents/MetaGPT",
+  "description": "🌟 The Multi-Agent Framework: First AI Software Company, Towards Natural Language Programming",
+  "stargazers_count": 71633,
+  "forks_count": 9141,
+  "open_issues_count": 183,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2023-06-30T09:04:55Z",
+  "pushed_at": "2026-01-21T10:12:33Z",
+  "default_branch": "main",
+  "homepage": "https://atoms.dev/",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "gpt",
+    "llm",
+    "metagpt",
+    "multi-agent"
+  ],
+  "query": "FoundationAgents/MetaGPT",
+  "latest_release": {
+    "tag": "v0.8.1",
+    "published_at": "2024-04-22T10:56:23Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/FoundationAgents/MetaGPT/blob/main/README.md",
+    "blob_sha": "080c02cd99015ca01f5db2c1063473fc22939bec"
+  }
+}

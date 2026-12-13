@@ -1,0 +1,406 @@
+{
+  "q": "ui kit in:name,description",
+  "total": 18843,
+  "items": [
+    {
+      "full_name": "tabler/tabler",
+      "stars": 42253,
+      "desc": "Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "CopilotKit/CopilotKit",
+      "stars": 39259,
+      "desc": "The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mdbootstrap/mdb-ui-kit",
+      "stars": 24221,
+      "desc": "Bootstrap 5 & Material Design UI KIT",
+      "pushed_at": "2026-12-04",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "tamagui/tamagui",
+      "stars": 14339,
+      "desc": "Style React fast with 100% parity on React Native, an optional UI kit, and optimizing compiler.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "go-admin-team/go-admin",
+      "stars": 12860,
+      "desc": "go-admin is a Gin + Vue starter kit for admin applications, supporting Element UI, Arco Design, and Ant Design. Features include multi-tenan",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 ",
+      "pushed_at": "2026-10-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mdbootstrap/material-design-for-bootstrap",
+      "stars": 9233,
+      "desc": "Important! A new UI Kit version for Bootstrap 5 is available. Access the latest free version via the link below.",
+      "pushed_at": "2026-03-27",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "ibelick/motion-primitives",
+      "stars": 7194,
+      "desc": "UI kit to make beautiful, animated interfaces, faster. Customizable. Open Source.",
+      "pushed_at": "2026-09-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "iampawan/Flutter-UI-Kit",
+      "stars": 6288,
+      "desc": "Flutter app for collection of UI in a UIKit",
+      "pushed_at": "2022-06-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "flutterchina/flukit",
+      "stars": 5921,
+      "desc": " A Flutter UI Kit（一个 Flutter UI组件库），包含 ScaleView, Swiper, PullRefresh, WaterMark, GradientCircularProgressIndicator...",
+      "pushed_at": "2024-05-20",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "creativetimofficial/material-kit",
+      "stars": 5914,
+      "desc": " Free and Open Source UI Kit for Bootstrap 5, React, Vue.js, React Native and Sketch based on Google's Material Design",
+      "pushed_at": "2024-10-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "devias-io/material-kit-react",
+      "stars": 5574,
+      "desc": "React Dashboard made with Material UI’s components. Our pro template contains features like TypeScript version, authentication system with F",
+      "pushed_at": "2025-06-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Pixelkit/PixelKit-Bootstrap-UI-Kits",
+      "stars": 4892,
+      "desc": "Free UI Kits built on Bootstrap for any developer that wants to build a cool looking and functional website. Enjoy!",
+      "pushed_at": "2020-04-08",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "bootflat/bootflat.github.io",
+      "stars": 4202,
+      "desc": "BOOTFLAT is an open source Flat UI KIT based on Bootstrap 3.3.0 CSS framework. It provides a faster, easier and less repetitive way for web ",
+      "pushed_at": "2021-10-23",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "kriasoft/graphql-starter-kit",
+      "stars": 3966,
+      "desc": "💥  Monorepo template (seed project) pre-configured with GraphQL API, PostgreSQL, React, and Joy UI.",
+      "pushed_at": "2024-11-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "stfalcon-studio/ChatKit",
+      "stars": 3720,
+      "desc": "Android library. Flexible components for chat UI implementation with flexible possibilities for styling, customizing and data management.  M",
+      "pushed_at": "2022-05-23",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "cirosantilli/china-dictatorship",
+      "stars": 3403,
+      "desc": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家",
+      "pushed_at": "2026-02-05",
+      "license": "CC-BY-SA-4.0",
+      "archived": false
+    },
+    {
+      "full_name": "Chainlift/liftkit",
+      "stars": 3275,
+      "desc": "The UI kit for React devs who want to have fun and get creative while keeping the code clean.",
+      "pushed_at": "2026-12-09",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "ElementUI/element-starter",
+      "stars": 3138,
+      "desc": "A starter kit for Element UI generated by vue-cli",
+      "pushed_at": "2022-08-19",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "vuesion/vuesion",
+      "stars": 2869,
+      "desc": "The original open-source Vuesion 5: a Nuxt 3 boilerplate with design system, Storybook, Figma UI kit, authentication and testing. MIT licens",
+      "pushed_at": "2026-10-23",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "minimal-ui-kit/material-kit-react",
+      "stars": 2786,
+      "desc": "Minimal Dashboard - build with React Material UI components.",
+      "pushed_at": "2025-04-03",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "OnedocLabs/react-print-pdf",
+      "stars": 2563,
+      "desc": "Build and generate PDF using React 📄 UI kit for PDFs and print documents. Simple, reusable components and templates to create great invoices",
+      "pushed_at": "2024-09-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "react-ui-kit/dribbble2react",
+      "stars": 2554,
+      "desc": "Transform Dribbble designs to React-Native code | Shop UI Kit >>",
+      "pushed_at": "2021-09-22",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "jordansinger/SwiftUI-Kit",
+      "stars": 2535,
+      "desc": "A SwiftUI system components and interactions demo app",
+      "pushed_at": "2023-11-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "weixin/Miaow",
+      "stars": 2467,
+      "desc": "A set of plugins for Sketch include drawing links & marks, UI Kit & Color sync, font & text replacing.",
+      "pushed_at": "2019-03-04",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "AT-UI/at-ui",
+      "stars": 2313,
+      "desc": "A fresh and flat UI-Kit specially for desktop application, made with ♥ by Vue.js 2.0 (DEPRECATED)",
+      "pushed_at": "2023-01-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Idean/Flutter-Neumorphic",
+      "stars": 2191,
+      "desc": "A complete, ready to use, Neumorphic ui kit for Flutter, 🕶️ dark mode compatible",
+      "pushed_at": "2024-05-18",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "Baddaboo/ClassicKit",
+      "stars": 2187,
+      "desc": "💾 A collection of classic-style UI components for iOS",
+      "pushed_at": "2020-04-05",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "GeekyAnts/NativeBase-KitchenSink",
+      "stars": 2167,
+      "desc": "An example app with all the UI components of NativeBase",
+      "pushed_at": "2026-01-31",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "gege-circle/.github",
+      "stars": 2155,
+      "desc": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, m",
+      "pushed_at": "2025-10-04",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "rafaelconde/ios8-ui-kit",
+      "stars": 2010,
+      "desc": "And extended and updated to iOS 8 UI Kit for Sketch",
+      "pushed_at": "2014-10-16",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "chatscope/chat-ui-kit-react",
+      "stars": 1788,
+      "desc": "Build your own chat UI with React components in few minutes. Chat UI Kit from chatscope is an open source UI toolkit for developing web chat",
+      "pushed_at": "2025-05-15",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "DesignRevision/shards-ui",
+      "stars": 1708,
+      "desc": "🎨Shards is a beautiful & modern Bootstrap 4 UI kit packed with extra templates and components.",
+      "pushed_at": "2022-12-29",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "creativetimofficial/now-ui-kit",
+      "stars": 1692,
+      "desc": "Now UI Kit Bootstrap 4 - Designed by Invision. Coded by Creative Tim",
+      "pushed_at": "2024-06-26",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "youknowone/UI7Kit",
+      "stars": 1667,
+      "desc": "Backport flat-style UIKit from iOS7 to iOS5+",
+      "pushed_at": "2022-12-15",
+      "license": "NOASSERTION",
+      "archived": true
+    },
+    {
+      "full_name": "eluleci/FlatUI",
+      "stars": 1644,
+      "desc": "Android FlatUI Kit",
+      "pushed_at": "2014-09-25",
+      "license": null,
+      "archived": true
+    },
+    {
+      "full_name": "leo-elstin/Flutter-UI-Kits",
+      "stars": 1540,
+      "desc": "Flutter UI Designs !! ",
+      "pushed_at": "2022-08-28",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "netease-kit/nim-uikit-ios",
+      "stars": 1531,
+      "desc": "云信 IM UIKit 是基于 NIM SDK（网易云信 IM SDK）开发的一款即时通讯 UI 组件库，包括聊天、会话、圈组、搜索、群管理等组件。通过 IM UIKit，可快速集成包含 UI 界面的即时通讯应用。",
+      "pushed_at": "2026-12-08",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "blade-ui-kit/blade-ui-kit",
+      "stars": 1523,
+      "desc": "A set of renderless components to utilise in your Laravel Blade views.",
+      "pushed_at": "2025-05-23",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "Trixieapp/react-virgin",
+      "stars": 1502,
+      "desc": "The react-native UI Kit you've been looking for.",
+      "pushed_at": "2023-01-25",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "creativetimofficial/notus-nextjs",
+      "stars": 1492,
+      "desc": "Notus NextJS: Free Tailwind CSS UI Kit and Admin",
+      "pushed_at": "2024-07-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "olayemii/flutter-ui-kits",
+      "stars": 1490,
+      "desc": "Free Flutter UI Kits developed by Olayemi Garuba",
+      "pushed_at": "2026-06-20",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "steve228uk/MessengerKit",
+      "stars": 1483,
+      "desc": ":speech_balloon: A UI framework for building messenger interfaces on iOS",
+      "pushed_at": "2021-06-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Aashu-Dubey/React-Native-UI-Templates",
+      "stars": 1481,
+      "desc": "UI kits built in React-Native & TypeScript.",
+      "pushed_at": "2025-04-08",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mdbootstrap/mdb-react-ui-kit",
+      "stars": 1415,
+      "desc": "React 18 & Bootstrap 5 & Material Design 2.0 UI KIT",
+      "pushed_at": "2025-12-08",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "kazuhiro4949/PagingKit",
+      "stars": 1385,
+      "desc": "PagingKit provides customizable menu UI. It has more flexible layout and design than the other libraries. ",
+      "pushed_at": "2022-08-08",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "shadcnstore/shadcn-dashboard-landing-template",
+      "stars": 1309,
+      "desc": "Free shadcn admin dashboard template for Next.js: shadcn/ui on Base UI, Tailwind CSS v4, the ShadcnStore Dashboard Kit. MIT.",
+      "pushed_at": "2026-12-02",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "youngsoft/TangramKit",
+      "stars": 1208,
+      "desc": "TangramKit is a powerful iOS UI framework implemented by Swift. It integrates the functions with Android layout,iOS AutoLayout,SizeClass, HT",
+      "pushed_at": "2021-08-29",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Microwawe/mamba-ui",
+      "stars": 1183,
+      "desc": "Mamba UI is a free and open-sourced UI kit with 150+ Tailwind CSS components and templates.",
+      "pushed_at": "2024-04-03",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "marmelab/shadcn-admin-kit",
+      "stars": 1173,
+      "desc": "Component kit to build your Admin app with shadcn/ui",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    }
+  ]
+}

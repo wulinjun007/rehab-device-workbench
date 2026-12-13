@@ -1,0 +1,771 @@
+{
+  "q": "ui component library in:name,description",
+  "total": 11991,
+  "items": [
+    {
+      "full_name": "shadcn-ui/ui",
+      "stars": 130519,
+      "desc": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "base-ui",
+        "components",
+        "gen-ui",
+        "generative-ai",
+        "generative-ui"
+      ]
+    },
+    {
+      "full_name": "mui/material-ui",
+      "stars": 99484,
+      "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "material-design",
+        "material-ui",
+        "react",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "magicuidesign/magicui",
+      "stars": 24190,
+      "desc": "UI Library for Design Engineers. Animated components and effects you can copy and paste into your apps. Free. Open Source.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "components",
+        "framer-motion",
+        "nextjs",
+        "react",
+        "shadcn-ui",
+        "tailwindcss"
+      ]
+    },
+    {
+      "full_name": "radix-ui/primitives",
+      "stars": 19782,
+      "desc": "Radix Primitives is an open-source UI component library for building high-quality, accessible design systems and web apps. Maintained by @workos.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "colors",
+        "component-library",
+        "design-systems",
+        "radix-ui",
+        "react"
+      ]
+    },
+    {
+      "full_name": "tusen-ai/naive-ui",
+      "stars": 18644,
+      "desc": "A Vue 3 Component Library. Fairly Complete. Theme Customizable. Uses TypeScript. Fast.",
+      "pushed_at": "2026-11-14",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "ui-components",
+        "vue",
+        "vue-typescript",
+        "vue3-components"
+      ]
+    },
+    {
+      "full_name": "riot/riot",
+      "stars": 14924,
+      "desc": "Simple and elegant component-based UI library",
+      "pushed_at": "2026-11-12",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "client-side",
+        "customelement",
+        "customelements",
+        "customtags",
+        "elegant",
+        "framework"
+      ]
+    },
+    {
+      "full_name": "primefaces/primevue",
+      "stars": 14449,
+      "desc": "Next Generation Vue UI Component Library",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "nuxt",
+        "nuxtjs",
+        "vue",
+        "vue-component",
+        "vue-components",
+        "vue-datatable"
+      ]
+    },
+    {
+      "full_name": "primefaces/primeng",
+      "stars": 12487,
+      "desc": "The Most Complete Angular UI Component Library",
+      "pushed_at": "2026-12-03",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "angular",
+        "charts",
+        "components",
+        "datagrid",
+        "datatable",
+        "mit"
+      ]
+    },
+    {
+      "full_name": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 / RN 0.81, Eva and M",
+      "pushed_at": "2026-10-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "eva-design-system",
+        "react",
+        "react-native",
+        "react-native-web",
+        "typescript"
+      ]
+    },
+    {
+      "full_name": "themesberg/flowbite",
+      "stars": 9415,
+      "desc": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "components",
+        "css",
+        "design-system",
+        "eslint",
+        "figma",
+        "flowbite"
+      ]
+    },
+    {
+      "full_name": "NG-ZORRO/ng-zorro-antd",
+      "stars": 9204,
+      "desc": "Angular UI Component Library based on Ant Design",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "angular",
+        "angular-components",
+        "angular-directives",
+        "angular-ui-components",
+        "ant",
+        "ant-design"
+      ]
+    },
+    {
+      "full_name": "radix-ui/themes",
+      "stars": 8925,
+      "desc": "Radix Themes is an open-source component library optimized for fast development, easy maintenance, and accessibility. Maintained by @workos.",
+      "pushed_at": "2026-04-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "colors",
+        "component-library",
+        "design-systems",
+        "radix-ui",
+        "react"
+      ]
+    },
+    {
+      "full_name": "primefaces/primereact",
+      "stars": 8310,
+      "desc": "The Most Complete React UI Component Library",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "bootstrap",
+        "bootstrap-table",
+        "charts",
+        "datatable",
+        "flex",
+        "flex-carousel"
+      ]
+    },
+    {
+      "full_name": "react95-io/React95",
+      "stars": 7310,
+      "desc": "🌈🕹  Windows 95 style UI component library for React",
+      "pushed_at": "2024-01-14",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "components",
+        "design-system",
+        "react",
+        "reactjs",
+        "styled-components"
+      ]
+    },
+    {
+      "full_name": "wix/react-native-ui-lib",
+      "stars": 7150,
+      "desc": "UI Components Library for React Native",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "android",
+        "components",
+        "hacktoberfest",
+        "ios",
+        "react-native",
+        "tools"
+      ]
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "accessible",
+        "component-library",
+        "design-system",
+        "headless",
+        "nuxt"
+      ]
+    },
+    {
+      "full_name": "DavidHDev/canvas-ui",
+      "stars": 5897,
+      "desc": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
+      "pushed_at": "2026-12-02",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "animation",
+        "canvas",
+        "component-library",
+        "components",
+        "creative-coding",
+        "design-engineering"
+      ]
+    },
+    {
+      "full_name": "arco-design/arco-design",
+      "stars": 5789,
+      "desc": "A comprehensive React UI components library based on Arco Design",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arco-design",
+        "component-library",
+        "customize",
+        "design-system",
+        "react",
+        "ui"
+      ]
+    },
+    {
+      "full_name": "guokaigdg/animal-island-ui",
+      "stars": 5278,
+      "desc": "A Kawaii React UI component library | Vibe-coding friendly 一个可爱的 React UI 组件库 | vibecoding 友好",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "react",
+        "typescript",
+        "ui-components",
+        "ui-design",
+        "vibecoding"
+      ]
+    },
+    {
+      "full_name": "dotnetcore/BootstrapBlazor",
+      "stars": 4988,
+      "desc": "Bootstrap Blazor is an enterprise-level UI component library based on Bootstrap and Blazor.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "blazor",
+        "bootstrap",
+        "net10",
+        "net11",
+        "net6",
+        "net7"
+      ]
+    },
+    {
+      "full_name": "microsoft/fluentui-blazor",
+      "stars": 4868,
+      "desc": "Microsoft Fluent UI Blazor components library. For use with ASP.NET Core Blazor applications",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "adaptive-ui",
+        "blazor",
+        "component-architecture",
+        "component-library",
+        "components",
+        "csharp"
+      ]
+    },
+    {
+      "full_name": "radzenhq/radzen-blazor",
+      "stars": 4398,
+      "desc": "Radzen Blazor is the most sophisticated free UI component library for Blazor: 160+ native components including DataGrid, Scheduler, Gantt and 30+ chart types, w",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "asp-net-core",
+        "blazor",
+        "blazor-application",
+        "blazor-components",
+        "blazor-ui",
+        "blazor-ui-components"
+      ]
+    },
+    {
+      "full_name": "taiga-family/taiga-ui",
+      "stars": 4105,
+      "desc": "Angular components library for awesome people",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "angular",
+        "best-practices",
+        "cdk",
+        "component-library",
+        "components",
+        "design-patterns"
+      ]
+    },
+    {
+      "full_name": "ui-layouts/uilayouts",
+      "stars": 3906,
+      "desc": "UI Layouts isn’t just a library. It’s your complete front-end universe with components, effects, design tools, and ready-to-use blocks, everything you need to b",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accordion-component",
+        "animated-tabs",
+        "apple-ui",
+        "codehike",
+        "component-library",
+        "components"
+      ]
+    },
+    {
+      "full_name": "React95/React95",
+      "stars": 3851,
+      "desc": "A React components library with Win95 UI",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "design-system",
+        "hacktoberfest",
+        "react",
+        "storybook",
+        "vanilla-extract",
+        "vanilla-extract-css"
+      ]
+    },
+    {
+      "full_name": "epicmaxco/vuestic-ui",
+      "stars": 3748,
+      "desc": "Vuestic UI is an open-source Vue 3 component library designed for rapid development, easy maintenance, and high accessibility. Maintained by Epicmax (@epicmaxco",
+      "pushed_at": "2026-12-08",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessibility",
+        "components",
+        "javascript",
+        "semantic",
+        "typescript",
+        "ui-components"
+      ]
+    },
+    {
+      "full_name": "stfalcon-studio/ChatKit",
+      "stars": 3720,
+      "desc": "Android library. Flexible components for chat UI implementation with flexible possibilities for styling, customizing and data management.  Made by Stfalcon",
+      "pushed_at": "2022-05-23",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "android",
+        "android-library",
+        "chat",
+        "chatview",
+        "jsqmessagesviewcontroller",
+        "messages"
+      ]
+    },
+    {
+      "full_name": "Ramotion/swift-ui-animation-components-and-libraries",
+      "stars": 3719,
+      "desc": "Swift UI libraries, iOS components and animations by @Ramotion",
+      "pushed_at": "2022-01-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ios",
+        "libraries",
+        "library",
+        "swift"
+      ]
+    },
+    {
+      "full_name": "pedrovgs/DraggablePanel",
+      "stars": 2951,
+      "desc": "Android library used to create an awesome Android UI based on a draggable element similar to the last YouTube graphic component.",
+      "pushed_at": "2017-06-12",
+      "license": "Apache-2.0",
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "rilyu/teaset",
+      "stars": 2926,
+      "desc": "A UI library for react native, provides 20+ pure JS(ES6) components, focusing on content display and action control.",
+      "pushed_at": "2021-05-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "badge",
+        "carousel",
+        "checkbox",
+        "framework",
+        "library",
+        "listrow"
+      ]
+    },
+    {
+      "full_name": "franken-ui/ui",
+      "stars": 2605,
+      "desc": "Franken UI is an HTML-first UI component library built on UIkit 3 and extended with LitElement, inspired by shadcn/ui.",
+      "pushed_at": "2026-06-14",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component",
+        "css",
+        "design-system",
+        "framework",
+        "shadcn",
+        "shadcn-ui"
+      ]
+    },
+    {
+      "full_name": "vercel/ai-elements",
+      "stars": 2548,
+      "desc": "AI Elements is a component library and custom registry built on top of shadcn/ui to help you build AI-native applications faster.",
+      "pushed_at": "2026-12-07",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "ai",
+        "elements",
+        "shadcn-ui",
+        "vercel"
+      ]
+    },
+    {
+      "full_name": "elevenlabs/ui",
+      "stars": 2508,
+      "desc": "ElevenLabs UI is a component library and custom registry built on top of shadcn/ui to help you build multimodal agents faster.",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "audio",
+        "components",
+        "elevenlabs",
+        "shadcn-ui"
+      ]
+    },
+    {
+      "full_name": "graphieros/vue-data-ui",
+      "stars": 2457,
+      "desc": "An open source user-empowering data visualization Vue 3 components library for eloquent data storytelling",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "charts",
+        "components-library",
+        "dashboard",
+        "data-storytelling",
+        "data-visualization",
+        "donut"
+      ]
+    },
+    {
+      "full_name": "lobehub/lobe-ui",
+      "stars": 2316,
+      "desc": "🍭  Lobe UI - an open-source UI component library for building AIGC web apps",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "aigc",
+        "antd",
+        "chatbot",
+        "design-system",
+        "dumi",
+        "lobehub"
+      ]
+    },
+    {
+      "full_name": "opentiny/tiny-vue",
+      "stars": 2276,
+      "desc": "TinyVue is an enterprise-class UI component library of OpenTiny community, support both Vue.js 2 and Vue.js 3, as well as PC and mobile.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "frontend",
+        "headless-components",
+        "opentiny",
+        "renderless-components",
+        "tiny-vue"
+      ]
+    },
+    {
+      "full_name": "MunifTanjim/nui.nvim",
+      "stars": 2137,
+      "desc": "UI Component Library for Neovim.",
+      "pushed_at": "2026-08-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "lua",
+        "neovim",
+        "neovim-plugin",
+        "neovim-ui",
+        "nvim",
+        "ui-components"
+      ]
+    },
+    {
+      "full_name": "surface-ui/surface",
+      "stars": 2134,
+      "desc": "A server-side rendering component library for Phoenix",
+      "pushed_at": "2026-03-25",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "microsoft/vscode-webview-ui-toolkit",
+      "stars": 2102,
+      "desc": "A component library for building webview-based extensions in Visual Studio Code.",
+      "pushed_at": "2024-09-24",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "component-library",
+        "visual-studio-code",
+        "vscode"
+      ]
+    },
+    {
+      "full_name": "Ramotion/android-ui-animation-components-and-libraries",
+      "stars": 2061,
+      "desc": "Android UI libraries, components and animations by @ramotion",
+      "pushed_at": "2020-04-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "android",
+        "java",
+        "kotlin",
+        "library"
+      ]
+    },
+    {
+      "full_name": "nachos-ui/nachos-ui",
+      "stars": 2051,
+      "desc": "Nachos UI is a React Native component library.",
+      "pushed_at": "2021-03-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "react",
+        "react-native",
+        "react-native-web",
+        "uikit",
+        "web"
+      ]
+    },
+    {
+      "full_name": "hellof2e/quark-design",
+      "stars": 1917,
+      "desc": "Browser-native component library, framework-agnostic, base on web components.(企业级 H5 UI 组件库，无框架，即插即用。)",
+      "pushed_at": "2025-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "quarkc",
+        "quarkd",
+        "webcomponent",
+        "webcomponents"
+      ]
+    },
+    {
+      "full_name": "kuma-ui/kuma-ui",
+      "stars": 1863,
+      "desc": "🐻‍❄️ A Headless, Utility-First, and Zero-Runtime UI Component Library ✨",
+      "pushed_at": "2026-05-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "css-in-js",
+        "headless",
+        "react",
+        "utility-first",
+        "zero-runtime"
+      ]
+    },
+    {
+      "full_name": "DevCloudFE/ng-devui",
+      "stars": 1815,
+      "desc": "Angular UI Component Library based on DevUI Design",
+      "pushed_at": "2025-05-22",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "angular",
+        "angular-components",
+        "angular-ui-components",
+        "angular12",
+        "devui",
+        "enterprise"
+      ]
+    },
+    {
+      "full_name": "rgossiaux/svelte-headlessui",
+      "stars": 1789,
+      "desc": "Unofficial Svelte port of the Headless UI component library",
+      "pushed_at": "2024-03-31",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "svelte",
+        "svelte-components",
+        "svelte3",
+        "sveltejs"
+      ]
+    },
+    {
+      "full_name": "Unity-UI-Extensions/com.unity.uiextensions",
+      "stars": 1755,
+      "desc": "The Unity UI library of controls, components and other useful features for extending the Unity UI solution for Unity",
+      "pushed_at": "2026-12-02",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "unity-package",
+        "unity3d"
+      ]
+    },
+    {
+      "full_name": "anubhavsrivastava/awesome-ui-component-library",
+      "stars": 1737,
+      "desc": "Curated list of framework component libraries for UI styles/toolkit",
+      "pushed_at": "2026-12-08",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bootstrap-library",
+        "component-library",
+        "components",
+        "framework"
+      ]
+    },
+    {
+      "full_name": "GetStream/stream-chat-android",
+      "stars": 1671,
+      "desc": ":speech_balloon: Android Chat SDK ➜ Stream Chat API. UI component libraries for chat apps. Kotlin & Jetpack Compose messaging SDK for Android chat",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "android",
+        "android-chat",
+        "android-chat-sdk",
+        "android-messaging",
+        "chat",
+        "chat-api"
+      ]
+    },
+    {
+      "full_name": "TailGrids/tailgrids",
+      "stars": 1667,
+      "desc": "Open-source React UI library built with Tailwind CSS. Production-ready components, blocks, and templates to help you build modern, accessible web apps faster.",
+      "pushed_at": "2026-12-01",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "component-library",
+        "components",
+        "design-system",
+        "frontend",
+        "icons",
+        "nextjs-ui-components"
+      ]
+    },
+    {
+      "full_name": "saas-js/saas-ui",
+      "stars": 1658,
+      "desc": "The React component library for startups, built with Chakra UI.",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "accessible",
+        "chakra-ui",
+        "components",
+        "design-system",
+        "emotion",
+        "library"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "full_name": "OpenHands/OpenHands",
+  "html_url": "https://github.com/OpenHands/OpenHands",
+  "description": "🙌 OpenHands: AI-Driven Development",
+  "stargazers_count": 95458,
+  "forks_count": 12828,
+  "open_issues_count": 1391,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2024-03-13T03:33:31Z",
+  "pushed_at": "2026-12-13T10:44:33Z",
+  "default_branch": "main",
+  "homepage": "https://openhands.dev",
+  "license": "MIT",
+  "topics": [
+    "agent",
+    "artificial-intelligence",
+    "chatgpt",
+    "claude-ai",
+    "cli",
+    "developer-tools",
+    "gpt",
+    "llm",
+    "openai"
+  ],
+  "query": "All-Hands-AI/OpenHands",
+  "latest_release": {
+    "tag": "v1.54.0",
+    "published_at": "2026-12-12T19:42:56Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/OpenHands/OpenHands/blob/main/README.md",
+    "blob_sha": "bae2ad91476706138bb927f3207d627cda42864c"
+  }
+}

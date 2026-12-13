@@ -1,0 +1,62 @@
+## CrewAI flow
+ERR gh: Not Found (HTTP 404)
+## CrewAI persistence
+lib/crewai/src/crewai/flow/persistence/sqlite.py  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/persistence/sqlite.py
+lib/crewai/src/crewai/flow/persistence/decorators.py  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/persistence/decorators.py
+lib/crewai/src/crewai/flow/runtime/__init__.py  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/src/crewai/flow/runtime/__init__.py
+lib/crewai/tests/test_flow_state_history.py  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/lib/crewai/tests/test_flow_state_history.py
+total=12
+## CrewAI HITL
+docs/edge/en/guides/frontend/human-in-the-loop.mdx  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/edge/en/guides/frontend/human-in-the-loop.mdx
+docs/v1.15.35/en/guides/frontend/human-in-the-loop.mdx  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/v1.15.35/en/guides/frontend/human-in-the-loop.m
+docs/v1.15.52/en/guides/frontend/human-in-the-loop.mdx  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/v1.15.52/en/guides/frontend/human-in-the-loop.m
+docs/v1.15.49/en/guides/frontend/human-in-the-loop.mdx  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/v1.15.49/en/guides/frontend/human-in-the-loop.m
+docs/v1.15.45/en/guides/frontend/human-in-the-loop.mdx  https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/docs/v1.15.45/en/guides/frontend/human-in-the-loop.m
+total=38
+## CrewAI ollama/README
+# https://github.com/crewAIInc/crewAI/blob/main/README.md  (739 行)
+   58  > CrewAI is an open-source Python framework with high-level abstractions and low-level APIs for building production-ready multi-agent workflows.
+      ...
+   62  - **CrewAI Flows**: Build event-driven automations that combine precise workflow control, single LLM calls, and native support for Crews.
+      ...
+   75  - **Tracing & Observability**: Monitor and track your AI agents and workflows in real-time, including metrics, logs, and traces.
+      ...
+   92    - [Understanding Flows and Crews](#understanding-flows-and-crews)
+      ...
+  102    - [Using Crews and Flows Together](#using-crews-and-flows-together)
+      ...
+  134  This installs the official [CrewAI Skills](https://github.com/crewAIInc/skills) — structured instructions that teach coding agents how to scaffold Flows, configure Crews, design agent
+      ...
+## CrewAI delegation
+total=0
+## MCP resumable
+src/mcp/shared/message.py  https://github.com/modelcontextprotocol/python-sdk/blob/51a5962b1e246802a2cca54e8fdf81799c2a30fb/src/mcp/shared/message.py
+docs/migration.md  https://github.com/modelcontextprotocol/python-sdk/blob/51a5962b1e246802a2cca54e8fdf81799c2a30fb/docs/migration.md
+src/mcp/shared/dispatcher.py  https://github.com/modelcontextprotocol/python-sdk/blob/51a5962b1e246802a2cca54e8fdf81799c2a30fb/src/mcp/shared/dispatcher.py
+src/mcp/client/session.py  https://github.com/modelcontextprotocol/python-sdk/blob/51a5962b1e246802a2cca54e8fdf81799c2a30fb/src/mcp/client/session.py
+src/mcp/client/streamable_http.py  https://github.com/modelcontextprotocol/python-sdk/blob/51a5962b1e246802a2cca54e8fdf81799c2a30fb/src/mcp/client/streamable_http.py
+total=10
+## MCP types
+ERR gh: Not Found (HTTP 404)
+## OAI handoff docs
+# https://github.com/openai/openai-agents-python/blob/v0.27.0/docs/handoffs.md  (175 行)
+   11  If you pass plain `Agent` instances, their [`handoff_description`][agents.agent.Agent.handoff_description] (when set) is appended to the default tool description. Use it to hint when 
+      ...
+   13  You can create a handoff using the [`handoff()`][agents.handoffs.handoff] function provided by the Agents SDK. This function allows you to specify the agent to hand off to, along with
+      ...
+   26  triage_agent = Agent(name="Triage agent", handoffs=[billing_agent, handoff(refund_agent)])
+      ...
+   29  1. You can use the agent directly (as in `billing_agent`), or you can use the `handoff()` function.
+      ...
+## OAI tracing docs
+# https://github.com/openai/openai-agents-python/blob/v0.27.0/docs/tracing.md  (255 行)
+    9      1. You can globally disable tracing by setting the env var `OPENAI_AGENTS_DISABLE_TRACING=1`
+      ...
+  104  Disabling tracing prevents the default provider from creating new traces and spans, but it does not discard data that its processors already buffered. [`flush_traces()`][agents.tracin
+      ...
+  141  ## Sensitive data
+      ...
+  143  Certain spans may capture potentially sensitive data.
+      ...
+  145  The `generation_span()` stores the inputs/outputs of the LLM generation, and `function_span()` stores the inputs/outputs of function calls. These may contain sensitive data, so you ca
+      ...

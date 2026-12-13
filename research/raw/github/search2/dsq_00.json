@@ -1,0 +1,406 @@
+{
+  "q": "topic:design-system",
+  "total": 10985,
+  "items": [
+    {
+      "full_name": "donnemartin/system-design-primer",
+      "stars": 380247,
+      "desc": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
+      "pushed_at": "2026-09-15",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "VoltAgent/awesome-design-md",
+      "stars": 139888,
+      "desc": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matchi",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Leonxlnx/taste-skill",
+      "stars": 128839,
+      "desc": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mui/material-ui",
+      "stars": 99484,
+      "desc": "Material UI: Comprehensive React component library that implements Google's Material Design. Free forever.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "saadeghi/daisyui",
+      "stars": 43193,
+      "desc": "🌼 🌼 🌼 🌼 🌼  The most popular, free and open-source Tailwind CSS component library",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/chakra-ui",
+      "stars": 40796,
+      "desc": "Chakra UI is a component system for building SaaS products with speed ⚡️",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "onlook-dev/onlook",
+      "stars": 28302,
+      "desc": "The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, t",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "pedronauck/docz",
+      "stars": 23551,
+      "desc": "✍ It has never been so easy to document your things!",
+      "pushed_at": "2025-11-21",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "gztchan/awesome-design",
+      "stars": 17899,
+      "desc": "🌟 Curated design resources from all over the world.",
+      "pushed_at": "2024-07-04",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "stenciljs/core",
+      "stars": 13168,
+      "desc": "A toolchain for building scalable, enterprise-ready component systems on top of TypeScript and Web Component standards. Stencil components c",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "primer/css",
+      "stars": 13068,
+      "desc": "Primer is GitHub's design system. This is the CSS implementation",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "markmead/hyperui",
+      "stars": 12294,
+      "desc": "Free Tailwind CSS v4 components for your next project, designed to enhance your web development with the latest features and styles 🚀",
+      "pushed_at": "2026-12-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "jdan/98.css",
+      "stars": 11668,
+      "desc": "A design system for building faithful recreations of old UIs",
+      "pushed_at": "2025-09-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "mui/base-ui",
+      "stars": 11630,
+      "desc": "Unstyled UI components for building accessible web apps and design systems. From the creators of Radix, Floating UI, and Material UI.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "material-components/material-web",
+      "stars": 11537,
+      "desc": "Material Design Web Components",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "DouyinFE/semi-design",
+      "stars": 10716,
+      "desc": "🚀A modern, comprehensive, flexible design system and React UI library, AI-friendly built-in.🎨Provide 3000+ Design Tokens, easy to build your",
+      "pushed_at": "2026-11-24",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "akveo/react-native-ui-kitten",
+      "stars": 10670,
+      "desc": "React Native UI library built on the Eva Design System: 30+ themeable, accessible components for iOS, Android and web. TypeScript, React 19 ",
+      "pushed_at": "2026-10-06",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "carbon-design-system/carbon",
+      "stars": 9691,
+      "desc": "A design system built by IBM",
+      "pushed_at": "2026-12-12",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "themesberg/flowbite",
+      "stars": 9415,
+      "desc": "Open-source UI component library and front-end development framework based on Tailwind CSS",
+      "pushed_at": "2026-12-05",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "nuejs/nue",
+      "stars": 8799,
+      "desc": "Fastest way to build modern websites",
+      "pushed_at": "2026-02-17",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "grommet/grommet",
+      "stars": 8350,
+      "desc": "a react-based framework that provides accessibility, modularity, responsiveness, and theming in a tidy package",
+      "pushed_at": "2026-12-11",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "dickwu/apple-design-skill",
+      "stars": 8044,
+      "desc": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cur",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "rebassjs/rebass",
+      "stars": 7896,
+      "desc": ":atom_symbol: React primitive UI components built with styled-system.",
+      "pushed_at": "2023-07-27",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "react95-io/React95",
+      "stars": 7310,
+      "desc": "🌈🕹  Windows 95 style UI component library for React",
+      "pushed_at": "2024-01-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "unovue/reka-ui",
+      "stars": 7005,
+      "desc": "An open-source UI component library for building high-quality, accessible design systems and web apps for Vue. Previously Radix Vue",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "elastic/eui",
+      "stars": 6389,
+      "desc": "Elastic UI Framework 🙌",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false
+    },
+    {
+      "full_name": "vmware-archive/clarity",
+      "stars": 6380,
+      "desc": "Clarity is a scalable, accessible, customizable, open source design system built with web components. Works with any JavaScript framework, b",
+      "pushed_at": "2023-03-16",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "nateherkai/scroll-craft",
+      "stars": 6325,
+      "desc": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also availab",
+      "pushed_at": "2026-09-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/panda",
+      "stars": 6273,
+      "desc": "🐼 Universal, Type-Safe, CSS-in-JS Framework for Design Systems ⚡️",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "Shopify/polaris-react-archive",
+      "stars": 6144,
+      "desc": "Shopify's Polaris Design System - React implementation (Deprecated)",
+      "pushed_at": "2026-09-11",
+      "license": "NOASSERTION",
+      "archived": true
+    },
+    {
+      "full_name": "Appllama/appllama-skills",
+      "stars": 6104,
+      "desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+      "pushed_at": "2026-11-21",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "skeletonlabs/skeleton",
+      "stars": 6100,
+      "desc": "Skeleton is an adaptive design system powered by Tailwind CSS.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "basscss/basscss",
+      "stars": 5895,
+      "desc": "Low-level CSS Toolkit – the original Functional/Utility/Atomic CSS library",
+      "pushed_at": "2022-12-30",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "arco-design/arco-design",
+      "stars": 5789,
+      "desc": "A comprehensive React UI components library based on Arco Design",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "chakra-ui/ark",
+      "stars": 5510,
+      "desc": "Unstyled, accessible UI components for your design System. Works in React, Vue, Solid, and Svelte.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "system-ui/theme-ui",
+      "stars": 5411,
+      "desc": "Build consistent, themeable React apps based on constraint-based design principles",
+      "pushed_at": "2026-06-14",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "gluestack/gluestack-ui",
+      "stars": 5388,
+      "desc": "React & React Native Components & Patterns (copy-paste components & patterns crafted with Tailwind CSS (NativeWind))",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false
+    },
+    {
+      "full_name": "Manavarya09/design-extract",
+      "stars": 5318,
+      "desc": "Extract any website's complete design system with one command. DTCG tokens, semantic+primitive+composite, MCP server for Claude Code/Cursor/",
+      "pushed_at": "2026-12-09",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "VoltAgent/awesome-claude-design",
+      "stars": 4849,
+      "desc": "Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one shot.",
+      "pushed_at": "2026-06-20",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "alibaba-fusion/next",
+      "stars": 4680,
+      "desc": "🦍 A configurable component library for web built on React. ",
+      "pushed_at": "2026-12-07",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "oil-oil/oil-ui",
+      "stars": 4577,
+      "desc": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real scre",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "geist-org/geist-ui",
+      "stars": 4541,
+      "desc": "A design system for building modern websites and applications.",
+      "pushed_at": "2026-06-01",
+      "license": "MIT",
+      "archived": true
+    },
+    {
+      "full_name": "pinterest/gestalt",
+      "stars": 4388,
+      "desc": "A set of React UI components that supports Pinterest’s design language",
+      "pushed_at": "2026-10-05",
+      "license": "Apache-2.0",
+      "archived": false
+    },
+    {
+      "full_name": "dembrandt/dembrandt",
+      "stars": 4186,
+      "desc": "Extract any website’s design system into tokens in seconds: logo, colors, typography, borders & more. One command.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "bergside/awesome-design-skills",
+      "stars": 4035,
+      "desc": "List of 67 awesome DESIGN.md and SKILL.md design skill files for agentic tools like Claude Design, Google Stitch, Codex, Cursor, and other A",
+      "pushed_at": "2026-06-28",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "sakofchit/system.css",
+      "stars": 3955,
+      "desc": "A design system for building retro Apple interfaces",
+      "pushed_at": "2023-11-26",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "primer/react",
+      "stars": 3954,
+      "desc": "An implementation of GitHub's Primer Design System using React",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "youneslaaroussi/ui-buttons",
+      "stars": 3879,
+      "desc": "100 Modern CSS Buttons. Every style that you can imagine.",
+      "pushed_at": "2022-08-01",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "shadcn-ui/lint",
+      "stars": 3853,
+      "desc": "An agent-first linter for Tailwind design systems. Write design system rules that agents can verify.",
+      "pushed_at": "2026-11-02",
+      "license": "MIT",
+      "archived": false
+    },
+    {
+      "full_name": "React95/React95",
+      "stars": 3851,
+      "desc": "A React components library with Win95 UI",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false
+    }
+  ]
+}

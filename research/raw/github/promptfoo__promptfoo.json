@@ -1,0 +1,39 @@
+{
+  "full_name": "promptfoo/promptfoo",
+  "html_url": "https://github.com/promptfoo/promptfoo",
+  "description": "Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and more. Simple declarative configs with command line and CI/CD integration.  Used by OpenAI and Anthropic.",
+  "stargazers_count": 28309,
+  "forks_count": 3015,
+  "open_issues_count": 1121,
+  "language": "TypeScript",
+  "archived": false,
+  "created_at": "2023-04-28T15:48:49Z",
+  "pushed_at": "2026-12-13T10:45:41Z",
+  "default_branch": "main",
+  "homepage": "https://promptfoo.dev",
+  "license": "MIT",
+  "topics": [
+    "ci",
+    "ci-cd",
+    "cicd",
+    "evaluation",
+    "evaluation-framework",
+    "llm",
+    "llm-eval",
+    "llm-evaluation",
+    "llm-evaluation-framework",
+    "llmops",
+    "pentesting",
+    "prompt-engineering"
+  ],
+  "query": "promptfoo/promptfoo",
+  "latest_release": {
+    "tag": "0.128.0",
+    "published_at": "2026-12-13T07:33:50Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/promptfoo/promptfoo/blob/main/README.md",
+    "blob_sha": "2a56017c2609e3a92d7d5539147c9c7e620a3420"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "mobile": {
+    "index.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "workflows.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link",
+        "TABLE.tbl"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "trials.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link",
+        "TABLE.tbl"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "strategy.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link",
+        "TABLE.tbl"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "risks.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "performance.html": {
+      "overflow_x": false,
+      "wide": [
+        "A.link",
+        "A.link",
+        "A.link",
+        "TABLE.tbl"
+      ],
+      "small_targets": 0,
+      "errors": []
+    },
+    "design.html": {
+      "overflow_x": false,
+      "wide": [],
+      "small_targets": 0,
+      "errors": []
+    }
+  },
+  "reduced": {
+    "index.html": {
+      "logs_visible": true,
+      "video_has_controls": true,
+      "scrub_is_plain": true,
+      "hero_anim_ms": "0.001s"
+    }
+  },
+  "a11y": {
+    "index.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "workflows.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "trials.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "strategy.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "risks.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "performance.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    },
+    "design.html": {
+      "h1": 1,
+      "heading_skips": 0,
+      "img_no_alt": 0,
+      "button_no_name": 0,
+      "main_landmark": true,
+      "nav_landmark": true,
+      "skip_link": true,
+      "lang": "zh-CN",
+      "inline_links_target": 0
+    }
+  },
+  "player_ms": 24
+}

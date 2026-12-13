@@ -1,0 +1,29 @@
+{
+  "full_name": "vercel/geist-font",
+  "html_url": "https://github.com/vercel/geist-font",
+  "description": null,
+  "stargazers_count": 3832,
+  "forks_count": 127,
+  "open_issues_count": 60,
+  "language": "HTML",
+  "archived": false,
+  "created_at": "2023-10-16T17:02:23Z",
+  "pushed_at": "2026-12-10T20:29:41Z",
+  "default_branch": "main",
+  "homepage": "https://vercel.com/font",
+  "license": "OFL-1.1",
+  "topics": [
+    "font",
+    "variable-fonts"
+  ],
+  "query": "vercel/geist-font",
+  "latest_release": {
+    "tag": "v1.10.0",
+    "published_at": "2026-12-10T14:20:59Z"
+  },
+  "readme": {
+    "path": "readme.md",
+    "html_url": "https://github.com/vercel/geist-font/blob/main/readme.md",
+    "blob_sha": "2ec050418d8a164267942e4e0286efbe9f531a6c"
+  }
+}

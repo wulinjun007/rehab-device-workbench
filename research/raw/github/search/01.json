@@ -1,0 +1,346 @@
+{
+  "q": "stroke rehabilitation",
+  "total": 449,
+  "items": [
+    {
+      "full_name": "Muhammad-Arsalan03/Adaptive-Control-of-Lower-limb-exoskeleton-Robot",
+      "stars": 16,
+      "desc": "Developed an adaptive (Robust and passivity based ) controller for the lower limb exoskeleton device/ walk assist device to provide rehabilitation to the stroke effected patients.",
+      "pushed_at": "2022-07-12T15:19:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "petteriTeikari/KiMoRe_wrapper",
+      "stars": 14,
+      "desc": "MATLAB/R wrangling for the KiMoRe kinematic rehabilitation dataset (Capecci et al., 2019, IEEE TNSRE). Kinect motion capture for stroke and Parkinson's",
+      "pushed_at": "2026-02-16T15:48:57Z",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "kimore-dataset",
+        "kinect",
+        "matlab",
+        "motion-capture",
+        "parkinsons-disease",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "bdeekshith066/Neuro-Well",
+      "stars": 9,
+      "desc": "Your neuro-rehabilitation platform. Recovering from a stroke, brain injury, or other neurological conditions, we offer personalized plans, virtual therapy, and support tools",
+      "pushed_at": "2025-03-06T04:38:18Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "chatbot",
+        "computer-vision",
+        "games",
+        "gemini-api",
+        "google-sheets",
+        "mediapipe"
+      ]
+    },
+    {
+      "full_name": "rashwinr/WISE",
+      "stars": 7,
+      "desc": "We are creating a wearable jacket for arm rehabilitation of stroke patients.",
+      "pushed_at": "2020-03-17T21:05:13Z",
+      "license": "Apache-2.0",
+      "archived": true,
+      "topics": []
+    },
+    {
+      "full_name": "PraveenKumar3003/A-Portable-non-invasive-Muscle-Monitoring-Device",
+      "stars": 7,
+      "desc": "Developed a non-invasive EMG-based device to detect shoulder dislocation and monitor stroke-related muscle impairments. The system provides real-time muscle signal analysis, aiding in early diagnosis and rehabilitation support.",
+      "pushed_at": "2025-05-12T00:50:54Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "wxk1224/PA-TCNet",
+      "stars": 6,
+      "desc": "Pathology-aware framework for cross-subject MI-EEG decoding in stroke rehabilitation.",
+      "pushed_at": "2026-08-07T20:09:56Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "simosgorby/ASPEN-DEMO",
+      "stars": 6,
+      "desc": "Assisted-as-needed sEMG-triggered control of an upper limb exoskeleton for Post-stroke home rEhabilitatioN",
+      "pushed_at": "2026-01-18T22:18:56Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "cobots",
+        "emg",
+        "exoskeleton",
+        "medical-robot",
+        "stroke-rehabilitation",
+        "upper-limb-exoskeleton"
+      ]
+    },
+    {
+      "full_name": "AYurkewich/My-HERO",
+      "stars": 5,
+      "desc": "My-HERO myoelectric soft robotic glove for stroke rehabilitation",
+      "pushed_at": "2020-03-04T22:36:03Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JihanDesai/FushichoAI-Stroke-Rehabilitation-by-CV",
+      "stars": 5,
+      "desc": "Up to 70% of post-stroke patients perform home exercises incorrectly, risking re-injury. FushichōAI turns any webcam into a live AI rehab coach. Powered by MediaPipe Pose, it tracks joint angles locally with instant voice feedback and 100% privacy—making safe physical therapy accessible to anyone, anywhere.",
+      "pushed_at": "2026-08-28T15:49:29Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "healthcare",
+        "mediapipe",
+        "pose-detection",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "nnrg/BiLex",
+      "stars": 5,
+      "desc": "A neural network model of the bilingual lexicon, which can be used to simulate damage and rehabilitation from neurological disorders such as stroke.",
+      "pushed_at": "2021-12-14T20:51:47Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "cherrytank/stroke_rehabilitation_app",
+      "stars": 4,
+      "desc": null,
+      "pushed_at": "2023-12-21T12:38:10Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Mustafahan786/MUSED-1",
+      "stars": 4,
+      "desc": "Public multichannel sEMG dataset for stroke rehabilitation research, including recordings from healthy participants and stroke patients for hand-gesture recognition, biomedical signal processing, machine learning, and rehabilitation robotics.",
+      "pushed_at": "2026-09-15T15:00:23Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomedical-signals",
+        "dataset",
+        "electromyography",
+        "machine-learning",
+        "rehabilitation-robotics",
+        "semg"
+      ]
+    },
+    {
+      "full_name": "meetpotdar777/Active-Resistance-Haptic-Rehabilitation-Glove",
+      "stars": 4,
+      "desc": "An intelligent, closed-loop haptic glove for neuromuscular rehabilitation. It provides dynamic, servo-driven resistance training and real-time biometric tracking to assist in stroke and injury recovery. Engineered for adaptive, data-driven physical therapy.",
+      "pushed_at": "2026-05-08T13:33:24Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "arduino",
+        "assistive-tech",
+        "biometrics",
+        "esp32",
+        "haptics",
+        "physical-therapy"
+      ]
+    },
+    {
+      "full_name": "agroofficial1256-spec/SARVAM",
+      "stars": 4,
+      "desc": "SARVAM is a web app made for post Rehabilitation for Neuro patients specific to Brain stroke and TBI, It has cognitive rehab games, 3d robo Rehab simulations, Medication slots, fine tuned AI gateway",
+      "pushed_at": "2026-10-01T01:17:51Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "VenkataSatya05/Brain-Stroke-Rehabilitation-App",
+      "stars": 3,
+      "desc": "A flutter based Android Application",
+      "pushed_at": "2025-07-27T17:32:09Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "tomeara/CogConnect",
+      "stars": 3,
+      "desc": "iOS App/Game for Mobile Stroke Rehabilitation",
+      "pushed_at": "2011-06-24T22:01:37Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "majockbim/physio",
+      "stars": 3,
+      "desc": "💪 stroke rehabilitation sleeve - built @ LA Hacks 2026",
+      "pushed_at": "2026-09-25T16:05:14Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "embedded",
+        "healthtech",
+        "ios",
+        "ml"
+      ]
+    },
+    {
+      "full_name": "ian030590/StrokeTrainer",
+      "stars": 3,
+      "desc": "A web-based rehabilitation program for stroke, brain injury, or neurodegenerative cognitive diseases. Would love to contribute with PTs and STs.",
+      "pushed_at": "2026-07-02T08:02:55Z",
+      "license": null,
+      "archived": true,
+      "topics": [
+        "brain-training",
+        "browser-game",
+        "speech-recognition",
+        "stroke-rehabilitation"
+      ]
+    },
+    {
+      "full_name": "giriprasathd/Post-stroke-Analysis-Using-Interactive-Rehabilitation",
+      "stars": 3,
+      "desc": "We've created a movable actuated glove orthosis with a flex sensor that detects the fingers' flexing ability. By use of this interactive rehabilitation using a game which improves the upper extremity control and task performance. Unity 3D has been updated to include a hand-training game.  The goal of this study is to see if activities that fostered more mobility, were more entertaining, and were less active may help patients with hand disabilities. It is a portable and cost-effective haptic controller system for use in games.",
+      "pushed_at": "2022-08-12T13:11:07Z",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arduino",
+        "python",
+        "tinkercad",
+        "unity"
+      ]
+    },
+    {
+      "full_name": "SiddhantAttavar/SMART",
+      "stars": 3,
+      "desc": "Stroke Monitoring And Rehabilitation using Technology - A solution that aims to tackle the issues of expensive and inaccessible stroke care services in India",
+      "pushed_at": "2022-11-09T09:45:49Z",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "3d-printing",
+        "android",
+        "arduino",
+        "cpp",
+        "diagnostics",
+        "eeg"
+      ]
+    },
+    {
+      "full_name": "amojena/stroke-rehab-v2",
+      "stars": 3,
+      "desc": "The project aims to contribute to the medical field by using Virtual Reality technology (Unity, Oculus Quest) to make an accessible experience for any stroke patient needing motor-cognitive rehabilitation. ",
+      "pushed_at": "2020-10-19T00:58:36Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Neurofeedback-Luxembourg/recoverix-clinical-guide",
+      "stars": 3,
+      "desc": "Clinical guide for recoveriX brain-computer interface rehabilitation | Medical BCI for stroke, MS, TBI, SCI | Luxembourg",
+      "pushed_at": "2025-10-08T12:12:48Z",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "bci",
+        "brain-computer-interface",
+        "luxembourg",
+        "medical-device",
+        "multiple-sclerosis",
+        "neuroplasticity"
+      ]
+    },
+    {
+      "full_name": "JiajunGuo1027/Tendon-Driven-Soft-Glove",
+      "stars": 3,
+      "desc": "This project aims to construct a soft glove-based passive rehabilitation training system to serve the finger rehabilitation process of patients with upper limb motor dysfunction after stroke.",
+      "pushed_at": "2026-05-16T12:44:59Z",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DART-Lab-LLUI/diff-biomech-mmc-icorr-2025",
+      "stars": 3,
+      "desc": "[ICORR 2025] Differentiable Biomechanics for Markerless Motion Capture in Upper Limb Stroke Rehabilitation: A Comparison with Optical Motion Capture",
+      "pushed_at": "2026-05-28T10:18:52Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "JamesMack05/mayston",
+      "stars": 3,
+      "desc": "AI research partner for NHS clinical educators preparing stroke-rehabilitation teaching. A Claude Project built as a folder of readable files (ICM): five-stage state machine, GRADE-hedged claims, an auditable ID on every load-bearing piece. Won its online build competition, 2026.",
+      "pushed_at": "2026-05-31T09:07:27Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "madlaa/NTNU-master-thesis",
+      "stars": 3,
+      "desc": "Master thesis written during the spring of 2017 as part of the course \"TTK4900 Teknisk kybernetikk, masteroppgave\" at the Norwegian University of Science and Technology (NTNU). This course corresponds to a workload of 30 ECTS credits, equivalent to an entire semester workload. The master thesis is titled \"Robotic rehabilitation of upper-limb after stroke\" and is a continuation of my work in a prior project thesis with the same title.",
+      "pushed_at": "2017-06-07T08:59:31Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "post-stroke-rehab/psr-pipeline",
+      "stars": 2,
+      "desc": "ML Pipeline to interpret sEMG signals for finger intent prediction for Post-Stroke Rehabilitation",
+      "pushed_at": "2026-09-03T00:34:05Z",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aa-sharma/capstone2022",
+      "stars": 2,
+      "desc": "Apollo Rehabilitation glove, interactive games, and data collection for recovering stroke patients.",
+      "pushed_at": "2022-12-07T21:07:33Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "taxolTong/StrokeRehabilitationVisualization",
+      "stars": 2,
+      "desc": "脑卒中康复路径可视化",
+      "pushed_at": "2026-01-26T23:06:45Z",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sauriii98/Motor-Imagery-Classification",
+      "stars": 2,
+      "desc": "Motor Imagery Classification for Stroke Rehabilitation",
+      "pushed_at": "2021-05-29T10:56:40Z",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

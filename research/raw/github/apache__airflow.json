@@ -1,0 +1,39 @@
+{
+  "full_name": "apache/airflow",
+  "html_url": "https://github.com/apache/airflow",
+  "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+  "stargazers_count": 47916,
+  "forks_count": 18577,
+  "open_issues_count": 2229,
+  "language": "Python",
+  "archived": false,
+  "created_at": "2015-04-13T18:04:58Z",
+  "pushed_at": "2026-12-13T06:34:53Z",
+  "default_branch": "main",
+  "homepage": "https://airflow.apache.org/",
+  "license": "Apache-2.0",
+  "topics": [
+    "airflow",
+    "apache",
+    "apache-airflow",
+    "automation",
+    "dag",
+    "data-engineering",
+    "data-integration",
+    "data-orchestrator",
+    "data-pipelines",
+    "data-science",
+    "elt",
+    "etl"
+  ],
+  "query": "apache/airflow",
+  "latest_release": {
+    "tag": "3.4.0",
+    "published_at": "2026-11-06T13:08:22Z"
+  },
+  "readme": {
+    "path": "README.md",
+    "html_url": "https://github.com/apache/airflow/blob/main/README.md",
+    "blob_sha": "c3ba5419ec12f7ae4bfe76bfa38dd5d7dd775844"
+  }
+}

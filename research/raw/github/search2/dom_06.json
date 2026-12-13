@@ -1,0 +1,511 @@
+{
+  "q": "rehabilitation dataset",
+  "total": 70,
+  "items": [
+    {
+      "full_name": "vantienpham/Detectron2DeepSortPlus",
+      "stars": 26,
+      "desc": ":v: Detection and tracking hand from FPV: benchmarks and challenges on rehabilitation exercises dataset",
+      "pushed_at": "2024-06-28",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "deep-sort-tracking",
+        "detectron2",
+        "egocentric-vision",
+        "first-person-vision",
+        "fpv",
+        "hand-detection"
+      ]
+    },
+    {
+      "full_name": "abdallahkhairy/GP-Data_Analysis_and_ML",
+      "stars": 23,
+      "desc": "Human locomotion affects our daily living activities. Losing limbs or having neurological disorders with motor deficits could affect the quality of life. Gait a",
+      "pushed_at": "2020-03-04",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AVAuco/ucophyrehab",
+      "stars": 16,
+      "desc": "Physical Rehabilitation dataset from the AVA group at the University of Cordoba",
+      "pushed_at": "2025-05-14",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "knowledge-ukraine/medlocalgpt",
+      "stars": 15,
+      "desc": "⚕️ Applying LLM-powered AI Agents to Support for Physical Rehabilitation & Telerehabilitation Therapists, Students, and Patients. Use EBSCO articles dataset; Em",
+      "pushed_at": "2025-09-11",
+      "license": "BSD-3-Clause-Clear",
+      "archived": false,
+      "topics": [
+        "ai-assistant",
+        "chatbot",
+        "computational-linguistics",
+        "dialogue-systems",
+        "digital-health",
+        "embeddings"
+      ]
+    },
+    {
+      "full_name": "petteriTeikari/KiMoRe_wrapper",
+      "stars": 14,
+      "desc": "MATLAB/R wrangling for the KiMoRe kinematic rehabilitation dataset (Capecci et al., 2019, IEEE TNSRE). Kinect motion capture for stroke and Parkinson's",
+      "pushed_at": "2026-02-16",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "kimore-dataset",
+        "kinect",
+        "matlab",
+        "motion-capture",
+        "parkinsons-disease",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "ounospanas/KneE-PAD",
+      "stars": 6,
+      "desc": "Knee Rehabilitation Exercises for Postural Assessment Dataset",
+      "pushed_at": "2024-10-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "AVAuco/ucophyrehabpp",
+      "stars": 5,
+      "desc": "UCOPhyRehab dataset: new representations",
+      "pushed_at": "2026-05-19",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "body",
+        "health",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "nrjones8/cdcr-population-data",
+      "stars": 4,
+      "desc": "CSV datasets of monthly California state prison populations, previously available only as monthly PDFs from CDCR (California Department of Corrections and Rehab",
+      "pushed_at": "2023-02-10",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Mustafahan786/MUSED-1",
+      "stars": 4,
+      "desc": "Public multichannel sEMG dataset for stroke rehabilitation research, including recordings from healthy participants and stroke patients for hand-gesture recogni",
+      "pushed_at": "2026-09-15",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomedical-signals",
+        "dataset",
+        "electromyography",
+        "machine-learning",
+        "rehabilitation-robotics",
+        "semg"
+      ]
+    },
+    {
+      "full_name": "nofelet/homeless",
+      "stars": 2,
+      "desc": "Dataset and experiment results described in paper \"Rehabilitating Homeless: Dataset and Key Insights\"",
+      "pushed_at": "2022-12-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Mukaan17/Stroke-Rehabilitation-Project",
+      "stars": 2,
+      "desc": "Creating a dataset and base model to help in prediction of stroke rehabilitation exercises.",
+      "pushed_at": "2022-05-18",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "abediai/rehab24-6-dataset-creation",
+      "stars": 1,
+      "desc": "Processing, segmenting, and annotating REHAB24-6 rehabilitation exercise dataset",
+      "pushed_at": "2024-12-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "juanmoisesd/neuroplasticity-indicators-mobile-apps-post-covid-rehabilitation-fair-dataset",
+      "stars": 1,
+      "desc": "Neuroplasticity Indicators via Mobile Apps in Post-COVID Rehabilitation: FAIR Dataset from Public Health Systems. DOI: 10.6084/m9.figshare.31725169",
+      "pushed_at": "2026-04-06",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "brain",
+        "cc0",
+        "data-governance",
+        "dataset",
+        "digital-health",
+        "doi"
+      ]
+    },
+    {
+      "full_name": "shadagamal/Using-EEG-Motor-Imagery-Dataset-for-Finger-Movement-Rehabilitation-Using-Brain-Computer-Interface",
+      "stars": 1,
+      "desc": "Using ML and DL algorithms to to minimize no. of electrods needed to take the EEG signal ",
+      "pushed_at": "2025-06-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Amanchander/Towards-an-RGB-camera-based-rehabilitation-exercise-assessment-enhanced-spatio-temporal-transformer",
+      "stars": 1,
+      "desc": "This contains code and dataset for the an enhanced spatio-temporal transformer framework for human motion quality assessment. The codes and results are availabl",
+      "pushed_at": "2025-09-03",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "exercise",
+        "exergaming",
+        "human-motion-analysis",
+        "human-motion-quality-assessment",
+        "machine-learning",
+        "mediapipe"
+      ]
+    },
+    {
+      "full_name": "Mat-Algo/EEG-Motor-Imagery-Classification",
+      "stars": 1,
+      "desc": "Built a deep learning model combining CNN and LSTM for classifying EEG motor imagery tasks using the PhysioNet dataset. Applied hyperparameter tuning, achieving",
+      "pushed_at": "2024-11-01",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "migcarmel/EDA-On-Capital-Punishments-in-Asean-Countries",
+      "stars": 1,
+      "desc": "Performed an exploratory data analysis on Singapore’s drug abuse and capital punishment datasets using Python, Pandas. Cleaned and merged multiple data sources ",
+      "pushed_at": "2025-10-28",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rohanmhetar/RehabML",
+      "stars": 1,
+      "desc": "This project focuses on creating some sort of prediction algorithm that can identify at-risk drug rehabilitation patients who will leave the program before they",
+      "pushed_at": "2020-07-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Jawad-Dar/Fractional-Water-Cycle-Swarm-Optimizer-based-deep-residual-network-for-Recognition-of-lung-abnormali",
+      "stars": 1,
+      "desc": "pulmonary abnormality detection is performed using DRN where the training procedure of DRN is performed using the developed FrWCSO algorithm. The developed meth",
+      "pushed_at": "2022-03-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mhmahrooz/Dataset",
+      "stars": 0,
+      "desc": "Dataset for the RCT on VR rehabilitation in frozen shoulder",
+      "pushed_at": "2024-06-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aparnasriram735-sss/prosthetic-rehabilitation-dataset",
+      "stars": 0,
+      "desc": "8-week sensory prosthetic system monitoring dataset for lower limb fracture rehabilitation",
+      "pushed_at": "2026-08-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "MohammadHalawani/PhD-datasets",
+      "stars": 0,
+      "desc": "Datasets for PhD project in a case study in the domain of rehabilitation",
+      "pushed_at": "2023-03-23",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "spsmanojkumar25-max/prosthetic-rehab-dataset",
+      "stars": 0,
+      "desc": "Comprehensive rehabilitation monitoring dataset for lower limb fracture recovery with prosthetic device sensors",
+      "pushed_at": "2026-08-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "devishree920-create/prosthetic-patient-dataset",
+      "stars": 0,
+      "desc": "Clinical dataset for sensory prosthetic system monitoring over 8 weeks of patient rehabilitation",
+      "pushed_at": "2026-08-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sai10-03/prosthetic-sensor-dataset",
+      "stars": 0,
+      "desc": "Sensorized prosthetic system monitoring dataset for lower limb fracture rehabilitation - 8 weeks patient data",
+      "pushed_at": "2026-08-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "CaioCordeiro/Movements_Rehabilitation_DataSet",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2020-09-24",
+      "license": "Unlicense",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "habiba1997/The-LSVT-Voice-Rehabilitation-dataset",
+      "stars": 0,
+      "desc": "Using Naive Bayes and K Nearest Neighborhood classifiers on \"The LSVT Voice Rehabilitation\" dataset to classify any new patient data whether his/her voice is ac",
+      "pushed_at": "2019-01-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "mmrza79/clinical-patient-dataset-analyzer",
+      "stars": 0,
+      "desc": "A Python-based clinical data analysis project for rehabilitation patient datasets using Pandas and visualization tools.",
+      "pushed_at": "2026-09-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "1347536482/RehabU-15-Skeleton",
+      "stars": 0,
+      "desc": "De-identified 3D skeleton dataset for upper limb rehabilitation assessment",
+      "pushed_at": "2026-07-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "devishree920-create/sensory-prosthetic-dataset",
+      "stars": 0,
+      "desc": "Clinical dataset for 32-year-old patient with lower limb fracture fitted with sensory prosthetic system - 8 week rehabilitation tracking",
+      "pushed_at": "2026-08-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sudo-sh/Rehabilitation-Robotics",
+      "stars": 0,
+      "desc": "This Repository contains the python codes and dataset for the exoskeleton motors.",
+      "pushed_at": "2017-09-06",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "python"
+      ]
+    },
+    {
+      "full_name": "OlivaDebnath/Binary-classification-on-LSVT-voice-rehabilitation-dataset",
+      "stars": 0,
+      "desc": "",
+      "pushed_at": "2023-10-15",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Zeyith/Pusula_Zeynep_Aydinli",
+      "stars": 0,
+      "desc": "Exploratory Data Analysis and preprocessing of rehabilitation dataset for Data Science Intern Case Study.",
+      "pushed_at": "2025-09-05",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "meliscann/Pusula_Melis_Can",
+      "stars": 0,
+      "desc": "EDA and preprocessing of a rehabilitation dataset for Pusula Data Science Intern Case Study.",
+      "pushed_at": "2025-09-06",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "A70III/rehab-pose-evaluation",
+      "stars": 0,
+      "desc": "Multi-model pose estimation evaluation pipeline (YOLOv8, MoveNet, MediaPipe) for UCO Physical Rehabilitation dataset",
+      "pushed_at": "2026-08-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "baoqian-wang/GaitIntent-scientific-data",
+      "stars": 0,
+      "desc": "Kinematic Dataset Focusing on Steady-State to Transitional Locomotion for Lower-Limb Motion Rehabilitation",
+      "pushed_at": "2026-02-27",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sudhirshahu51/Rehabilitation-Program-Participation",
+      "stars": 0,
+      "desc": "Data science project based on dataset of patients treated, In which the task is to predict whether a patient will join rehabilition program or not.",
+      "pushed_at": "2018-03-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "FionaMcLean/drug_rehabilitation_analysis",
+      "stars": 0,
+      "desc": "TEDS-D dataset is used to evaluate the effectiveness of drug rehabilitation programs in the United States, focusing on success by drug and state. ",
+      "pushed_at": "2020-04-22",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "piotrpytlarz/hiprehab-tha-rehabilitation-exercises-multilingual",
+      "stars": 0,
+      "desc": "Quad-lingual (EN/PL/ES/DE) Total Hip Arthroplasty (THA) rehabilitation dataset: 33 exercises with age-stratified dosages, 5 recovery phases, and 5 surgical appr",
+      "pushed_at": "2026-10-19",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "dataset",
+        "hip-replacement",
+        "multilingual",
+        "open-data",
+        "orthopedics"
+      ]
+    },
+    {
+      "full_name": "f0019pg/EEG-Vision-BCI-Stroke",
+      "stars": 0,
+      "desc": "Intention-driven EEG-Vision fusion BCI for hand rehabilitation in subacute stroke: code and dataset documentation.",
+      "pushed_at": "2026-11-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "riyajohar12/LSVT_Voice_Rehabilitation",
+      "stars": 0,
+      "desc": "This is machine learning based project which is based on the medical issue LSVT mainly on aged persons. It gets trained on the LSVT Voice Rehabilitation CSV dat",
+      "pushed_at": "2025-06-30",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "pinargkhn/Pusula_Pinar_Gokhan",
+      "stars": 0,
+      "desc": "Data Science Intern Case Study – Exploratory Data Analysis and Preprocessing on a Physical Medicine & Rehabilitation Dataset",
+      "pushed_at": "2025-09-07",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "riadimrt/RE-Bench-Rehabilitation-DL-Benchmarking",
+      "stars": 0,
+      "desc": "\"The experimental code and dataset configuration files are publicly available at https://github.com/riadimrt/RE-Bench-Rehabilitation to support independent veri",
+      "pushed_at": "2026-06-16",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "erade/AUTREhab_dataset",
+      "stars": 0,
+      "desc": "AUTREhab Dataset: Comprehensive wrist rehabilitation data with tasks \"Circle drawing\" and \"CO-PTP.\" 12 subjects (B to M) performed 5 trials per task, resulting ",
+      "pushed_at": "2023-06-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nickweiss425/ue-primitive-classification",
+      "stars": 0,
+      "desc": "Code and dataset-access page for wearable IMU+sEMG upper extremity primitive classification with application to stroke rehabilitation.",
+      "pushed_at": "2026-06-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nemarDatasets/nm000271",
+      "stars": 0,
+      "desc": "Chang et al. 2025 — A multi-paradigm EEG dataset for studying upper limb rehabilitation exercises (Lanzhou Jiaotong University)",
+      "pushed_at": "2026-10-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "geedlab/stroke-rehab-wrist-accelerometry-dataset",
+      "stars": 0,
+      "desc": "Bilateral wrist accelerometry dataset from 4 participants across 12 stroke rehabilitation sessions (24 raw triaxial recordings at 32 Hz), with video-derived cri",
+      "pushed_at": "2026-11-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Ms-Violet/Rehab-Sim-Learning",
+      "stars": 0,
+      "desc": "A MuJoCo-based simulation framework and dataset for impedance parameter identification of rehabilitation joysticks, featuring Deep Learning baselines (ResNet, G",
+      "pushed_at": "2026-01-21",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "gcornella/Movement-Repetition-Counting-for-Wearable-IMUs",
+      "stars": 0,
+      "desc": "The project was built to study how well different signal processing pipelines generalize across exercises, rehabilitation tasks, daily activities, and heterogen",
+      "pushed_at": "2026-03-17",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rolosa10/RBT_TFM",
+      "stars": 0,
+      "desc": "The present repository contains the datasets, the Jupyter Notebooks and the Python scripts that have been used for the Master Thesis entitled \"Rehabilitation Bo",
+      "pushed_at": "2022-06-19",
+      "license": null,
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

@@ -1,0 +1,606 @@
+{
+  "q": "physiotherapy",
+  "total": 3689,
+  "items": [
+    {
+      "full_name": "samkit-jain/physio-pose",
+      "stars": 33,
+      "desc": "Pose estimation for physiotherapy exercises.",
+      "pushed_at": "2019-11-23",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "exercise",
+        "physiotherapy",
+        "pifpaf",
+        "pose-estimation",
+        "python"
+      ]
+    },
+    {
+      "full_name": "admiralakber/physio-rom",
+      "stars": 33,
+      "desc": "Physio-ROM: Computer vision, AI Range of Motion Reports -- Winner HealthHack 2017, Sydney",
+      "pushed_at": "2018-08-02",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "healthcare",
+        "openpose",
+        "physiotherapy",
+        "video-processing"
+      ]
+    },
+    {
+      "full_name": "shivaylamba/AIDENANALYSIS--TFJS-Physiotherapist",
+      "stars": 29,
+      "desc": "AIDENANALYSIS is a web app utilising tensorflow.js, browser-based Machine Learning library, to enable accessible physiotherapy for the Visually Impaired and oth",
+      "pushed_at": "2020-09-18",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "javascript",
+        "posenet",
+        "tensorflow",
+        "tfjs"
+      ]
+    },
+    {
+      "full_name": "Babon-Innovations-b-v/dial",
+      "stars": 13,
+      "desc": "DIAL: Direct ISB Angles from Linked segment rotation matrices. Clinical joint angles read directly from a body model's segment rotations, no inverse kinematics.",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "biomechanics",
+        "computer-vision",
+        "gait-analysis",
+        "human-pose-estimation",
+        "joint-angles",
+        "kinematics"
+      ]
+    },
+    {
+      "full_name": "Rahat-karim/e-physiotherapy",
+      "stars": 12,
+      "desc": "",
+      "pushed_at": "2024-05-17",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Aozaki-Rito/Intelligent_Physiotherapy_Robot",
+      "stars": 12,
+      "desc": "",
+      "pushed_at": "2025-12-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Abhishek8229/SomaCue",
+      "stars": 12,
+      "desc": "Bringing Physiotherapy to Life Through 3D",
+      "pushed_at": "2026-11-25",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TayyabSohail/PhysioVision-AI-Powered-Physiotherapy-System",
+      "stars": 11,
+      "desc": "an intelligent, real-time AI-powered physiotherapy assistant that mimics the role of a personal physiotherapist guiding, correcting, and motivating you through ",
+      "pushed_at": "2025-07-09",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "computer-vision",
+        "flask-application",
+        "generative-ai",
+        "mediapipe",
+        "mern-stack-development",
+        "nextjs"
+      ]
+    },
+    {
+      "full_name": "Harshit-Sonawala/ar_therapy",
+      "stars": 11,
+      "desc": "ARTherapy - A mobile app created using Flutter, Firebase and ARCore to better facilitate physiotherapy exercises",
+      "pushed_at": "2023-12-16",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "augmented-reality",
+        "flutter"
+      ]
+    },
+    {
+      "full_name": "marcinszumowski/Clinic-Physiotherapy",
+      "stars": 10,
+      "desc": "Clinic of physiotherapy and sports rehabilitation",
+      "pushed_at": "2018-06-17",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "business",
+        "clinic",
+        "company-site",
+        "corporate-website",
+        "physiotherapy",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "evansachie/Gesture-Recognition",
+      "stars": 10,
+      "desc": "This project aims to provide a low-cost solution for remote physiotherapy sessions using an Arduino Nano 33 BLE Sense board to recognize gestures made by the us",
+      "pushed_at": "2023-03-24",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "arduino",
+        "colab-notebook",
+        "data-visualization",
+        "excel",
+        "gesture-recognition",
+        "sensors"
+      ]
+    },
+    {
+      "full_name": "Utopiah/KineVR",
+      "stars": 9,
+      "desc": "Physical training of kinesitherapy and physiotherapy as easy to edit WebVR experiences",
+      "pushed_at": "2021-10-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "HUANGCHIHHUNGLeo/RehabMate",
+      "stars": 9,
+      "desc": "復健幫手 — a tiny 3D body pain-mapping tool for rehab clinics: patients tap where it hurts, doctors get a clean list. One HTML file, three.js, no build.",
+      "pushed_at": "2026-11-02",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "3d",
+        "healthcare",
+        "medical",
+        "pain-management",
+        "physiotherapy",
+        "rehabilitation"
+      ]
+    },
+    {
+      "full_name": "eslamelfateh/react-native-body-parts-anatomy",
+      "stars": 9,
+      "desc": "Interactive React Native body diagram — 317 individually tappable muscle fragments across 23 muscle groups, male/female × front/back, pinch-zoom, whole-muscle m",
+      "pushed_at": "2026-08-23",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "anatomy",
+        "body-map",
+        "body-parts",
+        "body-selector",
+        "expo",
+        "fitness"
+      ]
+    },
+    {
+      "full_name": "ahmedTmersal/PhysioTrack",
+      "stars": 8,
+      "desc": "PhysioTrack:  AI & VR for physiotherapy IMU & pressure sensors track exercises Real-time feedback via virtual trainer  Gamified rewards boost patient adherence",
+      "pushed_at": "2026-09-20",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "debelyoo/physio-posenet",
+      "stars": 8,
+      "desc": "Real-time pose validation for physiotherapy exercises using pre-trained TensorFlow.js model PoseNet",
+      "pushed_at": "2023-03-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Bigguysahaj/SHRAVAN--elderly-physiotherapy-app",
+      "stars": 7,
+      "desc": "We would use ML and computer vision to track daily and regular exercises along with the range of motion and rep count. All the data collected would then be pars",
+      "pushed_at": "2022-11-06",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "TeamRedshifts/posture-pulse-frontend",
+      "stars": 7,
+      "desc": "PosturePulse is an AI-based physiotherapy assistant that provides real-time feedback and personalized exercise programs to help users improve their posture and ",
+      "pushed_at": "2024-09-28",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "assistant",
+        "firebase",
+        "nextjs",
+        "physiotherapy",
+        "tailwindcss"
+      ]
+    },
+    {
+      "full_name": "NorthernStars/NAO-Physiotrainer",
+      "stars": 6,
+      "desc": "Physiotherapy trainer application for NAO robot platform.",
+      "pushed_at": "2015-05-12",
+      "license": "GPL-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "DanNduati/Physiotherapy-Aiding-system",
+      "stars": 6,
+      "desc": "Physiotherapy aiding machine system",
+      "pushed_at": "2021-10-27",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "esp32",
+        "healthcare",
+        "iot"
+      ]
+    },
+    {
+      "full_name": "iridescent995/No_wound_v.1.1",
+      "stars": 6,
+      "desc": "Unity3D - Xbox Kinect based game for physiotherapy exercise.",
+      "pushed_at": "2018-12-21",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "csharp",
+        "css",
+        "game",
+        "game-development",
+        "game-engine",
+        "gamedev"
+      ]
+    },
+    {
+      "full_name": "david-basic-kantun/AnePhysioBE",
+      "stars": 6,
+      "desc": "REST API backend of the final year project application for physiotherapist written in Spring Boot using Java",
+      "pushed_at": "2024-02-19",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "api-rest",
+        "final-year-project",
+        "physiotherapy",
+        "spring-boot"
+      ]
+    },
+    {
+      "full_name": "JohnNtirintis/Physiosoft",
+      "stars": 6,
+      "desc": "Physiosoft is a web application for managing physiotherapy appointments, patient records, and physiotherapist profiles. Developed using ASP.NET Core, C#, and En",
+      "pushed_at": "2023-12-29",
+      "license": "GPL-3.0",
+      "archived": false,
+      "topics": [
+        "asp-net-core",
+        "asp-net-mvc",
+        "csharp",
+        "entity-framework",
+        "healthcare-application",
+        "mvc"
+      ]
+    },
+    {
+      "full_name": "MinhasKamal/RemoteROMAssessment",
+      "stars": 5,
+      "desc": "[MIPR2024] Official repository for \"Device-Agnostic Remote Range-of-motion Assessment using Data Abstraction\"",
+      "pushed_at": "2026-06-29",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "2024",
+        "media-pipe",
+        "mipr",
+        "physiotherapy",
+        "python",
+        "range-of-motion"
+      ]
+    },
+    {
+      "full_name": "MarinaNasser/Physiotherapy-Department",
+      "stars": 4,
+      "desc": "",
+      "pushed_at": "2023-04-29",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sinatb/Physiotherapy-Gamification",
+      "stars": 4,
+      "desc": "Unity Side of Bachelors project",
+      "pushed_at": "2025-06-02",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "helpmeagain/blackwell",
+      "stars": 4,
+      "desc": "API for a physiotherapy clinic",
+      "pushed_at": "2025-10-16",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "clean-architecture",
+        "nestjs",
+        "postgresql",
+        "typescript"
+      ]
+    },
+    {
+      "full_name": "krish-ghosh/Therapeutic_Neuromuscular_Stimulator",
+      "stars": 4,
+      "desc": "A DIY Electronic Muscle Stimulating Device for Physiotherapy.",
+      "pushed_at": "2020-09-08",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "diy-electronics",
+        "muscle-stimulation",
+        "therapeutics"
+      ]
+    },
+    {
+      "full_name": "PsVenom/Knee-Therapy-Assistant-Opencv",
+      "stars": 4,
+      "desc": "A project utilising openCV, mediapipe and tkinter to create a simple fitness assistant for people currently going through physiotherapy",
+      "pushed_at": "2022-05-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jramosg/laguntza-fisioterapia",
+      "stars": 4,
+      "desc": "Astro website for Laguntza Fisioterapia, a physiotherapy and osteopathy clinic in Urnieta, Gipuzkoa, with Basque/Spanish SEO, schema, Docker and Nginx deploymen",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "astro",
+        "astro-website",
+        "basque",
+        "clinic-website",
+        "docker",
+        "gipuzkoa"
+      ]
+    },
+    {
+      "full_name": "sayed116/house-physio",
+      "stars": 4,
+      "desc": "A professional physiotherapy website template featuring a modern responsive design, appointment booking system, and patient testimonials. Built with HTML, CSS, ",
+      "pushed_at": "2026-10-12",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "appointment-booking",
+        "bootstrap-alternative",
+        "contact-form",
+        "css",
+        "healthcare",
+        "html"
+      ]
+    },
+    {
+      "full_name": "Pushkar4568/GAIT-AI",
+      "stars": 4,
+      "desc": "GAIT-AI is a project focused on analyzing human gait using IMU (Inertial Measurement Unit) and EMG (Electromyography) sensors. The system can be applied to reha",
+      "pushed_at": "2026-03-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "darinbb93/PracticeManagement",
+      "stars": 3,
+      "desc": "Physiotherapy Management System",
+      "pushed_at": "2019-06-12",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "heshamtamer/Physiotherapy_Clinic",
+      "stars": 3,
+      "desc": "Physiotheray clinic website",
+      "pushed_at": "2024-03-09",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "rakibul-i/Doxwell-physiotherapy",
+      "stars": 3,
+      "desc": "",
+      "pushed_at": "2021-11-25",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "hu-project334/project334",
+      "stars": 3,
+      "desc": "Ontwikkel een dataverwerking- en analysesysteem/ applicatie dat gegevens (afkomstig uit de x-sens-dot-sensor) op een gemakkelijke manier toegankelijk maakt voor",
+      "pushed_at": "2022-09-23",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "bluetooth-low-energy",
+        "physiotherapy",
+        "xsens-dot"
+      ]
+    },
+    {
+      "full_name": "uqidoacademy/PhysiotherapyVR",
+      "stars": 3,
+      "desc": "Physiotherapy in VR",
+      "pushed_at": "2018-11-24",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "reality",
+        "unity3d",
+        "virtual",
+        "vr"
+      ]
+    },
+    {
+      "full_name": "pankajmaurya/PhysioPlus",
+      "stars": 3,
+      "desc": "A physiotherapy exercise toolkit with movement scripts, utilities, and resources.",
+      "pushed_at": "2025-10-08",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "handicap2000/medicine-physiotherapy",
+      "stars": 3,
+      "desc": "中医理疗上门服务程序",
+      "pushed_at": "2024-03-26",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Soyjavieralvarez/physiotherapy-patients",
+      "stars": 3,
+      "desc": "Proyecto con React para el control de pacientes y citas de una clínica de Fisioterapia. Utilización de Hooks, eventos, props, LocalStorage y Deployment. Para co",
+      "pushed_at": "2023-03-25",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "form",
+        "hooks",
+        "localstorage",
+        "react",
+        "reactjs",
+        "useeffect"
+      ]
+    },
+    {
+      "full_name": "vicksEmmanuel/physiotherapy_video_analysis",
+      "stars": 3,
+      "desc": "",
+      "pushed_at": "2024-06-04",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "thiagosullivan/ibmicrofisioterapia",
+      "stars": 3,
+      "desc": "Landing page for physiotherapy company",
+      "pushed_at": "2022-08-23",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "aryanshailech/Physiotherapy-Clinic-Web-Application",
+      "stars": 3,
+      "desc": "A full-stack web application for physiotherapy clinics to streamline operations and enhance patient care. Features include secure role-based login, patient and ",
+      "pushed_at": "2024-11-24",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "clinic-management",
+        "css",
+        "flask",
+        "full-stack",
+        "healthcare",
+        "html"
+      ]
+    },
+    {
+      "full_name": "wryhook/motiv-web-app",
+      "stars": 3,
+      "desc": "Computer vision based physiotherapy exercise tracking",
+      "pushed_at": "2022-05-30",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Apoorva-Nayak07/RehabAR",
+      "stars": 3,
+      "desc": "AI-powered physiotherapy assistant that tracks 33 body points in real-time with voice feedback and doctor dashboard. Built in 24 hours at Virtuovation 2.0 hacka",
+      "pushed_at": "2026-04-01",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "reboostit/followupdoc.github.io",
+      "stars": 3,
+      "desc": "ReBoost: ReInventing physiotherapy - an app to increase exercise adherence",
+      "pushed_at": "2016-05-26",
+      "license": null,
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "jayoatts/WiiBoard-Project",
+      "stars": 3,
+      "desc": "CS 6235 Project - Cost-Effective Physiotherapy Alternative using Wii Balance Board",
+      "pushed_at": "2011-10-20",
+      "license": "GPL-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Samhita-kolluri/PhysioPro",
+      "stars": 3,
+      "desc": "Enhancing Mobility with Generative AI-Driven Motion Correction",
+      "pushed_at": "2025-07-30",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "dynamic-time-warping",
+        "llm-framework",
+        "physiotherapy",
+        "pose-estimation"
+      ]
+    },
+    {
+      "full_name": "Sumit-5002/Gati-rehab",
+      "stars": 3,
+      "desc": "Gati is an offline-first PWA AI Rehab Assistant. It uses client-side MediaPipe to give real-time, corrective physiotherapy feedback via smartphone camera. It tr",
+      "pushed_at": "2026-07-31",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "ZeC-Li/electrical-muscle-stimulation-system",
+      "stars": 3,
+      "desc": "The paper Code and data with \"A Current Control Method of Electrical Muscle Stimulation System for Portable Physiotherapy Instrument\"",
+      "pushed_at": "2025-01-07",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": []
+    }
+  ]
+}

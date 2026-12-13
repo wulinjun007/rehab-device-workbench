@@ -1,0 +1,47 @@
+{
+  "case_id": "SX-2026-001",
+  "_note": "虚构病例，仅用于工作流实测。所有身份信息均为编造，不对应任何真实患者。",
+  "patient": {
+    "name": "测试患者丙",
+    "mrn": "MRN-0007731",
+    "phone": "13800000000",
+    "id_no": "110101199001011234",
+    "age": 61,
+    "gender": "女",
+    "diagnosis": "脑梗死恢复期（左侧偏瘫）",
+    "onset_days": 45
+  },
+  "assessment": {
+    "brunnstrom_arm_hand": "IV / V",
+    "fma_ue": 38,
+    "fma_ue_max": 66,
+    "rom": {
+      "shoulder_flexion_safe_deg": 120,
+      "elbow_extension": "0°~150°",
+      "note": "肩前屈超过 120° 出现疼痛"
+    },
+    "pain_vas": 3,
+    "shoulder_subluxation": "I度",
+    "cognition_moca": 24,
+    "contraindications": [
+      "患侧上肢负重支撑",
+      "快速牵伸",
+      "肩外展超过90°的无支撑抬举"
+    ],
+    "tolerance_minutes": 30
+  },
+  "therapist_goal": "本次 30 分钟，重点练伸肘和伸手够取。患者容易疲劳，主训练合计不超过 18 分钟。",
+  "devices_available": [
+    "上肢康复机器人（助力比例 0~1 可调，可设角度限位）",
+    "智能握力球",
+    "任务导向训练套件（够取、抓握、放置）",
+    "体操棒"
+  ],
+  "limits": {
+    "assistance_range": [0.0, 1.0],
+    "rom_limit_deg_range": [30, 150],
+    "max_session_minutes": 30,
+    "max_main_minutes": 18,
+    "max_block_minutes": 15
+  }
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>需求与分层</title>
+<meta name="description" content="把「围绕康复器械找 20 个工作流」重写成一份站得住的需求：行家会多做什么、从哪些原始材料入手、凭什么相信结果；四个年薪层级怎么用；七个第一性原理问题。">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="assets/styles.css?v=b7bb4c42">
+<link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=&quot;http://www.w3.org/2000/svg&quot; viewBox=&quot;0 0 32 32&quot;&gt;&lt;rect width=&quot;32&quot; height=&quot;32&quot; rx=&quot;8&quot; fill=&quot;%231d1d1f&quot;/&gt;&lt;path d=&quot;M8 20l5-8 4 6 3-4 4 6&quot; fill=&quot;none&quot; stroke=&quot;%23fff&quot; stroke-width=&quot;2.4&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;/&gt;&lt;/svg&gt;">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<nav class="nav" aria-label="站内导航"><div class="wrap nav__in"><a class="nav__brand" href="index.html">康复器械 × AI 工作流</a><a class="link" href="index.html">首页</a><a class="link" href="workflows.html">20 个工作流</a><a class="link" href="trials.html">实测记录</a><a class="link" href="strategy.html" aria-current="page">需求与分层</a><a class="link" href="risks.html">风险与思维模型</a><a class="link" href="performance.html">性能分析</a><a class="link" href="design.html">设计依据</a></div></nav>
+<main id="main">
+
+<header class="hero"><div class="wrap">
+<h1 style="font-size:clamp(36px,5.4vw,64px)">需求与分层</h1>
+<p class="lead">原始需求是三句话：围绕康复器械找 20 个工作流，搭一条本地能跑的流水线，做成网站。下面先把它重写成一份站得住的需求，再看四个年薪层级的人会怎么用它，最后用七个问题回头审一遍。</p>
+</div></header>
+
+<section class="section section--alt"><div class="wrap">
+<h2>行家会多做什么</h2>
+<p class="lead">原始需求里没提、但换一个做过医疗器械软件的人一定会做的事。</p>
+<div class="split" style="margin-top:40px"><div class="stack"><p><strong>先划监管边界，再选工具。</strong>康复训练软件一旦参与治疗决策，就落在医疗器械软件的管理范围里；内部草稿和患者可用的处方，适用的规则不一样。边界决定了数据能不能出院、模型能不能上云、要不要留审计记录。手册里把脱敏做成流程上的一个硬节点，就是这条边界的落点。</p><p><strong>先建评估集，再挑工具。</strong>拿治疗师签过字的几十份处方做基准，工具好不好，看它在这个基准上的通过率。</p><p><strong>把确定性的事从模型手里拿走。</strong>结构交给解码器，算术交给代码。实测里这两步把 18 次 0 过的基线救回到只剩安全类问题。</p><p><strong>把裁判本身当成要校准的东西。</strong>每条规则都要有人签字，都要记误报和漏报。这次我自己写的规则就误报过一轮。</p><p><strong>先量一下这件工作要多久。</strong>处方草稿值不值得自动化，取决于治疗师现在写一张要几分钟。这个数还没量。</p><p><strong>一开始就按注册的要求留痕。</strong>需求、验证、变更记录从第一天起就有，后面不用补。</p></div>
+<div><h3 style="margin-bottom:18px">他们会从哪些原始材料入手</h3><div class="tbl-wrap"><table class="tbl tbl--compact"><thead><tr><th>素材</th><th>具体是什么</th><th>本次状态</th></tr></thead><tbody><tr><td>临床原文</td><td>Cochrane 上机器人辅助上肢训练（2018）与虚拟现实（2025）两篇综述，已经从 PubMed 读到摘要并抄下效应量</td><td><span class="badge badge--neutral">已核实</span></td></tr><tr><td>监管原文</td><td>药监局的医疗器械软件、人工智能医疗器械、网络安全三份注册审查指导原则，医疗器械分类目录，医保局的康复类价格项目文件</td><td><span class="badge badge--neutral">未核实</span></td></tr><tr><td>产业数据</td><td>上市公司年报，政府采购中标公告，注册证数据库，产品说明书</td><td><span class="badge badge--neutral">未核实</span></td></tr><tr><td>技术原始材料</td><td>仓库源码、LICENSE、发布记录、官方文档，加上自己跑出来的日志。原始数据都在仓库里</td><td><span class="badge badge--ok">实测通过</span></td></tr><tr><td>公开数据集</td><td>UI-PRMD（爱达荷大学的康复动作数据）和 REHAB24-6，在 ExerciseLLM 的 README 里见到</td><td><span class="badge badge--info">源码或文档可见</span></td></tr><tr><td>人</td><td>治疗师、康复医师、器械工程师。这是最大的缺口，一个都没访谈</td><td><span class="badge badge--neutral">未访谈</span></td></tr></tbody></table></div>
+<p class="small muted" style="margin-top:16px">二手的行研报告、公众号综述、别人整理好的清单都不在清单里。它们可以用来找线索，不能用来当依据。</p></div></div>
+<div class="split" style="margin-top:56px">
+<div><h3 style="margin-bottom:18px">用的方法</h3><p class="small">任务分解、失效模式分析、设计控制（需求到验证确认）、可用性工程、评估驱动开发、对照实验、成本与延时建模、事前验尸、红队测试。</p>
+<p class="small muted" style="margin-top:12px">这次用上的有四样：评估驱动开发、对照实验、事前验尸，加上把每条结论挂到证据链接上的习惯。剩下的是知道该用、还没用。</p></div>
+<div><h3 style="margin-bottom:18px">用的工具</h3><p class="small">gh 命令行取证，LangGraph 做编排和检查点，LiteLLM 做路由，promptfoo 做评估，Langfuse 做追踪，Ollama 做本地推理，MediaPipe 和 OpenCap 量动作。</p>
+<p class="small muted" style="margin-top:12px">真正用熟的只有前两个和 Ollama。工具清单列出来是为了知道缺口在哪。</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<h2>凭什么相信这个结果</h2>
+<p class="lead">除了我和这个网站，还有几样外面的东西可以对账。</p>
+<h3 style="margin-top:40px">临床效应量：两篇 Cochrane 综述</h3>
+<div class="tbl-wrap" style="margin-top:20px"><table class="tbl tbl--compact"><thead><tr><th>比较</th><th>规模</th><th class="num">效应量 SMD</th><th>证据确定性</th><th>出处</th></tr></thead><tbody><tr><td><strong>机器人辅助上肢训练</strong></td><td class='small'>45 项试验，1619 人</td><td class='num'>日常生活能力 0.31；上肢功能 0.32；肌力 0.46</td><td>高</td><td class='small muted'>Mehrholz 2018, PMID 30175845</td></tr><tr><td><strong>虚拟现实替代其他疗法</strong></td><td class='small'>67 项试验，2830 人</td><td class='num'>上肢功能 0.20</td><td>低</td><td class='small muted'>Laver 2025, PMID 40537150</td></tr><tr><td><strong>虚拟现实加在常规治疗之外</strong></td><td class='small'>21 项试验，689 人</td><td class='num'>上肢功能 0.42</td><td>中</td><td class='small muted'>同上</td></tr><tr><td><strong>虚拟现实对步速</strong></td><td class='small'>10 项试验，304 人</td><td class='num'>几乎没有作用</td><td>极低</td><td class='small muted'>同上</td></tr></tbody></table></div>
+<p class="small muted" style="margin-top:14px">SMD 0.2 算小，0.5 算中，0.8 以上算大。这些都是小到中等。</p>
+<div class="split" style="margin-top:32px">
+<div class="stack"><p>两行放在一起看最有意思：虚拟现实<strong>替代</strong>别的疗法只有 0.20，<strong>加</strong>在常规治疗之外是 0.42。差别很可能不在虚拟现实本身，而在多出来的训练时间。所以评价一个康复交互方案，第一问是「它增加了有效训练量吗」，不是「它好不好玩」。</p>
+<p class="small muted">机器人训练那一篇的结论里还带一句保留：试验之间的强度、时长、训练量差异很大，结果要谨慎解读。这一点和「每个患者都得单独定处方」是同一件事的两面。</p></div>
+<div class="stack"><h3 class="small-t">这份手册能对账的四层</h3>
+<ol class="small" style="line-height:1.6">
+<li><strong>临床文献</strong>：上面两篇综述，摘要公开，谁都能重查。</li>
+<li><strong>源码</strong>：20 个项目的每条结论都挂到具体的文件和行，链接里的提交号固定，不会随仓库更新失效。</li>
+<li><strong>日志</strong>：18 次基线和三条路径的原始输出都在仓库里，<code>verify</code> 命令能从日志重算一遍结论。</li>
+<li><strong>对照实验</strong>：样式表内联那一组，各跑三次，数字在性能分析页。</li>
+</ol>
+<p class="small muted">不能对账的部分也说清楚：监管文号、价格、岗位薪资全部未核实，网站上标的就是「未核实」。</p></div>
+</div>
+</div></section>
+
+<section class="section section--alt"><div class="wrap wrap--narrow">
+<h2>重写后的需求</h2>
+<div class="note note--ok" style="margin-top:28px;font-size:16px;line-height:1.7">
+<p>为康复科的单次训练处方做一条可复核的草稿流水线。</p>
+<p style="margin-top:14px">输入是脱敏评估卡，输出是结构化处方、给患者的说明和核对结果。带身份信息的原始记录不出本机，远程模型只能收到脱敏包，发出去的每一份请求都要有记录可查。结构由解码器保证，总时长由代码保证，安全规则经执业治疗师签字后才生效。</p>
+<p style="margin-top:14px">每一步都留日志。人工审查之后可以退回，退回只重做处方这一步。工具选型看三件事：它在基准集上的通过率、恢复时会不会重跑、许不许内部使用。星数只在同分时参考。</p>
+<p style="margin-top:14px">验收交三样：能重跑的脚本、原始日志、每一项结论对应的证据链接。做不到的那几项，写明没做到和原因。</p>
+</div>
+<p class="small muted" style="margin-top:16px">和原始需求相比，多了四样东西：监管边界、基准集、裁判的签字，以及「没做到的要写明」。</p>
+</div></section>
+
+<section class="section section--dark"><div class="wrap">
+<h2>四个层级的人，现在会怎么用它</h2>
+<p class="lead">同一份手册，不同位置的人拿走的东西不一样。每一行都有一件本周就能做的事。</p>
+<div class="tbl-wrap" style="margin-top:36px"><table class="tbl"><thead><tr><th>年薪量级</th><th>在这个主题里是谁</th><th>AI 当什么</th><th>本周做一件事</th><th>价值在哪</th></tr></thead><tbody><tr><td><strong>30 到 80 万</strong><div class='small muted'>康复器械公司的交互设计师、产品经理、初级算法工程师</div></td><td>吞吐量放大器</td><td>把手册里的流水线在本机跑一遍，再把三家竞品的说明书喂给本地模型，抽成一张参数对照表。</td><td class='small'>读资料、写初稿的时间省下来。方案的对错还得自己把关。</td></tr><tr><td><strong>100 到 300 万</strong><div class='small muted'>方向负责人、资深算法工程师</div></td><td>自动化实验台</td><td>建一个三十份处方的基准集，用 promptfoo 把本地和远程模型并排跑一遍，失败的案例归成回归集。</td><td class='small'>效果能拿数字说清变好了多少。</td></tr><tr><td><strong>500 万到千万</strong><div class='small muted'>技术负责人、首席</div></td><td>假设生成器和对手</td><td>定义「什么算一张好处方」的评分维度，让两位治疗师签字；再让模型站到对立面，逐条攻击这套标准。</td><td class='small'>定标准、争取资源。代码让别人写。</td></tr><tr><td><strong>上亿</strong><div class='small muted'>创始人、押注路线的人</div></td><td>决策沙盘</td><td>让模型对着上肢机器人、外骨骼、家用设备、认知训练四条路线做情景推演：支付、渠道、注册周期、竞争。</td><td class='small'>决定把资源和时间押在哪一条路上。模型只做压力测试，不下注。</td></tr></tbody></table></div>
+<div class="split" style="margin-top:48px">
+<div><h3>给有交互设计背景的人</h3><ol class="small" style="margin-top:14px">
+<li>别停在让 AI 帮你写方案。先给任务写一套评判维度，比如认知负荷、误触概率、紧急情况下的容错，让方案批量生成之后自动对照打分，你来校准打分标准。</li>
+<li>每次都让模型站到方案的对立面，推演最坏的情况。</li>
+<li>分水岭不在提示词写得好不好，在能不能定义问题、定义怎么算好、搭出能复现的验证。</li></ol></div>
+<div><h3>放到康复器械上，具体是什么</h3><p class="small">评判维度可以换成：治疗师改了几处才敢用、限位越界抓到几次、退回之后改对了几次、一张处方从草稿到签字要多久。前两项这次已经能量了，后两项要等真实科室。</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<h2>七个问题</h2>
+<p class="lead" style="max-width:60ch">问题是：一个有游戏和车载交互背景的设计师，想在康复器械方向建立优势，并用 AI 工作流加速。这件事成立吗？</p>
+<div style="margin-top:24px"><div class="qa"><h3>1　哪些是行业惯例，哪些只是习惯？<small>把说法拆成两类。</small></h3><div class="qa__body"><p>更接近客观约束的有三条：安全靠确定性的限位和联保，不能交给模型；训练量和结局相关；患者依从性决定训练量能不能达标。</p><p>只是习惯的有四条：界面必须是冷灰加大按钮；训练必须枯燥重复；参数越多显得越专业；器械只面向治疗师，患者照做就行。游戏化能起作用的，恰好是依从性这一环。</p></div></div><div class="qa"><h3>2　基础单元是什么，成本多少，溢价在哪？<small>先找最小的计费单元。</small></h3><div class="qa__body"><p>单元是一次训练，往外是一个疗程。成本是设备、治疗师工时、场地和维护；溢价在注册证、品牌和渠道。具体的中标价还没核到，这里不写数字。</p><p>AI 这边的单元是一次生成。本地一次 18 到 65 秒，电费可以忽略。远程按 token 计费，这次没有凭据，没量到。</p></div></div><div class="qa"><h3>3　需求是谁的？原始问题还在吗？能删什么？<small>把三个相关方分开看。</small></h3><div class="qa__body"><p>治疗师要少写重复的文书，患者想知道今天练什么，器械厂要差异化。原始问题是转型，它还在。</p><p>能删的：把 20 个项目都试一遍、把网站磨到完美、同时学几个工具。先采访三位治疗师，再决定上不上工具。</p></div></div><div class="qa"><h3>4　规模极大时问题还在吗？从零重来会怎么做？<small>把样本放大一百倍再想一遍。</small></h3><div class="qa__body"><p>在。人越多，文书越需要标准化，自动化越值钱。</p><p>从零来：先去康复科蹲一周，拿真实的处方表做基准集，再决定做不做工具。</p></div></div><div class="qa"><h3>5　护城河是静态资源，还是迭代能力？<small>问对手抄走的是什么。</small></h3><div class="qa__body"><p>手册和图都能被抄走。抄不走的是基准集、规则表和跟治疗师的关系，这三样都要靠一轮一轮被否掉才长出来。</p><p>所以精力要花在迭代上，而不是把这一版做漂亮。</p></div></div><div class="qa"><h3>6　目标是赚钱还是创造价值？最坏结果是什么？<small>把坏消息先写下来。</small></h3><div class="qa__body"><p>最坏的结果是花三个月做的东西临床上没人用。能接受，前提是把它算作学习成本。</p><p>不愿意面对的坏消息有两条：康复器械公司的设计岗位比游戏行业少，薪资多半也更低（招聘信息还在核验）；十年的游戏经验只有一部分能带走，能带走的是交互逻辑、动效和即时反馈。</p></div></div><div class="qa"><h3>7　先砍哪 30%？驱动力是什么？危机来了怎么办？<small>先删，再排顺序。</small></h3><div class="qa__body"><p>砍掉三样：换工具的冲动、把 20 个都摸一遍、重复的情报扫描。</p><p>驱动力是想做出被人真正用起来的东西。现金撑不满三个月的话，先接能结项的活，主线降到周末。</p></div></div></div>
+<div class="note" style="margin-top:40px"><strong>结论与行动</strong><ol style="margin-top:10px">
+<li>第 1 周：约三位治疗师，各聊四十分钟，只问两件事，写一张处方要多久，哪一步最烦。</li>
+<li>第 2 周：拿十份脱敏处方做基准集，把规则表交给其中一位签字。</li>
+<li>第 3 周：用手册里的流水线跑这十份，出第一份通过率报告。</li>
+<li>第 4 周：把结果做成十五分钟的演示，拿给一家器械厂的产品经理看。</li></ol>
+<p style="margin-top:12px">四周之后如果没有一个治疗师愿意继续看第二版，就停。这件事成立与否，由他们说了算。</p></div>
+</div></section>
+
+</main>
+<footer class="foot"><div class="wrap">
+<div class="cols">
+<div><p class="foot__t">这份手册</p><p class="small">2026 年 12 月 13 日做的一次调查。GitHub 星数、版本、许可都查于当天；实测在这台 Mac 上完成，原始日志随仓库公开。</p></div>
+<div><p class="foot__t">页面</p><ul><li><a href="workflows.html">20 个工作流</a></li><li><a href="trials.html">实测记录</a></li><li><a href="strategy.html">需求与分层</a></li><li><a href="risks.html">风险与思维模型</a></li><li><a href="performance.html">性能分析</a></li><li><a href="design.html">设计依据</a></li></ul></div>
+<div><p class="foot__t">源码与证据</p><ul><li><a href="https://github.com/wulinjun007/rehab-device-workbench">GitHub 仓库</a></li><li><a href="https://github.com/wulinjun007/rehab-device-workbench/tree/main/research">抓取脚本与原始数据</a></li><li><a href="https://github.com/wulinjun007/rehab-device-workbench/tree/main/research/trials">实测代码</a></li></ul></div>
+</div>
+<p class="legal small">手册里的病例是编的，安全规则是演示用的示例规则，没有经过临床审核。文中的「治疗师」由操作者扮演。真实使用前，规则表必须由执业治疗师逐条确认。星数只作同分时的参考。</p>
+</div></footer>
+
+<script src="assets/app.js?v=d5e45ac1"></script>
+</body>
+</html>

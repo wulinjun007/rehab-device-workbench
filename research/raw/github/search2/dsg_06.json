@@ -1,0 +1,754 @@
+{
+  "q": "animation library in:name,description,readme",
+  "total": 813727,
+  "items": [
+    {
+      "full_name": "codecrafters-io/build-your-own-x",
+      "stars": 568987,
+      "desc": "Master programming by recreating your favorite technologies from scratch.",
+      "pushed_at": "2026-11-19",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free",
+        "programming",
+        "tutorial-code",
+        "tutorial-exercises",
+        "tutorials"
+      ]
+    },
+    {
+      "full_name": "sindresorhus/awesome",
+      "stars": 551905,
+      "desc": "😎 Awesome lists about all kinds of interesting topics [NOTE: Pull requests are temporarily disabled until I have a chance to catch up with the existing ones]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "lists",
+        "resources",
+        "unicorns"
+      ]
+    },
+    {
+      "full_name": "public-apis/public-apis",
+      "stars": 504590,
+      "desc": "A collective list of free APIs",
+      "pushed_at": "2026-12-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "api",
+        "apis",
+        "dataset",
+        "development",
+        "free",
+        "list"
+      ]
+    },
+    {
+      "full_name": "awesome-selfhosted/awesome-selfhosted",
+      "stars": 345772,
+      "desc": "A list of Free Software network services and web applications which can be hosted on your own servers",
+      "pushed_at": "2026-12-11",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "cloud",
+        "free-software",
+        "hosting",
+        "privacy"
+      ]
+    },
+    {
+      "full_name": "vinta/awesome-python",
+      "stars": 339807,
+      "desc": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
+      "pushed_at": "2026-12-10",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "python",
+        "python-frameworks",
+        "python-libraries",
+        "python-tools"
+      ]
+    },
+    {
+      "full_name": "trimstray/the-book-of-secret-knowledge",
+      "stars": 265626,
+      "desc": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
+      "pushed_at": "2024-11-19",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "bsd",
+        "cheatsheets",
+        "devops",
+        "guidelines"
+      ]
+    },
+    {
+      "full_name": "avelino/awesome-go",
+      "stars": 199315,
+      "desc": "A curated list of awesome Go frameworks, libraries and software",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "go",
+        "golang",
+        "golang-library",
+        "hacktoberfest"
+      ]
+    },
+    {
+      "full_name": "msitarzewski/agency-agents",
+      "stars": 174641,
+      "desc": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specializ",
+      "pushed_at": "2026-12-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars": 163136,
+      "desc": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line"
+      ]
+    },
+    {
+      "full_name": "ripienaar/free-for-dev",
+      "stars": 145442,
+      "desc": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome-list",
+        "free-for-developers"
+      ]
+    },
+    {
+      "full_name": "mrdoob/three.js",
+      "stars": 121025,
+      "desc": "JavaScript 3D Library.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "3d",
+        "augmented-reality",
+        "canvas",
+        "html5",
+        "javascript",
+        "svg"
+      ]
+    },
+    {
+      "full_name": "jaywcjlove/awesome-mac",
+      "stars": 120869,
+      "desc": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "application",
+        "apps",
+        "awesome",
+        "awesome-list"
+      ]
+    },
+    {
+      "full_name": "nexu-io/open-design",
+      "stars": 112099,
+      "desc": "The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and ",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-design",
+        "byok",
+        "claude-code-for-design",
+        "claude-design",
+        "codex-design"
+      ]
+    },
+    {
+      "full_name": "heygen-com/hyperframes",
+      "stars": 101003,
+      "desc": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By He",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai",
+        "ai-agents",
+        "ai-video",
+        "ai-video-editor",
+        "animation"
+      ]
+    },
+    {
+      "full_name": "punkpeye/awesome-mcp-servers",
+      "stars": 99120,
+      "desc": "A collection of MCP servers.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai",
+        "mcp"
+      ]
+    },
+    {
+      "full_name": "florinpop17/app-ideas",
+      "stars": 98903,
+      "desc": "A Collection of application ideas which can be used to improve your coding skills.",
+      "pushed_at": "2025-10-11",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "applications",
+        "coding",
+        "codingchallenges",
+        "css",
+        "hacktoberfest",
+        "html"
+      ]
+    },
+    {
+      "full_name": "3b1b/manim",
+      "stars": 97678,
+      "desc": "Animation engine for explanatory math videos",
+      "pushed_at": "2026-09-09",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "3b1b-videos",
+        "animation",
+        "explanatory-math-videos",
+        "python"
+      ]
+    },
+    {
+      "full_name": "OpenMontageInc/OpenMontage",
+      "stars": 87300,
+      "desc": "World's first open-source, agentic video production system. 12 production pipelines, 100+ tools, 700+ agent skill and production-knowledge files. Turn your AI c",
+      "pushed_at": "2026-12-11",
+      "license": "AGPL-3.0",
+      "archived": false,
+      "topics": [
+        "agent",
+        "agentic-ai",
+        "ai",
+        "claude",
+        "copilot",
+        "cursor"
+      ]
+    },
+    {
+      "full_name": "storytold/photocraft",
+      "stars": 84331,
+      "desc": "PhotoCraft: An open-source photo editor written from scratch in pure Rust",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "art",
+        "image-editing",
+        "image-editing-software",
+        "image-editor",
+        "images",
+        "photo-editing"
+      ]
+    },
+    {
+      "full_name": "animate-css/animate.css",
+      "stars": 83131,
+      "desc": "🍿 A cross-browser library of CSS animations. As easy to use as an easy thing.",
+      "pushed_at": "2024-07-29",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "animation",
+        "css",
+        "css-animations",
+        "stylesheets"
+      ]
+    },
+    {
+      "full_name": "cathrynlavery/diagram-design",
+      "stars": 81810,
+      "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. ",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "data-visualization",
+        "diagrams",
+        "drawio"
+      ]
+    },
+    {
+      "full_name": "ComposioHQ/awesome-claude-skills",
+      "stars": 81559,
+      "desc": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
+      "pushed_at": "2026-09-18",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "antigravity",
+        "automation",
+        "claude",
+        "claude-code"
+      ]
+    },
+    {
+      "full_name": "sdmg15/Best-websites-a-programmer-should-visit",
+      "stars": 76097,
+      "desc": ":link: Some useful websites for programmers.",
+      "pushed_at": "2025-09-16",
+      "license": "MIT",
+      "archived": true,
+      "topics": [
+        "books",
+        "cs",
+        "hacktoberfest",
+        "links",
+        "programmer",
+        "sites"
+      ]
+    },
+    {
+      "full_name": "enaqx/awesome-react",
+      "stars": 75560,
+      "desc": "A collection of awesome things regarding React ecosystem",
+      "pushed_at": "2026-09-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "javascript",
+        "react",
+        "react-apps",
+        "react-native"
+      ]
+    },
+    {
+      "full_name": "thedaviddias/Front-End-Checklist",
+      "stars": 74997,
+      "desc": "🗂 The essential checklist for modern web development, for humans and AI agents",
+      "pushed_at": "2026-12-06",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-agent",
+        "ai-agents",
+        "checklist",
+        "css",
+        "front-end-developer-tool",
+        "front-end-development"
+      ]
+    },
+    {
+      "full_name": "fffaraz/awesome-cpp",
+      "stars": 74906,
+      "desc": "A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.",
+      "pushed_at": "2026-12-12",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus",
+        "cpp",
+        "cpp-library"
+      ]
+    },
+    {
+      "full_name": "prakhar1989/awesome-courses",
+      "stars": 73608,
+      "desc": ":books: List of awesome university courses for learning Computer Science!",
+      "pushed_at": "2023-05-04",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "computer-science",
+        "courses"
+      ]
+    },
+    {
+      "full_name": "vuejs/awesome-vue",
+      "stars": 73433,
+      "desc": "🎉 A curated list of awesome things related to Vue.js",
+      "pushed_at": "2026-11-03",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "sindresorhus/awesome-nodejs",
+      "stars": 67807,
+      "desc": ":zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED TEMPORARILY]",
+      "pushed_at": "2026-09-02",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "javascript",
+        "list",
+        "node",
+        "nodejs"
+      ]
+    },
+    {
+      "full_name": "bradtraversy/design-resources-for-developers",
+      "stars": 67573,
+      "desc": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
+      "pushed_at": "2026-11-26",
+      "license": "MIT",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "HKUDS/DeepTutor",
+      "stars": 67135,
+      "desc": "DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "clawbot",
+        "cli-tool",
+        "deepresearch",
+        "interactive-learning"
+      ]
+    },
+    {
+      "full_name": "leonardomso/33-js-concepts",
+      "stars": 66534,
+      "desc": "📜 33 JavaScript concepts every developer should know.",
+      "pushed_at": "2026-10-21",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "angular",
+        "concepts",
+        "es6",
+        "es6-javascript",
+        "hacktoberfest",
+        "javascript"
+      ]
+    },
+    {
+      "full_name": "emilkowalski/skills",
+      "stars": 65056,
+      "desc": "Skills for Designers and Engineers.",
+      "pushed_at": "2026-12-10",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "animation",
+        "claude-code",
+        "codex",
+        "cursor",
+        "design-engineering"
+      ]
+    },
+    {
+      "full_name": "Solido/awesome-flutter",
+      "stars": 62201,
+      "desc": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
+      "pushed_at": "2026-09-03",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "android",
+        "awesome",
+        "awesome-list",
+        "collections",
+        "cross-platform",
+        "dartlang"
+      ]
+    },
+    {
+      "full_name": "rust-unofficial/awesome-rust",
+      "stars": 61354,
+      "desc": "A curated list of Rust code and resources.",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "rust"
+      ]
+    },
+    {
+      "full_name": "hesreallyhim/awesome-claude-code",
+      "stars": 59950,
+      "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
+      "pushed_at": "2026-12-13",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-code",
+        "agentic-coding",
+        "ai-workflow-optimization",
+        "ai-workflows",
+        "anthropic"
+      ]
+    },
+    {
+      "full_name": "wasabeef/awesome-android-ui",
+      "stars": 58932,
+      "desc": "A curated list of awesome Android UI/UX libraries",
+      "pushed_at": "2026-06-05",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "android",
+        "awesome",
+        "ui"
+      ]
+    },
+    {
+      "full_name": "Textualize/rich",
+      "stars": 58120,
+      "desc": "Rich is a Python library for rich text and beautiful formatting in the terminal.",
+      "pushed_at": "2026-11-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ansi-colors",
+        "emoji",
+        "markdown",
+        "progress-bar",
+        "progress-bar-python",
+        "python"
+      ]
+    },
+    {
+      "full_name": "vsouza/awesome-ios",
+      "stars": 54291,
+      "desc": "A curated list of awesome iOS ecosystem, including Objective-C and Swift Projects ",
+      "pushed_at": "2026-08-27",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "apple-swift",
+        "arkit",
+        "awesome",
+        "ios",
+        "ios-animation",
+        "ios-libraries"
+      ]
+    },
+    {
+      "full_name": "DavidHDev/react-bits",
+      "stars": 54155,
+      "desc": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built ",
+      "pushed_at": "2026-12-06",
+      "license": "NOASSERTION",
+      "archived": false,
+      "topics": [
+        "3d",
+        "animations",
+        "component-library",
+        "components",
+        "components-library",
+        "components-react"
+      ]
+    },
+    {
+      "full_name": "dkhamsing/open-source-ios-apps",
+      "stars": 53805,
+      "desc": ":iphone: Collaborative List of Open-Source iOS Apps",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "app",
+        "apple",
+        "apple-tv",
+        "apple-vision-pro",
+        "awesome",
+        "cocoapods"
+      ]
+    },
+    {
+      "full_name": "moeru-ai/airi",
+      "stars": 52326,
+      "desc": "💖🧸 Self hosted, you-owned Grok Companion, a container of souls of waifu, cyber livings to bring them into our worlds, wishing to achieve Neuro-sama's altitude. ",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "ai-companion",
+        "ai-vtuber",
+        "airi",
+        "digital-life",
+        "grok-companion",
+        "live2d"
+      ]
+    },
+    {
+      "full_name": "serhii-londar/open-source-mac-os-apps",
+      "stars": 52298,
+      "desc": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps",
+      "pushed_at": "2026-12-13",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "applications",
+        "apps",
+        "awesome",
+        "awesome-list",
+        "c",
+        "c-plus-plus"
+      ]
+    },
+    {
+      "full_name": "storytold/craft-anything",
+      "stars": 52234,
+      "desc": "Craft Anything: understand how any software works, and craft your own.",
+      "pushed_at": "2026-12-13",
+      "license": "Apache-2.0",
+      "archived": false,
+      "topics": []
+    },
+    {
+      "full_name": "Avik-Jain/100-Days-Of-ML-Code",
+      "stars": 52099,
+      "desc": "100 Days of ML Coding",
+      "pushed_at": "2023-12-29",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "100-days-of-code-log",
+        "100daysofcode",
+        "deep-learning",
+        "implementation",
+        "infographics",
+        "linear-algebra"
+      ]
+    },
+    {
+      "full_name": "sickn33/agentic-awesome-skills",
+      "stars": 51421,
+      "desc": "3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CL",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows"
+      ]
+    },
+    {
+      "full_name": "mudler/LocalAI",
+      "stars": 50847,
+      "desc": "LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required.",
+      "pushed_at": "2026-12-13",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "agents",
+        "ai",
+        "api",
+        "audio-generation",
+        "decentralized",
+        "distributed"
+      ]
+    },
+    {
+      "full_name": "jgthms/bulma",
+      "stars": 50020,
+      "desc": "Modern CSS framework based on Flexbox",
+      "pushed_at": "2026-11-24",
+      "license": "MIT",
+      "archived": false,
+      "topics": [
+        "css",
+        "css-framework",
+        "design",
+        "flexbox",
+        "html"
+      ]
+    },
+    {
+      "full_name": "brillout/awesome-react-components",
+      "stars": 49086,
+      "desc": "Curated List of React Components & Libraries.",
+      "pushed_at": "2026-01-26",
+      "license": "CC0-1.0",
+      "archived": false,
+      "topics": [
+        "awesome",
+        "awesome-list",
+        "react",
+        "react-component",
+        "react-components"
+      ]
+    },
+    {
+      "full_name": "SimplifyJobs/Summer2027-Internships",
+      "stars": 48618,
+      "desc": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
+      "pushed_at": "2026-12-13",
+      "license": null,
+      "archived": false,
+      "topics": [
+        "data-science",
+        "fall-2026",
+        "github",
+        "internship",
+        "internships",
+        "interview-preparation"
+      ]
+    }
+  ]
+}

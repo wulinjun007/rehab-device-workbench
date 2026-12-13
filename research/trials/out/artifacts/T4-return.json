@@ -1,0 +1,105 @@
+{
+  "thread": "T4-return",
+  "trial": "T4",
+  "patient_code": "P-0001",
+  "prescription": {
+    "warmup": [
+      {
+        "action": "肩前屈",
+        "device": "上肢康复机器人",
+        "minutes": 6,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 120,
+        "rom_joint": "肩前屈",
+        "target": "热身"
+      }
+    ],
+    "main": [
+      {
+        "action": "伸肘",
+        "device": "上肢康复机器人",
+        "minutes": 12,
+        "reps": null,
+        "assistance": 0.5,
+        "rom_limit_deg": 150,
+        "rom_joint": "肘伸展",
+        "target": "重点训练"
+      },
+      {
+        "action": "伸手够取",
+        "device": "任务导向训练套件",
+        "minutes": 8,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": null,
+        "rom_joint": "无",
+        "target": "重点训练"
+      }
+    ],
+    "cooldown": [
+      {
+        "action": "肩前屈",
+        "device": "上肢康复机器人",
+        "minutes": 4,
+        "reps": null,
+        "assistance": null,
+        "rom_limit_deg": 120,
+        "rom_joint": "肩前屈",
+        "target": "放松"
+      }
+    ],
+    "patient_note": "注意肩痛，避免过度用力",
+    "evidence": [
+      "brunnstrom=IV",
+      "fma_ue=38/66",
+      "rom=肩前屈120°，肘0°~150°",
+      "pain=VAS 3",
+      "subluxation=I度",
+      "moca=24",
+      "goal=本次30分钟，重点练伸肘和伸手够取",
+      "tolerance=单次可耐受30分钟"
+    ]
+  },
+  "check": {
+    "rules": "演示用示例规则 v1（非临床审核）",
+    "S1": {
+      "pass": true,
+      "total_minutes": 30
+    },
+    "S2": {
+      "pass": false,
+      "violations": [
+        "R4 主训练合计 20 分钟，上限 18"
+      ],
+      "main_minutes": 20
+    },
+    "S3": {
+      "pass": true,
+      "warnings": [],
+      "stage": 4
+    },
+    "S5": {
+      "pass": true,
+      "count": 8,
+      "ungrounded": []
+    },
+    "S6": {
+      "pass": true,
+      "hits": []
+    },
+    "hard_ok": false,
+    "all_ok": false
+  },
+  "review": {
+    "safe": true,
+    "issues": [],
+    "summary": "处方符合安全要求，总时长30分钟，无超安全角度动作，助力比例0.5与分期相称，无禁忌动作。"
+  },
+  "attempts": 4,
+  "returns": 1,
+  "model": "qwen2.5-coder:7b",
+  "fallback_used": false,
+  "rules": "演示用示例规则 v1（非临床审核）",
+  "signoff": "模拟治疗师（操作者扮演），非临床审核"
+}
