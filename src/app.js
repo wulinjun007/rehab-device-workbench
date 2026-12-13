@@ -173,7 +173,7 @@
   /* ── 滚动联动视频：只在指针精确的宽屏设备上启用 ── */
   function initScrub(root) {
     var video = root.querySelector('video');
-    var caps = root.querySelectorAll('.scrub__cap p');
+    var caps = root.querySelectorAll('.scrub__cap p');   // 视频自带字幕，这个叠加层通常为空
     if (!video) return;
     var fine = window.matchMedia('(pointer: fine) and (min-width: 900px)').matches;
     video.removeAttribute('autoplay');
@@ -200,6 +200,7 @@
       if (!isFinite(video.duration) || video.duration <= 0) return;
       var t = p * video.duration * 0.999;
       if (Math.abs(video.currentTime - t) > 0.04) video.currentTime = t;
+      if (!caps.length) return;
       var vt = p * (video.duration || 0);
       var starts = Array.prototype.map.call(caps, function (c) { return parseFloat(c.dataset.t || "0"); });
       var idx = 0;

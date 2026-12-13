@@ -596,6 +596,12 @@ CAPS = [
 
 def page_performance(g):
     perf = json.loads((g["ROOT"] / "research" / "raw" / "perf_local.json").read_text(encoding="utf-8"))
+    live = json.loads((g["ROOT"] / "research" / "raw" / "perf_live.json").read_text(encoding="utf-8"))
+    names = {"index.html": "首页", "workflows.html": "20 个工作流", "trials.html": "实测记录", "strategy.html": "需求与分层", "risks.html": "风险与思维模型", "performance.html": "性能分析", "design.html": "设计依据"}
+    rows_live = ""
+    for k, r in live["pages"].items():
+        rows_live += (f"<tr><td>{names.get(k, k)}</td><td class='num'>{r['html_transfer'] / 1024:.0f} KB</td><td class='num'>{r['html_bytes'] / 1024:.0f} KB</td>"
+                      f"<td class='num'>{r['ttfb_ms'] / 1000:.2f} s</td><td class='num'>{r['lcp_ms'] / 1000:.2f} s</td><td class='num'>{r['cls']}</td></tr>")
     exp = json.loads((g["ROOT"] / "research" / "raw" / "perf_experiment.json").read_text(encoding="utf-8"))
     names = {"index.html": "首页", "workflows.html": "20 个工作流", "trials.html": "实测记录", "strategy.html": "需求与分层", "risks.html": "风险与思维模型", "performance.html": "性能分析", "design.html": "设计依据"}
     rows = ""
@@ -621,6 +627,18 @@ def page_performance(g):
 </div></section>
 
 <section class="section section--alt"><div class="wrap">
+<h2>线上再量一次：瓶颈换位置了</h2>
+<p class="lead">同一个脚本，对着 GitHub Pages 的线上地址跑，同样加 150 毫秒往返和 1.6 Mbps 限速。HTML 经服务端压缩后只有 5–19 KB，但首字节在 0.9 到 9.8 秒之间。</p>
+<div class="tbl-wrap" style="margin-top:24px"><table class="tbl tbl--compact"><thead><tr><th>页面</th><th class="num">传输大小（压缩后）</th><th class="num">解压后</th><th class="num">首字节</th><th class="num">最大内容绘制</th><th class="num">布局偏移</th></tr></thead><tbody>{rows_live}</tbody></table></div>
+<div class="split" style="margin-top:28px">
+<div class="stack"><p>本机测得 636–804 毫秒，线上是 1.3–14.8 秒。差的不在页面本身：压缩后的字节数只有原来的三分之一到五分之一。差在边缘节点——第一次访问要冷启动，中间还要建立连接。</p>
+<p>实测记录那一页的 9.8 秒是异常值，同一轮里其他页是 0.9 到 3.4 秒。没有复测，所以原样列在这里，不取平均。</p></div>
+<div class="stack"><p class="small"><strong>这条数据改变了结论：</strong>本机测的时候，省一个请求能换两倍；线上测的时候，页面大小已经不是瓶颈了，边缘往返才是。想再快，方向是让内容离读者更近、让重复访问命中缓存，而不是继续压 HTML。</p>
+<p class="small muted">对个人站点来说，这些手段的可控空间很小，GitHub Pages 不开放边缘配置。所以这一项的结论是：不在我的控制范围内，不值得投入。</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
 <h2>再算：五项能力各自的下限</h2>
 <p class="lead" style="margin-bottom:24px">这个系统做的事只有一件：把经过验证的结论送到读者眼前，并且让人能复核。拆成五项可以度量的能力。</p>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>能力</th><th>现在</th><th>下限</th><th class="num">最多能提几倍</th><th>说明</th></tr></thead><tbody>{cap_rows}</tbody></table></div>

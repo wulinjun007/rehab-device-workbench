@@ -28,6 +28,18 @@
 </div></section>
 
 <section class="section section--alt"><div class="wrap">
+<h2>线上再量一次：瓶颈换位置了</h2>
+<p class="lead">同一个脚本，对着 GitHub Pages 的线上地址跑，同样加 150 毫秒往返和 1.6 Mbps 限速。HTML 经服务端压缩后只有 5–19 KB，但首字节在 0.9 到 9.8 秒之间。</p>
+<div class="tbl-wrap" style="margin-top:24px"><table class="tbl tbl--compact"><thead><tr><th>页面</th><th class="num">传输大小（压缩后）</th><th class="num">解压后</th><th class="num">首字节</th><th class="num">最大内容绘制</th><th class="num">布局偏移</th></tr></thead><tbody><tr><td>首页</td><td class='num'>7 KB</td><td class='num'>7 KB</td><td class='num'>3.43 s</td><td class='num'>4.20 s</td><td class='num'>0</td></tr><tr><td>20 个工作流</td><td class='num'>19 KB</td><td class='num'>19 KB</td><td class='num'>1.26 s</td><td class='num'>1.80 s</td><td class='num'>0</td></tr><tr><td>实测记录</td><td class='num'>7 KB</td><td class='num'>7 KB</td><td class='num'>9.79 s</td><td class='num'>14.84 s</td><td class='num'>0</td></tr><tr><td>需求与分层</td><td class='num'>8 KB</td><td class='num'>8 KB</td><td class='num'>1.24 s</td><td class='num'>1.69 s</td><td class='num'>0</td></tr><tr><td>风险与思维模型</td><td class='num'>7 KB</td><td class='num'>7 KB</td><td class='num'>0.88 s</td><td class='num'>1.35 s</td><td class='num'>0</td></tr><tr><td>性能分析</td><td class='num'>5 KB</td><td class='num'>5 KB</td><td class='num'>2.06 s</td><td class='num'>2.98 s</td><td class='num'>0</td></tr><tr><td>设计依据</td><td class='num'>8 KB</td><td class='num'>8 KB</td><td class='num'>3.21 s</td><td class='num'>4.84 s</td><td class='num'>0</td></tr></tbody></table></div>
+<div class="split" style="margin-top:28px">
+<div class="stack"><p>本机测得 636–804 毫秒，线上是 1.3–14.8 秒。差的不在页面本身：压缩后的字节数只有原来的三分之一到五分之一。差在边缘节点——第一次访问要冷启动，中间还要建立连接。</p>
+<p>实测记录那一页的 9.8 秒是异常值，同一轮里其他页是 0.9 到 3.4 秒。没有复测，所以原样列在这里，不取平均。</p></div>
+<div class="stack"><p class="small"><strong>这条数据改变了结论：</strong>本机测的时候，省一个请求能换两倍；线上测的时候，页面大小已经不是瓶颈了，边缘往返才是。想再快，方向是让内容离读者更近、让重复访问命中缓存，而不是继续压 HTML。</p>
+<p class="small muted">对个人站点来说，这些手段的可控空间很小，GitHub Pages 不开放边缘配置。所以这一项的结论是：不在我的控制范围内，不值得投入。</p></div>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
 <h2>再算：五项能力各自的下限</h2>
 <p class="lead" style="margin-bottom:24px">这个系统做的事只有一件：把经过验证的结论送到读者眼前，并且让人能复核。拆成五项可以度量的能力。</p>
 <div class="tbl-wrap"><table class="tbl"><thead><tr><th>能力</th><th>现在</th><th>下限</th><th class="num">最多能提几倍</th><th>说明</th></tr></thead><tbody><tr><td><strong>第一条有用内容到达读者眼前</strong></td><td>808 毫秒</td><td>约 250 毫秒，一个网络往返加渲染</td><td class='num'>3 倍</td><td class='small'>做不到 100 倍。剩下的差距是物理定律：内容再小，也得等一个往返。</td></tr><tr><td><strong>读者定位到自己要的那一条结论</strong></td><td>没量过，估计一两分钟</td><td>约 1 秒</td><td class='num'>大约 100 倍</td><td class='small'>唯一有 100 倍空间的地方。办法是一个页面内的索引，输入两三个字就跳过去。</td></tr><tr><td><strong>数据的新鲜度</strong></td><td>手动，做完了就不更新</td><td>每小时</td><td class='num'>看怎么算</td><td class='small'>星数、版本每天在变。一个定时任务就能把「永不更新」变成「每小时更新」。</td></tr><tr><td><strong>单次访问的成本与并发</strong></td><td>接近零，静态文件走内容分发</td><td>零</td><td class='num'>没有空间</td><td class='small'>已经在下限上。</td></tr><tr><td><strong>产出一条经过验证的结论</strong></td><td>首次约一个半小时</td><td>由人的判断决定</td><td class='num'>首次没有空间</td><td class='small'>首次研究的时间花在判断上，压不动。重跑一遍只要几分钟，这一段已经是自动的。</td></tr></tbody></table></div>
@@ -84,6 +96,6 @@
 <p class="legal small">手册里的病例是编的，安全规则是演示用的示例规则，没有经过临床审核。文中的「治疗师」由操作者扮演。真实使用前，规则表必须由执业治疗师逐条确认。星数只作同分时的参考。</p>
 </div></footer>
 
-<script src="assets/app.js?v=1da1a390"></script>
+<script src="assets/app.js?v=e14443c7"></script>
 </body>
 </html>

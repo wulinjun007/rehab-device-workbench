@@ -275,12 +275,6 @@ def page_index():
 <section class="scrub" data-scrub>
 <div class="scrub__sticky">
 <video src="assets/handbook.mp4" poster="assets/video-poster.jpg" muted playsinline preload="metadata" aria-label="动画：一张训练处方走过的路"></video>
-<div class="scrub__cap">
-<p data-on="1" data-t="0">评估卡先过脱敏闸口，身份字段在这里被拿掉。</p>
-<p data-t="9.4">处方生成可以用本地模型，也可以用远程模型。远程超时，就回退本地。</p>
-<p data-t="16.2">规则核对不过，带着原因退回。治疗师也可以退回。</p>
-<p data-t="20.6">退回只重做处方这一步，前面的一步都不重跑。</p>
-</div>
 </div>
 </section>
 
