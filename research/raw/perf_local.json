@@ -1,175 +1,321 @@
 {
-  "measured_at": "2026-12-13T12:24:38.277Z",
-  "base": "http://127.0.0.1:51846/",
+  "measured_at": "2026-12-13T16:37:34.793Z",
+  "base": "http://127.0.0.1:56353/",
   "pages": {
     "index.html": {
-      "ttfb_ms": 151,
-      "fcp_ms": 804,
-      "dcl_ms": 853,
-      "load_ms": 935,
-      "lcp_ms": 804,
+      "ttfb_ms": 152,
+      "fcp_ms": 968,
+      "dcl_ms": 978,
+      "load_ms": 1048,
+      "lcp_ms": 968,
       "cls": 0,
-      "longtasks": [
-        52
-      ],
-      "html_bytes": 26156,
-      "html_transfer": 26456,
-      "dom_nodes": 306,
+      "longtasks": [],
+      "html_bytes": 36049,
+      "html_transfer": 36349,
+      "dom_nodes": 316,
       "resources": [
         {
           "name": "styles.css",
           "type": "link",
-          "bytes": 26245,
-          "transfer": 26545,
-          "ms": 488
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 672
         },
         {
           "name": "video-poster.jpg",
           "type": "video",
           "bytes": 43132,
           "transfer": 43432,
-          "ms": 709
+          "ms": 780
+        },
+        {
+          "name": "handbook.mp4",
+          "type": "video",
+          "bytes": 0,
+          "transfer": 300,
+          "ms": 755
         },
         {
           "name": "app.js",
           "type": "script",
-          "bytes": 11848,
-          "transfer": 12148,
-          "ms": 399
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 440
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 294
         }
       ],
-      "requests": 4,
-      "js_bytes": 11848,
-      "css_bytes": 26245,
-      "wall_ms": 3448
+      "requests": 6,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3559
     },
     "workflows.html": {
       "ttfb_ms": 151,
-      "fcp_ms": 732,
-      "dcl_ms": 1051,
-      "load_ms": 1051,
-      "lcp_ms": 732,
+      "fcp_ms": 780,
+      "dcl_ms": 1206,
+      "load_ms": 1208,
+      "lcp_ms": 780,
       "cls": 0,
       "longtasks": [],
-      "html_bytes": 108172,
-      "html_transfer": 108472,
-      "dom_nodes": 2333,
+      "html_bytes": 130022,
+      "html_transfer": 130322,
+      "dom_nodes": 2441,
       "resources": [
         {
           "name": "styles.css",
           "type": "link",
-          "bytes": 26245,
-          "transfer": 26545,
-          "ms": 408
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 472
         },
         {
           "name": "app.js",
           "type": "script",
-          "bytes": 11848,
-          "transfer": 12148,
-          "ms": 219
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 247
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 209
         }
       ],
-      "requests": 3,
-      "js_bytes": 11848,
-      "css_bytes": 26245,
-      "wall_ms": 3562
+      "requests": 4,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3717
     },
     "trials.html": {
       "ttfb_ms": 151,
-      "fcp_ms": 636,
-      "dcl_ms": 619,
-      "load_ms": 619,
-      "lcp_ms": 636,
+      "fcp_ms": 684,
+      "dcl_ms": 693,
+      "load_ms": 694,
+      "lcp_ms": 684,
       "cls": 0,
       "longtasks": [],
-      "html_bytes": 32335,
-      "html_transfer": 32635,
-      "dom_nodes": 810,
+      "html_bytes": 46516,
+      "html_transfer": 46816,
+      "dom_nodes": 864,
       "resources": [
         {
           "name": "styles.css",
           "type": "link",
-          "bytes": 26245,
-          "transfer": 26545,
-          "ms": 277
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 376
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 204
         },
         {
           "name": "app.js",
           "type": "script",
-          "bytes": 11848,
-          "transfer": 12148,
-          "ms": 218
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 247
         }
       ],
-      "requests": 3,
-      "js_bytes": 11848,
-      "css_bytes": 26245,
-      "wall_ms": 3130
+      "requests": 4,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3204
     },
     "strategy.html": {
-      "ttfb_ms": 153,
-      "fcp_ms": 656,
-      "dcl_ms": 638,
-      "load_ms": 639,
-      "lcp_ms": 656,
+      "ttfb_ms": 151,
+      "fcp_ms": 1096,
+      "dcl_ms": 1093,
+      "load_ms": 1128,
+      "lcp_ms": 1096,
       "cls": 0,
       "longtasks": [],
-      "html_bytes": 15869,
-      "html_transfer": 16169,
-      "dom_nodes": 241,
+      "html_bytes": 36987,
+      "html_transfer": 37287,
+      "dom_nodes": 408,
       "resources": [
         {
           "name": "styles.css",
           "type": "link",
-          "bytes": 26245,
-          "transfer": 26545,
-          "ms": 348
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 701
+        },
+        {
+          "name": "effect-poster.jpg",
+          "type": "video",
+          "bytes": 54428,
+          "transfer": 54728,
+          "ms": 933
+        },
+        {
+          "name": "effect.mp4",
+          "type": "video",
+          "bytes": 0,
+          "transfer": 300,
+          "ms": 1151
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 284
         },
         {
           "name": "app.js",
           "type": "script",
-          "bytes": 11848,
-          "transfer": 12148,
-          "ms": 278
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 439
         }
       ],
-      "requests": 3,
-      "js_bytes": 11848,
-      "css_bytes": 26245,
-      "wall_ms": 3160
+      "requests": 6,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3639
     },
     "risks.html": {
       "ttfb_ms": 151,
-      "fcp_ms": 660,
-      "dcl_ms": 650,
-      "load_ms": 650,
-      "lcp_ms": 660,
+      "fcp_ms": 616,
+      "dcl_ms": 600,
+      "load_ms": 602,
+      "lcp_ms": 616,
       "cls": 0,
       "longtasks": [],
-      "html_bytes": 18750,
-      "html_transfer": 19050,
-      "dom_nodes": 394,
+      "html_bytes": 34957,
+      "html_transfer": 35257,
+      "dom_nodes": 475,
       "resources": [
         {
           "name": "styles.css",
           "type": "link",
-          "bytes": 26245,
-          "transfer": 26545,
-          "ms": 341
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 323
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 210
         },
         {
           "name": "app.js",
           "type": "script",
-          "bytes": 11848,
-          "transfer": 12148,
-          "ms": 277
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 246
         }
       ],
-      "requests": 3,
-      "js_bytes": 11848,
-      "css_bytes": 26245,
-      "wall_ms": 3164
+      "requests": 4,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3112
+    },
+    "performance.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 624,
+      "dcl_ms": 617,
+      "load_ms": 619,
+      "lcp_ms": 624,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 31352,
+      "html_transfer": 31652,
+      "dom_nodes": 431,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 320
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 255
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 218
+        }
+      ],
+      "requests": 4,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 3167
+    },
+    "design.html": {
+      "ttfb_ms": 151,
+      "fcp_ms": 1076,
+      "dcl_ms": 1066,
+      "load_ms": 1908,
+      "lcp_ms": 1076,
+      "cls": 0,
+      "longtasks": [],
+      "html_bytes": 39041,
+      "html_transfer": 39341,
+      "dom_nodes": 590,
+      "resources": [
+        {
+          "name": "styles.css",
+          "type": "link",
+          "bytes": 31967,
+          "transfer": 32267,
+          "ms": 717
+        },
+        {
+          "name": "player.png",
+          "type": "img",
+          "bytes": 176205,
+          "transfer": 176505,
+          "ms": 1713
+        },
+        {
+          "name": "palette.png",
+          "type": "img",
+          "bytes": 88669,
+          "transfer": 88969,
+          "ms": 1282
+        },
+        {
+          "name": "palette.js",
+          "type": "script",
+          "bytes": 4597,
+          "transfer": 4897,
+          "ms": 294
+        },
+        {
+          "name": "app.js",
+          "type": "script",
+          "bytes": 12967,
+          "transfer": 13267,
+          "ms": 440
+        }
+      ],
+      "requests": 6,
+      "js_bytes": 17564,
+      "css_bytes": 31967,
+      "wall_ms": 4419
     }
   },
   "conditions": {

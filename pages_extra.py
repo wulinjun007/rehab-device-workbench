@@ -1,6 +1,10 @@
 """除首页外的页面。每页一个函数，build.py 调 build() 拿到 {文件名: html}。"""
 import html
 import json
+import sys
+
+sys.path.insert(0, str(__import__("pathlib").Path(__file__).resolve().parent / "src"))
+import charts  # noqa: E402
 
 
 def e(x):
@@ -130,7 +134,8 @@ def page_trials(g):
 <section class="section section--alt"><div class="wrap">
 <h2>五轮修改，每轮量到了什么</h2>
 <p class="lead">裁判不动，改的是生成方式。每一轮都拿同一份样题重跑，结果写在右边。</p>
-<div style="margin-top:32px">{iter_html}</div>
+<div class="chart" style="margin-top:28px">{charts.rounds_step()}</div>
+<div style="margin-top:24px">{iter_html}</div>
 </div></section>
 
 <section class="section"><div class="wrap">
@@ -242,6 +247,7 @@ def page_workflows(g):
         rows += (f'<tr data-total="{p["total"]}" data-stars="{p["stars"]}"><td class="num">{p["rank"]}</td>'
                  f'<td class="name"><a href="#p{p["rank"]}">{e(p["repo"].split("/")[1])}</a><div class="small muted">{e(p["step"][:40])}</div></td>'
                  f'{cells}<td class="num"><span class="total">{p["total"]:.1f}</span></td><td class="num muted">{p["stars"]:,}</td><td>{badge(p["level"])}</td></tr>')
+    chart_scatter = charts.project_scatter(projects)
     table = f"""<div class="tbl-wrap"><table class="tbl rank-table" data-sort>
 <thead><tr><th class="num">#</th><th>项目</th>{head}<th class="num" data-key="total"><button type="button">总分</button></th><th class="num" data-key="stars"><button type="button">星数</button></th><th>证据等级</th></tr></thead>
 <tbody>{rows}</tbody></table></div>"""
@@ -317,7 +323,9 @@ def page_workflows(g):
 
 <section class="section section--alt"><div class="wrap">
 <h2>排名总表</h2>
-<p class="lead" style="margin-bottom:28px">点表头的「总分」「星数」可以重排。</p>
+<p class="lead" style="margin-bottom:24px">先看一张分布图：横轴业务适配，纵轴追踪与恢复，气泡大小是星数。左上角是高恢复、低适配的通用工具；右下角是高适配、低恢复的康复专项。</p>
+<div class="chart">{chart_scatter}</div>
+<p class="small muted" style="margin:16px 0 28px">两个极端一眼能看出：<code>rehab-robot-mcp</code> 只有 1 星但落在右下角；<code>n8n</code> 21 万星却因为业务适配 7 分而落在中上。星数与适配度几乎不相干。点表头的「总分」「星数」可以重排。</p>
 {table}
 <p class="tiny" style="margin-top:14px">星数最高的 n8n 有 21 万星，排第 {next(p["rank"] for p in projects if p["repo"] == "n8n-io/n8n")}；星数只有 1 的 rehab-robot-mcp 排第 {next(p["rank"] for p in projects if p["repo"] == "celaltrk/rehab-robot-mcp")}，因为它是唯一直接对着康复设备的。</p>
 </div></section>
@@ -437,7 +445,14 @@ def page_strategy(g):
 <h2>凭什么相信这个结果</h2>
 <p class="lead">除了我和这个网站，还有几样外面的东西可以对账。</p>
 <h3 style="margin-top:40px">临床效应量：两篇 Cochrane 综述</h3>
-<div class="tbl-wrap" style="margin-top:20px"><table class="tbl tbl--compact"><thead><tr><th>比较</th><th>规模</th><th class="num">效应量 SMD</th><th>证据确定性</th><th>出处</th></tr></thead><tbody>{ev_rows}</tbody></table></div>
+<figure class="figure" style="margin-top:22px">
+<video src="assets/effect.mp4" poster="assets/effect-poster.jpg" muted playsinline loop preload="metadata" aria-label="动画：虚拟现实替代疗法与加练的效应量对比"></video>
+<figcaption><b>自制动画，16 秒。</b>两篇 Cochrane 综述的效应量摆在一起：替代其他疗法 0.20，加在常规治疗之外 0.42。数字取自摘要，动画按数字重绘。</figcaption>
+</figure>
+<div class="chart" style="margin-top:22px">{charts.effect_plot()}</div>
+<details class="acc" style="margin-top:8px"><summary>看表格：每个比较的规模与出处</summary><div class="acc__body">
+<div class="tbl-wrap"><table class="tbl tbl--compact"><thead><tr><th>比较</th><th>规模</th><th class="num">效应量 SMD</th><th>证据确定性</th><th>出处</th></tr></thead><tbody>{ev_rows}</tbody></table></div>
+</div></details>
 <p class="small muted" style="margin-top:14px">SMD 0.2 算小，0.5 算中，0.8 以上算大。这些都是小到中等。</p>
 <div class="split" style="margin-top:32px">
 <div class="stack"><p>两行放在一起看最有意思：虚拟现实<strong>替代</strong>别的疗法只有 0.20，<strong>加</strong>在常规治疗之外是 0.42。差别很可能不在虚拟现实本身，而在多出来的训练时间。所以评价一个康复交互方案，第一问是「它增加了有效训练量吗」，不是「它好不好玩」。</p>
@@ -466,7 +481,8 @@ def page_strategy(g):
 
 <section class="section section--dark"><div class="wrap">
 <h2>四个层级的人，现在会怎么用它</h2>
-<p class="lead">同一份手册，不同位置的人拿走的东西不一样。每一行都有一件本周就能做的事。</p>
+<p class="lead">同一份手册，不同位置的人拿走的东西不一样。越往上，AI 承担的执行越少，人承担的判断越多——这张图是这条规律的样子。</p>
+<div class="chart chart--paper" style="margin-top:28px">{charts.tier_ladder()}</div>
 <div class="tbl-wrap" style="margin-top:36px"><table class="tbl"><thead><tr><th>年薪量级</th><th>在这个主题里是谁</th><th>AI 当什么</th><th>本周做一件事</th><th>价值在哪</th></tr></thead><tbody>{tier_rows}</tbody></table></div>
 <div class="split" style="margin-top:48px">
 <div><h3>给有交互设计背景的人</h3><ol class="small" style="margin-top:14px">
@@ -567,6 +583,7 @@ def page_risks(g):
 <h2>20 个风险</h2>
 <p class="lead" style="margin-bottom:8px">勾选状态只存在你这台设备的浏览器里，不会上传。</p>
 <div class="risk__tools" style="margin:20px 0 8px"><span class="small muted" data-risk-count></span><button class="btn btn--ghost" data-risk-clear type="button">清空</button></div>
+<div class="chart" style="margin-bottom:12px">{charts.risk_strip([bool(h) for *_x, h in RISKS])}</div>
 <ul class="stack" data-risks style="list-style:none;padding:0">{items}</ul>
 </div></section>
 
@@ -625,6 +642,10 @@ def page_performance(g):
 <p class="lead" style="margin-bottom:24px">本机 Chrome 无头模式，从本地静态服务载入，每个数字都来自浏览器的计时接口。</p>
 <div class="tbl-wrap"><table class="tbl tbl--compact"><thead><tr><th>页面</th><th class="num">HTML</th><th class="num">请求数</th><th class="num">DOM 节点</th><th class="num">首字节</th><th class="num">首次内容绘制</th><th class="num">最大内容绘制</th><th class="num">布局偏移</th><th class="num">长任务（毫秒）</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="small muted" style="margin-top:16px;max-width:70ch">读法：首字节那一列的 150 毫秒是模拟出来的网络往返。最大内容绘制和首次内容绘制一样，因为页面上最大的元素是标题文字。布局偏移全是 0，没有东西在加载过程中跳位置。</p>
+<div class="chart" style="margin-top:28px">{charts.perf_bars(perf, live)}</div>
+<div class="note note--warn" style="margin-top:20px"><strong>加图表和视频之后，数字变差了。</strong>
+<p style="margin-top:8px">同样的条件重测：首页的最大内容绘制从 804 涨到 968 毫秒，需求页 1096，设计依据 1076。原因是这三页多了图、视频封面和两张实拍图，请求数从 3–4 个涨到 6 个。20 个工作流那一页只涨了 48 毫秒，因为它的内容本来就在 HTML 里，加图没有增加请求。</p>
+<p style="margin-top:8px">这个代价是清楚的：换来的是同样的数据不用读表格。值不值由读者判断，这里只把两个数都摆出来。</p></div>
 </div></section>
 
 <section class="section section--alt"><div class="wrap">
@@ -654,6 +675,7 @@ def page_performance(g):
 <tr><td>20 个工作流，现在</td><td class='num'>{", ".join(str(x) for x in b["workflows.html"]["lcp_ms"])} ms</td><td class='num'><strong>{med(b["workflows.html"]["lcp_ms"])} ms</strong></td><td class='num'>{b["workflows.html"]["requests"]}</td><td class='num'>{b["workflows.html"]["html_bytes"] / 1024:.0f} KB</td></tr>
 <tr><td>20 个工作流，内联样式</td><td class='num'>{", ".join(str(x) for x in i["workflows.html"]["lcp_ms"])} ms</td><td class='num'><strong>{med(i["workflows.html"]["lcp_ms"])} ms</strong></td><td class='num'>{i["workflows.html"]["requests"]}</td><td class='num'>{i["workflows.html"]["html_bytes"] / 1024:.0f} KB</td></tr>
 </tbody></table></div>
+<div class="chart" style="margin-top:28px">{charts.experiment_bars()}</div>
 <div class="split" style="margin-top:32px">
 <div class="stack"><h3>看到了什么</h3><p>首页快了 {100 - round(med(i["index.html"]["lcp_ms"]) / med(b["index.html"]["lcp_ms"]) * 100)}%，20 个工作流那一页快了 {100 - round(med(i["workflows.html"]["lcp_ms"]) / med(b["workflows.html"]["lcp_ms"]) * 100)}%。省下的时间比一个往返多，因为样式表不到，后面的解析和渲染都排在后面等。</p>
 <p>代价是每个页面的 HTML 多了 25 KB 左右，而且换页时样式表不再走缓存。GitHub Pages 会做压缩，实际传输量小得多，这一点没有在线上量。</p></div>
@@ -758,6 +780,21 @@ def page_design(g):
 </div></section>
 
 <section class="section"><div class="wrap">
+<h2>界面实拍</h2>
+<p class="lead">两张都是这台机器上跑出来的，不是渲染图：左边是流程播放器切到「模型超时」并走了两步，右边是 ⌘K 索引输入「效应」的即时结果。</p>
+<div class="split" style="margin-top:36px">
+<figure class="figure figure--light">
+<img src="assets/shots/player.png" alt="流程播放器截图：切到模型超时路径，第 3 步，处方生成节点高亮，日志显示 OpenAITimeoutError 后回退本地模型">
+<figcaption><b>流程播放器 · 模型超时路径。</b>黄框是回退后的处方生成，两条虚线是「规则核对退回」和「治疗师退回」的回路。下方日志是 T3 的真实输出：<code>OpenAITimeoutError，超过 4.0s → 回退本地模型</code>。</figcaption>
+</figure>
+<figure class="figure figure--light">
+<img src="assets/shots/palette.png" alt="页面内索引截图：输入「效应」后列出结果">
+<figcaption><b>⌘K 页面内索引。</b>103 条压成 9 KB 随页面加载。输入两个字就筛出相关条目，回车跳转。实测打开 5–13 ms，出结果 55–74 ms。</figcaption>
+</figure>
+</div>
+</div></section>
+
+<section class="section section--alt"><div class="wrap">
 <h2>设计系统前 50</h2>
 <p class="lead">按 Star 排序，检索于 {e(d["retrieved"])}。{e(d["method"])}。查询词：{e("、".join(d["queries"]))}。</p>
 <div class="tbl-wrap" style="margin-top:28px"><table class="tbl tbl--compact"><thead><tr><th class="num">#</th><th>仓库</th><th>类型</th><th class="num">Star</th><th>说明</th></tr></thead><tbody>{rows}</tbody></table></div>

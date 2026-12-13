@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><title>效应量</title>
+<style>html,body{margin:0;background:#000;overflow:hidden}svg{display:block;width:1280px;height:720px;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif}</style>
+</head><body>
+<svg id="s" viewBox="0 0 1280 720">
+  <text id="t1" x="80" y="110" font-size="46" font-weight="600" fill="#f5f5f7" letter-spacing="-1" opacity="0">虚拟现实到底有没有用</text>
+  <text id="t2" x="80" y="150" font-size="20" fill="#a1a1a6" opacity="0">两篇 Cochrane 综述。横轴是效应量，0.2 算小，0.5 算中。</text>
+  <g id="axis">
+    <line x1="470" y1="200" x2="470" y2="560" stroke="#3a3a3c"/>
+    <line id="base" x1="470" y1="560" x2="1180" y2="560" stroke="#6e6e73"/>
+    <text id="z0" x="470" y="590" font-size="16" fill="#6e6e73" text-anchor="middle" opacity="0">0</text>
+    <text id="z2" x="648" y="590" font-size="16" fill="#6e6e73" text-anchor="middle" opacity="0">0.2 小</text>
+    <text id="z5" x="913" y="590" font-size="16" fill="#6e6e73" text-anchor="middle" opacity="0">0.5 中</text>
+    <line id="g2" x1="648" y1="200" x2="648" y2="560" stroke="#2f9e6a" stroke-dasharray="5 6" opacity="0"/>
+    <line id="g5" x1="913" y1="200" x2="913" y2="560" stroke="#b57600" stroke-dasharray="5 6" opacity="0"/>
+  </g>
+  <g id="rowA" opacity="0">
+    <text x="80" y="330" font-size="24" fill="#f5f5f7"><tspan font-weight="600">替代</tspan>其他疗法</text>
+    <text x="80" y="362" font-size="16" fill="#6e6e73">虚拟现实 vs 其他疗法 · 67 项试验 2830 人 · 确定性低</text>
+    <rect id="barA" x="470" y="300" width="0" height="52" rx="8" fill="#e0a23b" opacity=".85"/>
+    <text id="valA" x="482" y="334" font-size="26" font-weight="600" fill="#1d1d1f" opacity="0">0.20</text>
+  </g>
+  <g id="rowB" opacity="0">
+    <text x="80" y="470" font-size="24" fill="#f5f5f7"><tspan font-weight="600">加在</tspan>常规治疗之外</text>
+    <text x="80" y="502" font-size="16" fill="#6e6e73">虚拟现实 + 常规治疗 · 21 项试验 689 人 · 确定性中</text>
+    <rect id="barB" x="470" y="440" width="0" height="52" rx="8" fill="#4fb584" opacity=".9"/>
+    <text id="valB" x="482" y="474" font-size="26" font-weight="600" fill="#1d1d1f" opacity="0">0.42</text>
+  </g>
+  <text id="c1" x="640" y="650" font-size="26" fill="#f5f5f7" text-anchor="middle" opacity="0">差别可能不在虚拟现实，而在多出来的训练时间。</text>
+  <text id="c2" x="640" y="688" font-size="18" fill="#a1a1a6" text-anchor="middle" opacity="0">所以第一问是：它增加了有效训练量吗。</text>
+</svg>
+<script>
+const $ = i => document.getElementById(i);
+const clamp = (v,a,b) => Math.max(a, Math.min(b, v));
+const ease = x => 1 - Math.pow(1 - clamp(x,0,1), 3);
+const seg = (t,a,b) => clamp((t-a)/(b-a), 0, 1);
+const X = v => 470 + v / 0.8 * 710;   // 0 -> 470, 0.8 -> 1180
+window.DURATION = 16.5;
+window.render = function (t) {
+  const show = (id, on) => $(id).setAttribute('opacity', on ? 1 : 0);
+  show('t1', seg(t, 0, .7) > 0); $('t1').setAttribute('opacity', seg(t, 0, .7));
+  $('t2').setAttribute('opacity', seg(t, .6, 1.3));
+  ['z0','z2','z5','g2','g5'].forEach(id => $(id).setAttribute('opacity', seg(t, 1.4, 2.0) * .9));
+  $('base').setAttribute('stroke', t > 2 ? '#6e6e73' : '#3a3a3c');
+  // 第一行
+  const a = seg(t, 2.2, 2.8), ga = ease(seg(t, 3.0, 5.4));
+  $('rowA').setAttribute('opacity', a);
+  $('barA').setAttribute('width', (X(0.20) - 470) * ga);
+  $('barA').setAttribute('y', 300 + (1 - a) * 8);
+  $('valA').setAttribute('opacity', seg(t, 4.6, 5.2));
+  // 第二行
+  const b = seg(t, 5.8, 6.4), gb = ease(seg(t, 6.6, 9.4));
+  $('rowB').setAttribute('opacity', b);
+  $('barB').setAttribute('width', (X(0.42) - 470) * gb);
+  $('valB').setAttribute('opacity', seg(t, 8.6, 9.2));
+  // 标记差
+  const gap = seg(t, 9.6, 10.4);
+  if (gap > 0) {
+    let g = document.getElementById('gap');
+    if (!g) {
+      g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.id = 'gap';
+      g.innerHTML = `<line x1="${X(0.20)}" y1="278" x2="${X(0.20)}" y2="418" stroke="#f5f5f7" stroke-width="1.5" stroke-dasharray="4 4"/>
+        <line x1="${X(0.42)}" y1="418" x2="${X(0.42)}" y2="418" stroke="#f5f5f7"/>
+        <text x="${X(0.31)}" y="270" font-size="20" fill="#f5f5f7" text-anchor="middle">+0.22</text>`;
+      $('s').appendChild(g);
+    }
+    g.setAttribute('opacity', gap);
+  }
+  $('c1').setAttribute('opacity', seg(t, 10.4, 11.4));
+  $('c2').setAttribute('opacity', seg(t, 12.0, 12.9));
+};
+</script></body></html>
