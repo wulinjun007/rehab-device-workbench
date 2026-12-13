@@ -10,6 +10,7 @@ import hashlib
 import html
 import json
 import pathlib
+import re
 import shutil
 
 ROOT = pathlib.Path(__file__).resolve().parent
@@ -39,7 +40,7 @@ def assets():
     out = ROOT / "assets"
     out.mkdir(exist_ok=True)
     stamp = {}
-    for name in ("styles.css", "app.js"):
+    for name in ("styles.css", "app.js", "palette.js"):
         text = (SRC / name).read_text(encoding="utf-8")
         (out / name).write_text(text, encoding="utf-8")
         stamp[name] = hashlib.sha1(text.encode()).hexdigest()[:8]
@@ -57,8 +58,58 @@ def stamp():
     return _STAMP
 
 
+def build_index():
+    """页面内索引的数据：20 个项目 + 每个小节标题 + 几条最常被问的结论。"""
+    items = []
+    for p in load("projects.json")["projects"]:
+        items.append({"t": p["repo"].split("/")[1], "k": f'第 {p["rank"]} 名 · {p["total"]:.1f} 分',
+                      "s": p["step"][:60], "u": f'workflows.html#p{p["rank"]}'})
+    # 各页的小节标题，直接从生成好的 HTML 里取
+    PG = {"index.html": "", "trials.html": "trials.html", "strategy.html": "strategy.html",
+          "risks.html": "risks.html", "performance.html": "performance.html", "design.html": "design.html", "workflows.html": "workflows.html"}
+    for fname, base in PG.items():
+        f = ROOT / fname
+        if not f.exists():
+            continue
+        html = f.read_text(encoding="utf-8")
+        for m in re.finditer(r'<(h2|h3)(?: id="([^"]+)")?[^>]*>(.*?)</\1>', html, re.S):
+            text = re.sub(r"<[^>]+>", "", m.group(3)).strip()
+            if not text or len(text) > 60:
+                continue
+            anchor = m.group(2) or ""
+            items.append({"t": text, "k": "小节", "s": fname.replace(".html", ""), "u": f"{base}{'#' + anchor if anchor else ''}"})
+    for t, k, u in [
+        ("为什么 18 次没有一次全过", "结论", "trials.html"),
+        ("约束解码把结构问题清零", "结论", "trials.html"),
+        ("退回不等于改对", "结论", "trials.html"),
+        ("两篇 Cochrane 的效应量", "结论", "strategy.html"),
+        ("虚拟现实 0.20 对 0.42", "结论", "strategy.html"),
+        ("唯一有 100 倍空间的能力", "结论", "performance.html"),
+        ("加载速度到不了 100 倍", "结论", "performance.html"),
+        ("先试第 1 名 LangGraph", "入口", "workflows.html"),
+        ("20 个风险的检测信号", "清单", "risks.html"),
+        ("五轮优化各改了什么", "记录", "design.html"),
+    ]:
+        items.append({"t": t, "k": k, "s": "", "u": u})
+    # 标题里常出现和项目名重复的（h3 就是 owner/name），按标题去重
+    seen, uniq = set(), []
+    for it in items:
+        # h3 标题常写成 owner/name，和项目名是同一条，按最后一段归一
+        key = it["t"].lower().replace(" ", "").split("/")[-1]
+        if key in seen:
+            continue
+        seen.add(key)
+        uniq.append(it)
+    return uniq
+
+
+_INDEX = {}
+
+
 def page(title, desc, body, active, flow=None):
     st = stamp()
+    if not _INDEX:
+        _INDEX["json"] = json.dumps(build_index(), ensure_ascii=False, separators=(",", ":"))
     nav = "".join(f'<a class="link" href="{href}"{" aria-current=\"page\"" if href == active else ""}>{e(t)}</a>' for href, t in PAGES)
     script = '<script>window.__FLOW__=' + json.dumps(flow, ensure_ascii=False, separators=(",", ":")) + ";</script>" if flow else ""
     return f"""<!doctype html>
@@ -74,7 +125,7 @@ def page(title, desc, body, active, flow=None):
 </head>
 <body>
 <a class="skip" href="#main">跳到主要内容</a>
-<nav class="nav" aria-label="站内导航"><div class="wrap nav__in"><a class="nav__brand" href="index.html">康复器械 × AI 工作流</a>{nav}</div></nav>
+<nav class="nav" aria-label="站内导航"><div class="wrap nav__in"><a class="nav__brand" href="index.html">康复器械 × AI 工作流</a>{nav}<button class="nav__find" type="button" data-open-index aria-label="打开页面内索引">查找 <kbd>⌘K</kbd></button></div></nav>
 <main id="main">
 {body}
 </main>
@@ -87,7 +138,9 @@ def page(title, desc, body, active, flow=None):
 <p class="legal small">手册里的病例是编的，安全规则是演示用的示例规则，没有经过临床审核。文中的「治疗师」由操作者扮演。真实使用前，规则表必须由执业治疗师逐条确认。星数只作同分时的参考。</p>
 </div></footer>
 {script}
+<script>window.__INDEX__={_INDEX["json"]};</script>
 <script src="assets/app.js?v={st['app.js']}"></script>
+<script src="assets/palette.js?v={st['palette.js']}"></script>
 </body>
 </html>
 """

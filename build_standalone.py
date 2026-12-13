@@ -22,6 +22,9 @@ js = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
 index_html = (ROOT / "index.html").read_text(encoding="utf-8")
 m = re.search(r"<script>window\.__FLOW__=.*?</script>", index_html, re.S)
 flow = m.group(0) if m else ""
+mi = re.search(r"<script>window\.__INDEX__=.*?</script>", index_html, re.S)
+index = mi.group(0) if mi else ""
+palette = (ROOT / "assets" / "palette.js").read_text(encoding="utf-8")
 
 sections = []
 for html_name, title, slug in PAGES:
@@ -51,7 +54,7 @@ out = f"""<!doctype html>
 <body>
 <a class="skip" href="#top">跳到主要内容</a>
 <nav class="nav" aria-label="站内导航"><div class="wrap nav__in">
-<a class="nav__brand" href="#top">康复器械 × AI 工作流</a>{nav}
+<a class="nav__brand" href="#top">康复器械 × AI 工作流</a>{nav}<button class="nav__find" type="button" data-open-index aria-label="打开页面内索引">查找 <kbd>⌘K</kbd></button>
 </div></nav>
 <main id="main">
 {''.join(sections)}
@@ -60,7 +63,9 @@ out = f"""<!doctype html>
 <p class="legal small">单文件离线版，内容与线上一致。病例是编的，安全规则是演示用示例规则，没有经过临床审核。监管文号、医保价格、岗位薪资未核实。</p>
 </div></footer>
 {flow}
+{index}
 <script>{js}</script>
+<script>{palette}</script>
 </body>
 </html>
 """

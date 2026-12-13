@@ -5,7 +5,8 @@
       "wide": [
         "A.link",
         "A.link",
-        "A.link"
+        "A.link",
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
@@ -16,7 +17,7 @@
         "A.link",
         "A.link",
         "A.link",
-        "TABLE.tbl"
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
@@ -27,7 +28,7 @@
         "A.link",
         "A.link",
         "A.link",
-        "TABLE.tbl"
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
@@ -38,7 +39,7 @@
         "A.link",
         "A.link",
         "A.link",
-        "TABLE.tbl"
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
@@ -48,7 +49,8 @@
       "wide": [
         "A.link",
         "A.link",
-        "A.link"
+        "A.link",
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
@@ -59,14 +61,16 @@
         "A.link",
         "A.link",
         "A.link",
-        "TABLE.tbl"
+        "BUTTON.nav__find"
       ],
       "small_targets": 0,
       "errors": []
     },
     "design.html": {
       "overflow_x": false,
-      "wide": [],
+      "wide": [
+        "BUTTON.nav__find"
+      ],
       "small_targets": 0,
       "errors": []
     }
@@ -158,5 +162,5 @@
       "inline_links_target": 0
     }
   },
-  "player_ms": 24
+  "player_ms": 27
 }
