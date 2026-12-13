@@ -75,7 +75,7 @@
 <p class="ev">色块是它在流水线上承接的站点。八个站点全包。</p>
 <p class="small"><strong>最值得借的一点：</strong>执行记录按节点着色：哪一步红、哪一步绿，一眼看到。</p>
 
-<div><p class="small" style="margin-bottom:8px"><strong>试跑</strong>　通过条件：本机没能走到这一步：依赖 isolated-vm 要编译原生模块，node-gyp 失败。装得上的人打开后导入工作流，执行一次能在 Executions 里看到逐节点状态。</p><pre class="cmd"><button class="cmd__copy" type="button">复制</button>npx n8n</pre></div>
+<div><p class="small" style="margin-bottom:8px"><strong>试跑</strong>　通过条件：命令行能跑（--version 返回 2.50.9），但服务起不来：本机 Node 22.12.0，n8n 2.50.9 要求 Node ≥ 24.0.0。升到 Node 24 的人导入工作流跑一次，在 Executions 里能看到逐节点状态。</p><pre class="cmd"><button class="cmd__copy" type="button">复制</button>npx n8n</pre></div>
 </div>
 </article><article class="proj" id="p3">
 <div>

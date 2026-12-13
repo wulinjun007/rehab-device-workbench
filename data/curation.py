@@ -53,7 +53,7 @@ PROJECTS = [
          trace=dict(log="Executions 列表，逐节点看输入输出", retry="节点上的 Retry On Fail 和重试间隔", resume="公开接口有 retryExecution，界面上也能从失败的执行重试。这次没能实测", human="等待人工的节点要接 Slack、邮件等外部服务"),
          level="实测受限", license_note="Sustainable Use License：内部使用可以，转售托管受限；文件名带 .ee 的要企业许可",
          cmd="npx n8n",
-         pass_when="本机没能走到这一步：依赖 isolated-vm 要编译原生模块，node-gyp 失败。装得上的人打开后导入工作流，执行一次能在 Executions 里看到逐节点状态。",
+         pass_when="命令行能跑（--version 返回 2.50.9），但服务起不来：本机 Node 22.12.0，n8n 2.50.9 要求 Node ≥ 24.0.0。升到 Node 24 的人导入工作流跑一次，在 Executions 里能看到逐节点状态。",
          diag=dict(c="浏览器", i="节点各选", s="SQLite"), score=[7, 8, 9, 7]),
     dict(repo="ollama/ollama", group="A", step="本地推理：处方生成和核对两个模型都在它上面跑",
          mechanism="本机的一个 HTTP 服务，模型下载后离线推理。format 参数可以直接传 JSON Schema，由解码器保证输出结构。",
