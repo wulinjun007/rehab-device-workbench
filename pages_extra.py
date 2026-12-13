@@ -446,7 +446,7 @@ def page_strategy(g):
 <p class="lead">除了我和这个网站，还有几样外面的东西可以对账。</p>
 <h3 style="margin-top:40px">临床效应量：两篇 Cochrane 综述</h3>
 <figure class="figure" style="margin-top:22px">
-<video src="assets/effect.mp4" poster="assets/effect-poster.jpg" muted playsinline loop preload="metadata" aria-label="动画：虚拟现实替代疗法与加练的效应量对比"></video>
+<video src="assets/effect.mp4" poster="assets/effect-poster.jpg" muted playsinline loop controls preload="metadata" aria-label="动画：虚拟现实替代疗法与加练的效应量对比"></video>
 <figcaption><b>自制动画，16 秒。</b>两篇 Cochrane 综述的效应量摆在一起：替代其他疗法 0.20，加在常规治疗之外 0.42。数字取自摘要，动画按数字重绘。</figcaption>
 </figure>
 <div class="chart" style="margin-top:22px">{charts.effect_plot()}</div>
